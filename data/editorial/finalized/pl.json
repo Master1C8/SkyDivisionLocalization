@@ -1,0 +1,278 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "pl",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "7b1b638c706d612569758505aa8b835edfb70d4aee76d89dd5fa63d974edc90f",
+  "initialCorpusSHA256": "5fde75f2264284ee7dc48bfe7e8da42e2b616ea165d4489db6e7f42b28046072",
+  "candidateCorpusSHA256": "7868fe38a11d5e53075cb13e150234966851195dd9f379736ddcb056219bd575",
+  "displayMappingsSHA256": "3eb910c8aa859f68cb8ec4fddff5c84d3acff579b2076cb556f23c9ac2842ad7",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/pl.json",
+  "initialSemanticReportSHA256": "92b83240bf58012e6eb367fded3f9a758213723ee51fc647bdd43d1d1f5ee4b3",
+  "nativeExportManifestSHA256": "07dc144584604b0bb2299781cb8a2d2da0ef4a141c483b2f57de01e87ebdae99",
+  "cycle": 4,
+  "closureManifestSHA256": "fab2ea994fc0df8dd9f33466d174678647b2e2dd2d9a5e3549f6cb9893572168",
+  "reviewer": {
+    "threadId": "01a26714-ba0a-76c1-935f-09f78c2d3e8a",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "fab2ea994fc0df8dd9f33466d174678647b2e2dd2d9a5e3549f6cb9893572168",
+      "corpusSHA256": "7868fe38a11d5e53075cb13e150234966851195dd9f379736ddcb056219bd575",
+      "reviewedRows": 4,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": [
+        "Verified GPT-6.2 Sol with medium reasoning before reading localization data. Reconciled the four ordered packet IDs with the frozen delta and prior closure. Reviewed three corrected rows and one newly included dependency. The explicitly invalidated set is empty.",
+        "At day19.rpy:837:6 the negative conditional walks back the preceding claim that the surrounding beauty would mean nothing if the protagonist were alone. The carried setup and first qualification retain their native text across the two frozen cycles.",
+        "At day24.rpy:1635:6–1637:7 the radio reply retains the explicit commander address, the caller asks about a specific communications officer post, and the added transfer request retains Lehmann's title and surname. The frozen native lines keep m, nn and nn in order. The nn label remains ?????. The preceding role-only introduction and later lieutenant identification are carried unchanged. The dependency reported at day24.rpy:1636:7 is now covered by day24.rpy:1637:7. The opening-day24 dependency cited at day24.rpy:1641:7 is already present in the carried closure, with day24.rpy:1633:8 as the actual ID.",
+        "Verified the native Rojo 2 lookup remains Czerwony 2 and the carried simulator and Dan rank statements at day26.rpy:2463:6, day26.rpy:897:6 and day26.rpy:959:6 are identical across the two frozen native exports. The apparent Red 2 self-address in the Spanish remains an authored attribution. Context and carried regression anchors were used without counting them as fresh semantic coverage.",
+        "Reviewed both hunting outcome labels and all three Patreon captions. Confirmed both result lookups and six native !t echoes statically, with the 24 protected source operands intact. The same Patreon copy is planned for gui/main_menu.png and images/add.png. The pinned Sam door plan at day23.rpy:566:5 reports unreadable markings and retains the narration's name-and-rank claim. Art and in-game display remain unverified.",
+        "Carried source and integration concerns remain outside this clean text delta. At script.rpy:2159:6 the empty-name fallback follows the two greetings. The Polish string table contains the Player lookup, while script.rpy:2156:44 and script.rpy:2162:20 still use raw defaults in the original consumer and the inspected activation recipe handles only ruso. The carried calibration concern at tl/None/common.rpym:1090:9 records untranslated dynamic control/kind payloads. No new semantic coverage or runtime acceptance is claimed for those IDs."
+      ]
+    },
+    "receiptSHA256": "57cabfea83292f4eb951c6aa6ae0c4b9f539ac14c93d6cf2f1a9ace89ae6251e",
+    "reviewedIds": [
+      "day19.rpy:837:6",
+      "day24.rpy:1635:6",
+      "day24.rpy:1636:7",
+      "day24.rpy:1637:7"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "167ad3baddbeac2c2fe265a225e07dbeff545ef29d61c4210dce95ecb0ac9720",
+        "reviewedRows": 4
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "4 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "2f4fb4947e9027c69af9149af251672256f72c08afc48e4325873a4fd0529bf2",
+      "candidateCorpusSHA256": "16f64a63e184af2001df074ca48d240c06ae8755049155c4711aab31219a6c67",
+      "adjudicationSHA256": "c98c517c08271725bdc284f7039dee2de97c3f62b3301c4fc23ea74a64f206cb",
+      "coverage": {
+        "initialClosure": 3648
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "cc4207c1e84305448e41b0f107f616d545622b75873694254ffc2e16a0757b6b",
+      "candidateCorpusSHA256": "534f7b8d89376424ea32118ab4577b7fdf9687a3422300a7b3c87af693aaca44",
+      "adjudicationSHA256": "0e888bbf0ea7d42fe9792c9c42cfa80c0396f61af73b8108229480f062a50a86",
+      "coverage": {
+        "corrected": 126,
+        "new": 293,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 424
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "942c6761273e7259e19c9132fb08f89f9c4ba42496e0009ec90192439597921f",
+      "candidateCorpusSHA256": "13884c937a8b7a186120abbd75b3ad516a306cdbf6d7d848cfa2951818ec815e",
+      "adjudicationSHA256": "df50a41d1908d690ed9373c81f0ab489a55e82a5fc6aef2db9baaddbeff50294",
+      "coverage": {
+        "corrected": 15,
+        "new": 26,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 41
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "fab2ea994fc0df8dd9f33466d174678647b2e2dd2d9a5e3549f6cb9893572168",
+      "candidateCorpusSHA256": "7868fe38a11d5e53075cb13e150234966851195dd9f379736ddcb056219bd575",
+      "adjudicationSHA256": "cf8607e6074f0f50679eb99e6943aadd0d8e1ac4bc8fcf794b4d8d47070b2394",
+      "coverage": {
+        "corrected": 3,
+        "new": 1,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 4
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The possessive su leaves the owner of the profiles unstated. The frozen Polish keeps both links and their menu location without naming an owner."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The Spanish says warning lights began to sound. The Polish retains an audible warning without asserting a specific device, and keeps the enemy lock and missile launch."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "«Las malditas llenador de proteína» is malformed. The following description establishes Federation protein rations, while this line does not establish a particular product clearly. The broad Polish wording preserves the comparison and the insult."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The narrator explicitly says Dax here while the neighboring speaker tags remain nn. Keep that authored split between narration and anonymous label."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "The alternate branch repeats the same early narrator name alongside nn. Keep the line and the still-anonymous speaker label as written."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence is malformed and leaves the exact timeframe of the comparison uncertain. The Polish conveys respite from Federation rations without fixing how long the player had gone without other food."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The Spanish has a malformed clause and locates the contact at a buttock. Preserve the unresolved physical action and avoid inferring penetration or deliberate pressure."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "Sus does not establish whose comrades are meant. The neutral Polish phrase preserves the deaths and avoids selecting a possessor."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The real scene has the player suggest looking for algo más and supplies no explicit plural food referent. «Są bardzo smaczne» properly leaves it open."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The m line uses first person, while the action in day22.rpy:203:5–204:5 gives the kill to Dax. Keep the passive and tentative offspring link, without deciding which attribution the author intended."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "Unidad carmesí and escuadrón escarlata name the same assignment in context, as Manfred’s introduction confirms. The localization follows the pinned squad name."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "En la primera hora can scope to dispatch or loss. The frozen Polish follows the phrase's attachment directly after enviados and leaves the time of the losses open."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source trails off with como si fuese and names no comparison. The Polish retains the complete factual clause without inventing the missing image."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Speaker code a, also used by Angela as Red 2 in this simulator sequence, addresses Red 2 explicitly. Keep the source assignment and Czerwony 2. The script supplies no basis to substitute Red 3."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "Ya no estaba supplies no explicit antecedent. The Polish follows the later exchange about Angela while keeping the person unnamed here. The call immediately before the blast has the shared Red 4 binding, so it does not on its own settle the identity."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "The instruction assigns giving the green light to Li, but Li announces readiness and the lieutenant gives the actual start cue at day27.rpy:1500:6. «Na zielone światło» preserves the timing without assigning conflicting agency."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original speaker code is d, but Sam searches for the book on the next beat. The Polish leaves the first-person speaker unnamed and the script attribution should remain as authored."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "This second request for a stick follows the broom-handle lesson. The source gives no reason for needing another implement, and the candidate keeps the callback open."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The preceding line describes a newborn and this line calls the same image a healthy fetus. The frozen Polish preserves both claims in sequence."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The source writes Kaelius at day30.rpy:59:12 and Kealius here in the same escort sequence. Both spellings survive. The text gives no basis to normalize the second one."
+    },
+    "day30.rpy:1155:8": {
+      "id": "day30.rpy:1155:8",
+      "reason": "«Un Calystria» does not establish whether the name marks a family or another affiliation. The edited miano preserves the pledge without asserting a lineage."
+    },
+    "day20.rpy:743:5": {
+      "id": "day20.rpy:743:5",
+      "reason": "The ensuing bedtime transition at day20.rpy:754:5 and the anonymous dream call at day20.rpy:757:8 fall outside the packet set. The canonical glossary leaves the speaker of «Ven a casa» unidentified. Add this specific transition and callback to the next closure so it can be checked against day21.rpy:861:8 and the other memory voices."
+    },
+    "day23.rpy:563:7": {
+      "id": "day23.rpy:563:7",
+      "reason": "Missing closure dependency for the Sam-door asset plan. The original day23.rpy:564 loads samdoor as the escort finishes this rank/name introduction. Include day23.rpy:565:5 (arrival context) and especially day23.rpy:566:5 (door text claimed to give his name and rank) in the next packetized closure. Keep the narration even though the pinned asset plan records no readable name or rank in the artwork."
+    },
+    "day24.rpy:1641:7": {
+      "id": "day24.rpy:1641:7",
+      "reason": "This nn line preserves the unidentified radio label. The preceding three nn lines at day24.rpy:1632:7, day24.rpy:1633:7 and day24.rpy:1634:7 are outside the packet set. Include them in the next closure to verify the FTB Katiusza role-only introduction under the same anonymous label. Aleksiej names Lydia beforehand in a separate line."
+    },
+    "day24.rpy:1989:8": {
+      "id": "day24.rpy:1989:8",
+      "reason": "The shared sof voice code establishes a woman here only. The post-shot surrender at day24.rpy:2007:8 and its attribution context at lines 2001–2008 are absent from the packet set. Include the translatable parts of that exchange to verify that the Polish does not assign the second call to the same woman or another specific speaker."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "Teniente Dan is explicit here. The later teniente segundo is explicit at day26.rpy:959:6, and the source also uses Cabo Dan in other scenes. Preserve the three authored rank distinctions."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The interjection and the next line are both bound to d even though Sam has been the interlocutor and immediately searches the shelves. Preserve the first-person wording and source binding."
+    },
+    "day29.rpy:734:6": {
+      "id": "day29.rpy:734:6",
+      "reason": "Aspirante is an explicit form of address. «Antoine, uwaga» keeps the command tone and avoids marking uncertain gender, but drops the candidate role. A natural Polish vocative that preserves both was not established."
+    },
+    "day29.rpy:1658:7": {
+      "id": "day29.rpy:1658:7",
+      "reason": "«Ese intento» is malformed in this reply. The following complaint about the controls supports reading it as Eso intento. «Próbuję!» leaves the exact preceding maneuver unstated."
+    },
+    "day7.rpy:188:25": {
+      "id": "day7.rpy:188:25",
+      "reason": "The split menu depends on the narration at day7.rpy:186:21. I inspected the original lead-in and its frozen Polish «myśląc o…» as context for this and the two other locative options. Include that missing lead-in as a packet row at the next closure if these choices are revisited."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish Page Down abbreviation is paired with rollback help. The frozen Page Up follows the actual rollback key in the installed Ren’Py 00keymap.rpy."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The Spanish Page Up abbreviation is paired with forward help. The frozen Page Down follows the actual rollforward key in the installed Ren’Py 00keymap.rpy."
+    },
+    "script.rpy:2159:6": {
+      "id": "script.rpy:2159:6",
+      "reason": "The name is stripped and capitalized before the two greetings, but the Spanish source applies the empty-input fallback after both greetings. Empty input can leave an empty name in both lines. Preserve interpolation in each line and keep the source sequencing defect separate from the missing Polish lookup."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "reason": "Missing Polish consumer binding in the frozen native export. «Gracz» is present in the Player lookup, but original script.rpy:2156 supplies the raw Player default to renpy.input. The repository activation recipe switches this operand only for ruso. A Polish source-activation binding or equivalent is needed for the default to be visible."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The same missing Polish activation binding affects the blank-input fallback assignment. The original assigns literal Player and the existing string lookup alone does not translate an assignment. Preserve the Myname key and the exact empty-string comparison while repairing the display binding."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "Both protected fields survive in the Polish string. The original calibration loop supplies raw SDL control names and hard-coded button/axis to the screen, so English may appear inside the translated sentence. Full Polish display requires a separate rendering map for values passed to [control!s] and [kind] by _gamepad_control. Preserve the raw control keys used for calibration."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish help incorrectly repeats corta for watch long. The complete representation is confirmed by the separate long command help and the installed console’s watch_long handler. Keep the exact command syntax and corrected description."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The speaker of the recurring home summons is unconfirmed in the Spanish canon and remains anonymous in the scene. Keep the established callback without supplying an attribution."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The script keeps the shared radio label after the shot, so the surrender announcement remains unattributed within the ninth squad. The following narration identifies the person shot but does not identify this speaker."
+    },
+    "day27.rpy:2070:5": {
+      "id": "day27.rpy:2070:5",
+      "reason": "The source says reparación. The scene and adjectives support the reading respiración already used in Polish. The source typo remains in the frozen Spanish, with no locale correction warranted."
+    },
+    "day24.rpy:1636:7": {
+      "id": "day24.rpy:1636:7",
+      "reason": "Dependency for the next repair closure: day24.rpy:1637:7 is absent from the frozen closure. This intervening request to connect the caller to Commander Lehmann directly explains the communications-officer question and the player’s reply that his commander is off the bridge. Include that one intervening row and keep the role/name/rank sequence through day24.rpy:1639:6 together."
+    }
+  }
+}

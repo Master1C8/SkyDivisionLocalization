@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "Automatyczne odczytywanie wyłączone.",
-  "tl/None/common.rpym:10:9": "Włączono kopiowanie odczytywanego tekstu do schowka. ",
+  "tl/None/common.rpym:10:9": "Włączono kopiowanie tekstu do schowka. ",
   "tl/None/common.rpym:14:9": "Automatyczne odczytywanie włączone. ",
   "tl/None/common.rpym:18:9": "suwak",
   "tl/None/common.rpym:22:9": "wybrano",
@@ -16,7 +16,7 @@
   "tl/None/common.rpym:62:9": "DejaVu Sans",
   "tl/None/common.rpym:66:9": "OpenDyslexic",
   "tl/None/common.rpym:70:9": "Skala rozmiaru tekstu",
-  "tl/None/common.rpym:74:9": "Przywróć ustawienia",
+  "tl/None/common.rpym:74:9": "Resetuj",
   "tl/None/common.rpym:78:9": "Skala odstępów między wierszami",
   "tl/None/common.rpym:82:9": "Tekst o wysokim kontraście",
   "tl/None/common.rpym:86:9": "Włącz",
