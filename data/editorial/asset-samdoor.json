@@ -1,0 +1,23 @@
+{
+  "scene": "samdoor",
+  "claimInNarration": "day23.rpy:566:5",
+  "sceneUse": "day23.rpy:564",
+  "sceneDefinition": "script.rpy:435",
+  "source": "images/vehicles/interior/samdoor.png",
+  "sourceSHA256": "e1d6188c0c13b5f0ef6aa05da13884edcfc769cce4040ccc47de8e582e3f676a",
+  "sourceSize": [1840, 1160],
+  "assetOCR": "No observations in the initial corpus scan.",
+  "preparedReview": [
+    {
+      "boundsInSource": null,
+      "size": [1280, 807],
+      "sha256": "28617565b423c32ab2ba17df45fefc4f6f1a600d410643b90f7b76a002d5dc2f"
+    },
+    {
+      "boundsInSource": [850, 475, 130, 130],
+      "size": [130, 130],
+      "sha256": "cb66c8f36886efd7aad863ad1ac142ee8618d63a20216322d38ab6bc78872587"
+    }
+  ],
+  "result": "The full artwork has no legible plaque. The keypad display crop contains tiny unresolved markings and offers no readable name or rank. Preserve the translated narration. Artwork display remains unverified in game."
+}

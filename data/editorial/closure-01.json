@@ -1,0 +1,37 @@
+{
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "firstDraftCorpusSHA256": "941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d",
+  "resultCorpusSHA256": "b5db717fbfe68a259acf0c010e3bfd9e8560b7710dcb96149bbe40ca95f23c36",
+  "adjudicatedChangesSHA256": "e0b6b7651763ea7bf38ff190428640508efa86488746cc080683630083a44d0f",
+  "dependencySpecificationSHA256": "5663639d904c775dc185e45f6976db3e23412a0af20a2e90724f838f567b5e36",
+  "sidecarSHA256": {
+    "data/editorial/asset-samdoor.json": "7932eeda14630c15df2c5b9dab46e5a66b666c25e7b2acbf01766bf4faefbcb5",
+    "data/special-scenes.json": "8c4c91d7d91bbcb3b260a7fdab2e4797da813ee02292ac7ffba65632493ff414"
+  },
+  "counts": {
+    "changed": 459,
+    "closure": 2177,
+    "context": 1258,
+    "repetitions": 506,
+    "glossary-referents": 215,
+    "runtime-bindings": 463,
+    "mandatory-regressions": 847
+  },
+  "newline": "LF with final newline",
+  "fileSHA256": {
+    "changed-ids.txt": "51d8ae6ce3efde9b206009f6ef882cf614fc5baccc88134fa90aaa60de71e576",
+    "closure-ids.txt": "74008b33fdfa3f14b6d3b6a0edf4018fd9fe7fe85662ed989d8416040f8796de",
+    "concept-ids.json": "e44ac6fef6e94ff3ad6801945ba18328bbe6cfbf8c3a88edd31b2454770ec959",
+    "context-ids.txt": "5a69b365c369dab503dbe8734fd3be62303d8a8546215170d9f65644f2eda47d",
+    "display-mappings.json": "c419379a35d01b42d04e58dce2417edecbe69f7bc3b9482fff5915243a341d05",
+    "glossary-referents-ids.txt": "63d6a50c9c5795d7c24e1e4b3e33e9ddcbf071ef4b377e12da94ed01762f2418",
+    "mandatory-regressions-ids.txt": "17827a4eb531ff9f573945776e3fcb4b539fa71010567ce605b51ea3a66ca615",
+    "repetitions-ids.txt": "c862ba32c5aae8d09650b4d20492d0ee5ffbcb15181d2625fbfecf356fe081a9",
+    "review-rows.json": "a622c75345a44b2a06c4be8594525f5e61c044b08a3c9cab315fa97a1bde14d5",
+    "runtime-bindings-ids.txt": "5117d95d7c39f7ec09996b80385d04f17ed51264692c748e1c628ec1fb2c4bdb",
+    "runtime-context.json": "d2847537523d138fa915a2d75a367b7189547540d23df38d2ea3023c1f8f3f88"
+  },
+  "independentReview": "pending"
+}

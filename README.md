@@ -6,9 +6,49 @@ December 11, 2026. Target: Russian (`ru`) standard localization for Sky Division
 
 | Locale | Phase | Translated / total | Glossary | Editorial | Fonts | Textures | Build | Runtime | Visual | Screenshot upload | Screenshot review | Release | Blocker and next action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ru | probe | 0 / inventory pending | Existing layer verified locally and published | Not started | Default font lacks Russian. A bundled font covers the sample statically | Inventory pending | Not run | Not run | Not run | Out of scope | Out of scope | Not started | Await the owner's decision on proceeding with static-only evidence, then build the source inventory if authorized. |
+| ru | text accepted | 14,340 / 14,340 script occurrences | Pinned 87-entry Russian layer | Clean independent 76-position delta | Static cmap check on the accepted text | Two copies of the promo wording mapped | Not run | Not run | Not run | Out of scope | Out of scope | Not started | Local text delivery verified. Localized artwork and in-game verification remain open. |
 
 The reviewed 87-entry Russian glossary is pinned to SiteForMods commit `061682935aebef8f82ab6ccd08547eafb82c0779`, canonical source fingerprint `c643bd5dbbadfa12c9508a8008755ee3d15a8362b4c5acc0112af8c5e6ea3413` and compact Russian layer SHA-256 `0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129`. See `data/games/sky-division/glossary-translation-review.md` in the master checkout. Preserve scene-specific gender uncertainty and reveal timing. Glossary terms are not a substitute for the complete source inventory.
+
+## Source and Russian text
+
+The owner directed translation first and font verification after the text stage on December 11, 2026. The existing static probe remains evidence of the known font risk. CLI development continues without building or running the game.
+
+- `tools/inventory.py` scans the 44 authored source files, records non-text code in per-file protected skeleton digests and pins 58 bundled framework scripts. It separates 14,340 visible occurrences from 2,389 protected quoted values. The 72 framework-only fallbacks are from the current engine scripts, since the Spanish framework catalogue has no entry under those keys. Gameplay narrative is directly from Spanish.
+- `tools/native-bindings.py` reads inert compiled AST records without importing the engine. The final mapping contains 13,568 unique native dialogue/narration IDs with matching wording and speaker data and checks all 226 choice captions against the compiled menus. This comparison caught 102 quoted animation resource names that are now protected.
+- `data/special-scenes.json` binds the state echoes, player name, identity and child-label cases, resource choices and Patreon artwork to source IDs. OCR triage covered 1,225 stills, then all 86 candidates at higher accuracy, and 312 samples from all 23 videos. The two foreground promo assets share three phrases. Classroom board marks are decorative; the media scan does not certify in-game readability or exclude transient text between the sampled frames.
+- `locales/ru/001-opening-and-shared-scenes.json` through `119-engine-renderer-and-console.json` hold all 14,340 visible translated occurrences, including all game and engine UI. `locales/ru/display-mappings.json` holds the two Russian hit/miss labels and Russian promo wording. The 348 prologue rows and every authored script row from Day 2 through Day 30 are present. All 182 patron display names retain exact source spelling and spacing, with only the rank label translated. The original stores both Days 24 and 25 in `day24.rpy` with the Day 25 heading at line 2439. The draft also includes the shared result echoes and 41 foraging choices. The `!t` route names the same underlying result variable and localizes only the display value. Branch keys and rewards remain protected.
+- Draft terms used beyond the approved glossary include «астратарус» for the cavalry commander, «Шексаду» in the song of the abandoned sheera, «узза» for the fruit and its drink, «гон» for the kergha mating cycle, «нудлуус» for the blue-shelled sea creature, and «митирл» for the named mineral (including its recurrence in Day 21).
+- Source continuity observations for review: `day26.rpy:2463` assigns the line to Angel (Red 2), although the spoken instruction also addresses Red 2. `day27.rpy:1499` assigns Li Wei’s simulator response to the Lydia character code. In `day29.rpy:593` and `:596`, the character code is `d` in an exchange whose context points to Sam. The draft preserves these authored bindings and source references. The escort on Day 30 names the same person as Kaelius at line 59 and Kealius at line 221. The proposed Russian wording follows the first spelling, «Каэлиус».
+- Run `python3 -B tools/inventory.py ~/Downloads/skydivision.app work/script-inventory-v4.json` to reconstruct the inventory, or add `--verify` to compare it with an existing copy. Expected SHA-256 `cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03`. Run `python3 -B tools/native-bindings.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/native-bindings-v4.json` for a new binding export. Expected SHA-256 `4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480`. Verify the completed draft with `python3 -B tools/check-text.py work/script-inventory-v4.json locales/ru --complete`.
+
+## Editorial review
+
+The semantic pass covered all 14,340 script occurrences across 119 batches and all five authored display mappings. The receipts in `data/editorial/` retain exact reviewed IDs and first-draft hashes. The pass proposed 457 corrections. Adjudication revised 11 of those proposals and added two linked corrections, for 459 changed positions in the first independent-review candidate. `data/editorial/decisions-01.json` records the adjudication.
+
+`data/editorial/closure-01.json` pins the 2,177 review positions and the component hashes. The closure includes same-block neighbors, exact repetitions, terminology and referent dependencies, sibling menu choices, shared lookup keys, the mandatory regressions, and separate source statements and protected context. Two runs produced byte-identical files. `data/editorial/independent-01.json` records the completed independent review of candidate `b5db717fbfe68a259acf0c010e3bfd9e8560b7710dcb96149bbe40ca95f23c36`.
+
+The accepted text in `locales/ru` incorporates all 41 independent findings. `data/editorial/decisions-02.json` records the adjudication. `data/editorial/closure-02.json` pins the exact 76-position follow-up, formed from corrected, newly dependent, and explicitly invalidated positions. `data/editorial/independent-02.json` records the clean delta on corpus digest `5ddf1703c519c080377a27ba7965bb527fef3ff4e5bc48fe3f11b0a97e321c28`. Two independent static exports of its native files matched byte for byte. The native manifest digest is `f932aff94076fbbcddaf1f923c8d7f8beac63ec72216afe72c9cf30e4f91927c`. `data/editorial/first-draft-reverse.json` restores the exact authored first draft for reproducing both reviews.
+
+Run these text-only commands from the project root. Each output named by a command must be new. Use a new audit output directory if the existing directories already hold review evidence.
+
+```sh
+python3 -B tools/check-review-progress.py work/script-inventory-v4.json work/native-bindings-v4.json
+mkdir -p work/editorial-pass-01
+python3 -B tools/prepare-editorial.py work/script-inventory-v4.json work/native-bindings-v4.json work/editorial-pass-01/accepted
+python3 -B tools/freeze-editorial.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/native-bindings-v4.json work/editorial-pass-01/accepted work/editorial-pass-01/closure
+mkdir -p work/editorial-pass-02
+python3 -B tools/prepare-editorial.py work/script-inventory-v4.json work/native-bindings-v4.json work/editorial-pass-02/accepted --include-independent
+python3 -B tools/freeze-editorial.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/native-bindings-v4.json work/editorial-pass-02/accepted work/editorial-pass-02/closure --previous work/editorial-pass-01/accepted/ru work/editorial-pass-01/closure
+python3 -B tools/export-native-text.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/native-bindings-v4.json work/editorial-pass-02/accepted work/editorial-pass-02/native-with-activation
+python3 -B tools/write-activation-patch.py ~/Downloads/skydivision.app work/editorial-pass-02/native-with-activation work/editorial-pass-02/activate-ru.patch
+```
+
+The static native export has 13,568 dialogue bindings and 685 unique lookup keys for 774 uses, including the two hunt-result display strings. The exporter preserved the authored `d 8` speaker attribute. Static source comparison confirmed preservation of the branch comparisons, player-input normalization, and existing language actions. The output's `activation.json` carries exact source edits for the «Русский» action and localized default player name, 25 font styles for `ruso`, the legacy scaffold file list and the artwork wording. The original blank-name fallback occurs after two visible substitutions. The text adaptation preserves this ordering. The runtime, visual and localized texture gates remain open.
+
+The activation patch SHA-256 is `6a0c2a72baf4f7f8d95a31f52ab2da34dfef890106f4de4e637fd652434af0f7`. The generator verifies all native-export files against the manifest accepted in the independent audit and both base scripts against their original hashes. `git apply --check` passed against the read-only game directory. The in-memory application and reversal matched the accepted edited and original bytes.
+
+The Day 23 office-door narration triggered a second static asset inspection. The artwork has no readable name or rank, and its small keypad display remains unresolved at source-pixel scale. The translated narration carries the nameplate reference. See `data/editorial/asset-samdoor.json` for the scene binding, source hash and inspected crop.
 
 ## Static feasibility evidence
 
@@ -28,12 +68,33 @@ Probe inputs, SHA-256:
 - `game/futurarener.regular.otf` `6f26f2a2831e4840a4ed6760fca9d3a883a5350c8a6f75f439a23817748b720c`
 - `renpy/common/DejaVuSans.ttf` `3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22`
 
+### Static coverage of the complete Russian draft
+
+Corpus digest `941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d` covers the first draft and its display mappings in file-name order. The corrected candidate has the same code-point counts and coverage results shown below. Run `python3 -B tools/check-font-coverage.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/editorial-pass-02/accepted/ru` for the candidate. The check uses Fontconfig to read the font character maps and excludes Ren’Py controls and unresolved dynamic input.
+
+| Bundled face | Draft code points | Result |
+| --- | --- | --- |
+| FuturaRener Regular | 83 / 152 | Existing dialogue and interface face has no Russian alphabet coverage. |
+| DejaVu Sans Book | 152 / 152 | Candidate for Russian dialogue, speaker labels, interface, and result display. |
+| DejaVu Sans Bold | 152 / 152 | Covers the draft where a bold face is needed. |
+| OpenDyslexic3 Regular | 145 / 152 | Missing the combining acute accent, numero sign, and five interface symbols. Accessibility surfaces require a fallback for these code points. |
+
+The count includes 141 dialogue and name characters, 113 authored interface characters, 124 engine interface characters, 11 hunt-result characters, and 32 promo lettering characters. Some characters occur in multiple surfaces. The check measures glyph availability. Wrapping, clipping, dynamic name input, and native language switching remain untested.
+
+The bundled OpenDyslexic transform deliberately excludes Cyrillic from its own range and falls back to the input style face for uncovered code points. The Russian style export supplies DejaVu Sans on that path. Both facts come from static inspection of `renpy/common/00accessibility.rpy` and the exported font rules.
+
 ## Process binding
 
 Use the shared stage IDs in SiteForMods `tools/codex-skills/shared/ROUTING.md` (`75fac761503c8cfdeee6281629fa158ce6661f8acaf02e225cee4a66861aa093`), `CHECKPOINT.md` (`fdb88111908321723457532f3e282ac71af8748723db955d6fd21cc3c6ea4712`) and `EARLY-PROBE.md` (`834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237`). The local instruction documents are `~/.codex/instructions/game-localization-prompt.md` (`d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e`) and `game-localization-audit-workflow.md` (`3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129`).
 
-The `scope` stage confirms the local read-only source bundle, the target language and the reviewed glossary. The `probe` stage uses static script inspection and local font coverage. CLI localization is text-only. No instance of the game, engine, installer or runtime may be run in this workflow. The eventual corpus, ID mapping, full preserve-exactly set, special-scene registry, adaptation recipe and checks are pending until the `source` stage. Use `./vnrevival glossary work sky-division ru` and `./vnrevival glossary check` in the master checkout for the `glossary` stage. Follow the universal semantic and independent-diff protocol at `editorial`. The `resources`, `package`, `runtime`, `screenshot-upload`, `screenshot-review` and `delivery` gates are tracked separately. Production game publication, visibility, deployment and mod upload are outside this task.
+The `scope` stage confirms the local read-only source bundle, the target language and the reviewed glossary. The `probe` stage uses static script inspection and local font coverage. CLI localization is text-only. No instance of the game, engine, installer or runtime may be run in this workflow. The eventual corpus, ID mapping, full preserve-exactly set, special-scene registry, adaptation recipe and checks are pinned under the source and translation paths above. Use `./vnrevival glossary work sky-division ru` and `./vnrevival glossary check` in the master checkout for the `glossary` stage. Follow the universal semantic and independent-diff protocol at `editorial`. The `resources`, `package`, `runtime`, `screenshot-upload`, `screenshot-review` and `delivery` gates are tracked separately. Production game publication, visibility, deployment and mod upload are outside this task.
 
-Coordinator verified as GPT-6.2 Sol (medium) from the current turn journal. Existing localization reviewed from local files only. No additional model calls, game execution or translation generation were launched.
+The coordinator and independent reviewer used GPT-6.2 Sol (medium). The review reports bind the reviewer to both audit cycles. The game runtime and visual checks are unrun.
 
 A bounded byte-preserving text round trip decoded and re-encoded one quoted UTF-8 field per surface in memory and compared the complete source file afterward. The untouched source still matches the hashes above. Cases: dialogue `script.rpy:2174`, choice `script.rpy:2139` and language menu `screens.rpy:312`. The dialogue speaker code can abut the opening quote, so a future extractor must accept that form. This test did not compile, package, run or render a locale.
+
+### Russian-scoped font binding
+
+The bundled parser registers `translate <language> style` as a language-specific style change. The bundled language-change path restores the base style backup, applies the selected language's overrides, and rebuilds styles. The export includes 25 `translate ruso style` bindings derived from the authored font roles, including `default`, `say_label`, `say_dialogue`, `choice_button_text`, `button_text`, `input`, and `input_prompt`. The «Русский» menu entry uses the bundled DejaVu Sans on the existing language-selection screen. Layout and actual language switching remain untested.
+
+Engine source anchors: `renpy/parser.py` SHA-256 `6907224da10020b55a9da73263d85c4201b22249c27996352db8c860be9db7ab`; `renpy/translation/__init__.py` SHA-256 `607efc17123977ecaf7746e89a6ee4c2a8d9381574861d183327aff5690943c0`. The source files were read from the original bundle. No game, engine, or installer executed.

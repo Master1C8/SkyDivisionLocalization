@@ -1,0 +1,31 @@
+{
+  "independentReportSHA256": "715d708a36b262ff226c8fbd7e0293912dddc32ab6e6befefcd407a3d711fd0c",
+  "previousClosureSHA256": "6057f842e3019f89ac1f43c433d6176aa6ddff9d52100b96fff0b96311750402",
+  "reviewedFindings": 41,
+  "defaultDecision": "accept",
+  "revisions": {
+    "day26.rpy:5332:6": {
+      "text": "«Ангел» — моё прозвище. Настоящее имя у меня другое.",
+      "reason": "Retain the explicit distinction and the already-reviewed typographic treatment of the nickname."
+    },
+    "day29.rpy:1798:5": {
+      "text": "Дав кукле немного потанцевать, Дакс стал её трясти. Кукла принялась лягаться и махать кулаками.",
+      "reason": "The doll is the one dancing, as Dax demonstrated in the previous lines. Keep the subsequent kicking and punching separate."
+    }
+  },
+  "dismissals": {},
+  "explicitInvalidations": {
+    "day16.rpy:1124:6": "The introduced animal companion determines the referent in the corrected chorus.",
+    "day16.rpy:1134:6": "The attack establishes who was wounded in the corrected chorus.",
+    "day16.rpy:1150:6": "Pronoun chain from the revised first refrain.",
+    "day16.rpy:1209:6": "Pronoun chain from the revised second refrain.",
+    "day16.rpy:1214:6": "Pronoun chain from the revised second refrain.",
+    "day16.rpy:1215:6": "Pronoun chain from the revised second refrain.",
+    "day16.rpy:1230:6": "Pronoun chain from the revised forgiveness line.",
+    "day16.rpy:1247:6": "Contextual explanation of the relationship to the shira in the revised refrain.",
+    "day16.rpy:1259:14": "Explanation of the companion's suffering and the referent in the revised refrain.",
+    "day26.rpy:5139:8": "The repeated wording about going home follows the player's corrected report about Arthur.",
+    "day27.rpy:1451:6": "This line preserves the candidate role after the preceding corrected cadet address.",
+    "day29.rpy:735:6": "Formal follow-up to the restored title in the address to Antoine."
+  }
+}

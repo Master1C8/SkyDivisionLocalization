@@ -1,0 +1,53 @@
+{
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "firstDraftCorpusSHA256": "941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d",
+  "resultCorpusSHA256": "5ddf1703c519c080377a27ba7965bb527fef3ff4e5bc48fe3f11b0a97e321c28",
+  "adjudicatedChangesSHA256": "dda5b455ea6d3b73453231c642e5a5d21da03f47043cc8419a001e79ef264c75",
+  "dependencySpecificationSHA256": "5663639d904c775dc185e45f6976db3e23412a0af20a2e90724f838f567b5e36",
+  "sidecarSHA256": {
+    "data/editorial/asset-samdoor.json": "7932eeda14630c15df2c5b9dab46e5a66b666c25e7b2acbf01766bf4faefbcb5",
+    "data/special-scenes.json": "8c4c91d7d91bbcb3b260a7fdab2e4797da813ee02292ac7ffba65632493ff414"
+  },
+  "counts": {
+    "changed": 475,
+    "closure": 2210,
+    "context": 1284,
+    "repetitions": 523,
+    "glossary-referents": 260,
+    "runtime-bindings": 484,
+    "mandatory-regressions": 847
+  },
+  "newline": "LF with final newline",
+  "fileSHA256": {
+    "changed-ids.txt": "59d8a1b7c368b502bb9b6ad95068116d8934a88fae58b7036f4f84151e72b760",
+    "closure-ids.txt": "71a11338918d114cb46b624a1ea000f28c10d6e88b350bae92f3efe6b73e272d",
+    "concept-ids.json": "51c3ce1628bc37ee5f93ebc65d7885bc557d37efb146ba824455e822fcb1cab6",
+    "context-ids.txt": "eb38ea05bfd0d335dd6dadb0ffd611310ea0182dbea06428c73e05d669116ad4",
+    "corrected-ids.txt": "6c1c407d2e10bf23a6efaeb11aa4aa7bee5f92632175f070f71f3e5331e2e21d",
+    "delta-review-ids.txt": "6518f3752ef01f7eb58defab4acfadf1323cf05a2b40dcbc4aa18092e3657a24",
+    "delta-review-rows.json": "76b03f1f21363bbac715b7a5225131757ca731b556e53bf3a9265729dafe0165",
+    "display-mappings.json": "c419379a35d01b42d04e58dce2417edecbe69f7bc3b9482fff5915243a341d05",
+    "explicitly-invalidated-ids.txt": "732384cd296260e31f27d58f42b278bc417f7b8d093210cea0050b79964e87f3",
+    "glossary-referents-ids.txt": "5ca5936c27aba50e6793d837bc4ec024e858d18844560302318a611eec098d8c",
+    "mandatory-regressions-ids.txt": "17827a4eb531ff9f573945776e3fcb4b539fa71010567ce605b51ea3a66ca615",
+    "new-dependency-ids.txt": "602088791278d4bc2b948e37fafe971bafe728265560a28f6593f8e23c7ca86c",
+    "removed-dependency-ids.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repetitions-ids.txt": "7dcd17127632fa48482abb7bb59217ad27f62c3f0340e03c8d3b1e5578f0ef4f",
+    "review-rows.json": "9e44f978bbc7a8c9ddd851b12899f8c923d0b4b1630c0866b601e1d9878bb8b4",
+    "runtime-bindings-ids.txt": "6d76a657a52f14c6cf9db5e72a72866b0970da1c068a0fa9084266795978ccb3",
+    "runtime-context.json": "af85f57272172fba3ca230f64387033e227039bcb12cda63f64c32a8ea680cfc"
+  },
+  "independentReview": "pending",
+  "previousClosureSHA256": "6057f842e3019f89ac1f43c433d6176aa6ddff9d52100b96fff0b96311750402",
+  "previousCorpusSHA256": "b5db717fbfe68a259acf0c010e3bfd9e8560b7710dcb96149bbe40ca95f23c36",
+  "deltaSpecificationSHA256": "a2641c319dd37d049444c21a31619630d0e7075da5d08a2bc4cf988523fc9181",
+  "deltaCounts": {
+    "corrected": 41,
+    "new": 33,
+    "removed": 0,
+    "explicitlyInvalidated": 4,
+    "review": 76
+  }
+}

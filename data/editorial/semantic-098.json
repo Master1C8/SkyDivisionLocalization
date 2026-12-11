@@ -1,0 +1,73 @@
+{
+  "version": "18.0",
+  "locale": "ru",
+  "sourceLocale": "es-419",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "firstDraftCorpusSHA256": "941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d",
+  "reviewer": {
+    "role": "coordinator",
+    "model": "GPT-6.2 Sol",
+    "reasoning": "medium"
+  },
+  "previousAcceptedHashes": null,
+  "semanticReviewComplete": false,
+  "independentReview": "pending",
+  "packets": [
+    {
+      "target": "locales/ru/098-day-27-night.json",
+      "targetSHA256": "d612a807acfc87797581fa10886a6d70694bc03440b67339588e446a5bd4661f",
+      "reviewIds": [
+        "day27.rpy:2162:10",
+        "day27.rpy:2164:9",
+        "day27.rpy:2167:10",
+        "day27.rpy:2170:10",
+        "day27.rpy:2173:10",
+        "day27.rpy:2174:10",
+        "day27.rpy:2175:10",
+        "day27.rpy:2177:9",
+        "day27.rpy:2178:10",
+        "day27.rpy:2179:10",
+        "day27.rpy:2181:10",
+        "day27.rpy:2183:9",
+        "day27.rpy:2186:10",
+        "day27.rpy:2187:10",
+        "day27.rpy:2188:10",
+        "day27.rpy:2191:9",
+        "day27.rpy:2193:9",
+        "day27.rpy:2194:10",
+        "day27.rpy:2197:10",
+        "day27.rpy:2200:9",
+        "day27.rpy:2203:10",
+        "day27.rpy:2206:10",
+        "day27.rpy:2209:10",
+        "day27.rpy:2215:9",
+        "day27.rpy:2219:9",
+        "day27.rpy:2220:10",
+        "day27.rpy:2224:10",
+        "day27.rpy:2225:9",
+        "day27.rpy:2226:9",
+        "day27.rpy:2229:10",
+        "day27.rpy:2230:9",
+        "day27.rpy:2234:10",
+        "day27.rpy:2235:10",
+        "day27.rpy:2239:9",
+        "day27.rpy:2242:9",
+        "day27.rpy:2246:9",
+        "day27.rpy:2250:9",
+        "day27.rpy:2251:10",
+        "day27.rpy:2254:10",
+        "day27.rpy:2255:10",
+        "day27.rpy:2258:10",
+        "day27.rpy:2260:6",
+        "day27.rpy:2261:6"
+      ],
+      "findings": [],
+      "notes": [
+        "Review covers the alternate encounter after the shared setup on Day 27. Preserve the partner roles, pauses and order of the dialogue. The last two unindented speech slots are shared sleep markers after the branch."
+      ]
+    }
+  ],
+  "reviewedOccurrences": 43
+}

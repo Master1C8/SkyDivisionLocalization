@@ -1,0 +1,20 @@
+{
+  "concepts": {
+    "Shexadu's companion in the song and its explanation": {
+      "sourcePath": "day16.rpy",
+      "lineRange": [1124, 1259],
+      "sourcePattern": ".",
+      "anchors": ["day16.rpy:1124:6", "day16.rpy:1140:6", "day16.rpy:1204:6", "day16.rpy:1225:6", "day16.rpy:1259:14"]
+    },
+    "role distinction at the air and infantry command callbacks": {
+      "ids": ["day23.rpy:533:7", "day24.rpy:1423:8", "day24.rpy:1947:7", "day24.rpy:1978:6", "day24.rpy:1989:8", "day24.rpy:1996:8", "day24.rpy:1999:8", "day26.rpy:5467:8", "day26.rpy:6144:6", "day29.rpy:944:7"],
+      "anchors": ["day24.rpy:1423:8", "day26.rpy:6144:6"]
+    },
+    "Arthur's final escort and repeated home wording": {
+      "sourcePath": "day26.rpy",
+      "lineRange": [4897, 5140],
+      "sourcePattern": "\\bcasa\\b",
+      "anchors": ["day26.rpy:4897:8", "day26.rpy:5128:6", "day26.rpy:5139:8"]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "firstDraftCorpusSHA256": "941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d",
+  "reviewedProposals": 457,
+  "defaultDecision": "accept",
+  "revisions": {
+    "script.rpy:2247:10": {
+      "text": "Он берёт меня на прицел.",
+      "reason": "Use idiomatic radio language and match the terminology in the later simulator and actual combat callbacks."
+    },
+    "script.rpy:2277:10": {
+      "text": "Чёрт, меня снова взяли на прицел!",
+      "reason": "The repeated call uses the same radio term and keeps the renewed targeting."
+    },
+    "day8.rpy:266:6": {
+      "text": "Ещё чуть-чуть — и всё бы зашло слишком далеко…",
+      "reason": "Keep the character's relief about the cave conversation. The identical Spanish line after evading an animal in Day 22 has a different immediate referent."
+    },
+    "day11.rpy:16:6": {
+      "text": "Лучше на каменном полу и не выспишься.",
+      "reason": "Keep Dax's dry reply and make the comparison unambiguous in word order."
+    },
+    "day11.rpy:662:6": {
+      "text": "У меня кое-кто был…",
+      "reason": "Keep the relationship unspecified at the opening of this disclosure. The source has no reference to being waited for."
+    },
+    "day13.rpy:1690:5": {
+      "text": "Ты услышал, как вокруг негромко переговаривались несколько человек.",
+      "reason": "Both waking-memory transitions use this same sound cue before an unnamed speaker. Use the same wording here and on Day 15."
+    },
+    "day19.rpy:2117:6": {
+      "text": "Не знаю почему… Но стоит мне коснуться твоей кожи языком, как начинает щекотать.",
+      "reason": "Leave the recipient of the sensation implicit, as in the source. Dax is explicitly the one whose tongue touches the player's skin."
+    },
+    "day20.rpy:411:6": {
+      "text": "Через вход в пещеру пробивается совсем немного света.",
+      "reason": "Keep the source's location reference and leave the direction of the light implicit as the two pilots discuss being seen."
+    },
+    "day24.rpy:747:6": {
+      "text": "Правительство Терры посылает добывающие ковчеги, чтобы красть ресурсы и порабощать инопланетные народы.",
+      "reason": "Retain Sam's explicit accusation of theft and the callback to the explanation of the arks' purpose."
+    },
+    "day29.rpy:1558:6": {
+      "text": "Сэм сказал, что ковчеги строили для добычи ресурсов… Их построили не для того, чтобы спасти наш вид от вымирания…",
+      "reason": "Keep the contrast with the asserted rescue mission and use natural language for the ships' mining function."
+    },
+    "plantitas/plantitas5.rpy:16:18": {
+      "text": "На вкус ничего особенного, зато плод очень сочный.",
+      "reason": "Use an idiomatic neutral assessment, preserving the distinction from nearby comments about how filling the fruit is."
+    }
+  },
+  "additionalFindings": {
+    "day15.rpy:395:5": {
+      "text": "Ты услышал, как вокруг негромко переговаривались несколько человек.",
+      "reason": "Repeat the exact waking-memory sound cue established at day13.rpy:1690:5."
+    },
+    "day29.rpy:1966:6": {
+      "text": "Это теперь будет наше новое озеро?",
+      "reason": "Dax refers back to the recurring island lake. The pinned inventory has one remaining laguna rendering in Russian after the first proposals."
+    }
+  },
+  "dismissals": {}
+}

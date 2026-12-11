@@ -1,0 +1,62 @@
+{
+  "concepts": {
+    "island lake and shower callback": {
+      "sourcePattern": "\\blagunas?\\b|cueva en medio del agua",
+      "anchors": ["day24.rpy:2183:6", "day29.rpy:1966:6"]
+    },
+    "ark mining purpose": {
+      "sourcePattern": "arcas? mineras?|naves? mineras?|robarles recursos|robar recursos",
+      "anchors": ["day24.rpy:747:6", "day29.rpy:1558:6"]
+    },
+    "pilot candidates, recruits and appointment": {
+      "sourcePattern": "\\b(?:aspirantes?|reclutas?|cadetes?|líder de escuadr[oó]n)\\b|(?:cabo|teniente(?: segundo)?) Dan",
+      "anchors": ["day26.rpy:381:6", "day27.rpy:1451:6", "day29.rpy:501:6"]
+    },
+    "targeting and distinct flight calls": {
+      "sourcePattern": "(?:me|nos|te|lo|la) (?:est[aá]n?|tienen?) fij|contramedida|activar las contra-|\\bbengalas\\b|^Base\\s*:|^Altavoz\\s*[:,]|maniobras evasivas",
+      "anchors": ["script.rpy:2247:10", "day26.rpy:115:5", "day26.rpy:2163:6", "day26.rpy:3813:7"]
+    },
+    "palace escort and honorific": {
+      "sourcePattern": "\\b(?:kaelius|kealius|joven amo)\\b",
+      "includeSpeakers": ["guardia"],
+      "anchors": ["day30.rpy:59:12", "day30.rpy:221:12"]
+    },
+    "Dayra's familiar address": {
+      "sourcePattern": "\\bcachorr[oa]s?\\b",
+      "restrictSpeakers": ["Dayra"],
+      "anchors": ["day30.rpy:277:10", "day30.rpy:967:10"]
+    },
+    "Keya's advice to Dax and Dax's advice to Jakub": {
+      "sourcePattern": "\\bKeya\\b|(?:d[eé]biles|unidos).*(?:unidos|fuertes)",
+      "anchors": ["day26.rpy:699:6", "day27.rpy:1913:6"]
+    },
+    "Federation slogan and hero designation": {
+      "sourcePattern": "fuertes y regios por la humanidad|el h[eé]roe.*no yo",
+      "anchors": ["day26.rpy:1266:7", "day26.rpy:1875:7", "day26.rpy:6134:6"]
+    },
+    "accessibility and auto-forward settings": {
+      "sourcePattern": "voz[- ]autom[aá]tica|self[- ]voicing|auto.?avance|auto.forward|portapapeles|clipboard|texto no visto|unseen text",
+      "kinds": ["game-ui", "engine-ui", "engine-ui-fallback"],
+      "anchors": ["screens.rpy:783:29", "tl/None/common.rpym:530:9", "tl/None/common.rpym:674:9"]
+    }
+  },
+  "regression": {
+    "allKinds": ["choice", "game-ui", "input-placeholder", "input-prompt", "speaker-label", "special-visible-state"],
+    "allSpeakers": ["an", "guardia", "nino2", "nino3"],
+    "exactIds": [
+      "day26.rpy:1952:8",
+      "day26.rpy:1875:7",
+      "day26.rpy:2463:6",
+      "day27.rpy:1499:6",
+      "day29.rpy:593:6",
+      "day29.rpy:596:6",
+      "day29.rpy:1634:6",
+      "day30.rpy:1204:6",
+      "day30.rpy:1261:6",
+      "day30.rpy:1296:6",
+      "day30.rpy:1385:6"
+    ],
+    "sourcePatterns": ["^\\?{5}$", "^Dahk thar zent terran\\.$", "\\bAntoine(?: Dubois)?\\b|\\bAlexei\\b|\\bHendrik\\b"],
+    "sidecarEvidence": ["data/editorial/asset-samdoor.json", "data/special-scenes.json"]
+  }
+}

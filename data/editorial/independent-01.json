@@ -1,0 +1,730 @@
+{
+  "status": "findings",
+  "game": "Sky Division",
+  "build": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "ru",
+  "candidateCorpusSHA256": "b5db717fbfe68a259acf0c010e3bfd9e8560b7710dcb96149bbe40ca95f23c36",
+  "closureManifestSHA256": "6057f842e3019f89ac1f43c433d6176aa6ddff9d52100b96fff0b96311750402",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "glossaryCommit": "061682935aebef8f82ab6ccd08547eafb82c0779",
+  "closureComponentSHA256": {
+    "changed-ids.txt": "51d8ae6ce3efde9b206009f6ef882cf614fc5baccc88134fa90aaa60de71e576",
+    "closure-ids.txt": "74008b33fdfa3f14b6d3b6a0edf4018fd9fe7fe85662ed989d8416040f8796de",
+    "concept-ids.json": "e44ac6fef6e94ff3ad6801945ba18328bbe6cfbf8c3a88edd31b2454770ec959",
+    "context-ids.txt": "5a69b365c369dab503dbe8734fd3be62303d8a8546215170d9f65644f2eda47d",
+    "display-mappings.json": "c419379a35d01b42d04e58dce2417edecbe69f7bc3b9482fff5915243a341d05",
+    "glossary-referents-ids.txt": "63d6a50c9c5795d7c24e1e4b3e33e9ddcbf071ef4b377e12da94ed01762f2418",
+    "mandatory-regressions-ids.txt": "17827a4eb531ff9f573945776e3fcb4b539fa71010567ce605b51ea3a66ca615",
+    "repetitions-ids.txt": "c862ba32c5aae8d09650b4d20492d0ee5ffbcb15181d2625fbfecf356fe081a9",
+    "review-rows.json": "a622c75345a44b2a06c4be8594525f5e61c044b08a3c9cab315fa97a1bde14d5",
+    "runtime-bindings-ids.txt": "5117d95d7c39f7ec09996b80385d04f17ed51264692c748e1c628ec1fb2c4bdb",
+    "runtime-context.json": "d2847537523d138fa915a2d75a367b7189547540d23df38d2ea3023c1f8f3f88"
+  },
+  "coverage": {
+    "rowCount": 2177,
+    "mandatoryRegressionRowCount": 847,
+    "protectedRecordCount": 41,
+    "displayMappingCount": 5,
+    "componentCounts": {
+      "changed": 459,
+      "closure": 2177,
+      "context": 1258,
+      "repetitions": 506,
+      "glossary-referents": 215,
+      "runtime-bindings": 463,
+      "mandatory-regressions": 847
+    },
+    "exactIdList": "work/editorial-pass-01/closure/closure-ids.txt",
+    "method": "Inclusive 1-based ranges over frozen review-rows.json in source order. Per-packet IDs hashed as UTF-8 joined with LF and final LF.",
+    "packets": [
+      {
+        "reviewRowsRangeInclusive": [
+          1,
+          162
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "baed6345ccf43a46317b05f90a47a45fbe9a68f355df75b098407c7abcff6e73",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0001.json",
+        "receiptSHA256": "80484ea34fa11e17c93fbecb9a5c008e0d33038ff319a00127d2502e7b165780"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          163,
+          248
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "cf97be87a67df287d8728f73410cb00bfca73d48d7dcc17c92705b8ff3c743eb",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0163.json",
+        "receiptSHA256": "735a4a2b718963b467e84590c8cace21018411a37e1e9f94ef7207f574788584"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          249,
+          333
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "b0786ba2849a1c88e0cd9cc7be309fc2c77453712b15254b79eadec3bb490a69",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0249.json",
+        "receiptSHA256": "e6688ad5a8e5bc6e5ec7502d1b365efa0e2206edb88c592b10204dd6b30c1c53"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          334,
+          419
+        ],
+        "notes": [
+          "Recheck the full Shexadu song in native order after correction because the refrain uses several dependent possessives."
+        ],
+        "coveredIdsSHA256": "7da1793f64d510fde4b9b70cd0bc288feeda2458fd0e1f77b03120556c286ee2",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0334.json",
+        "receiptSHA256": "e57eaf0ad1e99e407a449ab7c0dfc469931b34a2ee86017f68b29e9cbaf96d0e"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          420,
+          487
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "ea7868c2c3ff24cb3690ad00e91d9d367674cb224ae0facae8fa0dba3a34d768",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0420.json",
+        "receiptSHA256": "746890b09c79373b07fbc0720e7b6d7464dfb4ab9de4b81c1dd9915d6c3382c1"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          488,
+          579
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "951337b0017e4f717a078e78c3489304bde126a96f2f74cfe7571f83ab16b6c3",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0488.json",
+        "receiptSHA256": "42fe40bb1ae7406383ae14353ed45f4b9bd502014aca59767b3c045021bf311d"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          580,
+          675
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "57cc226baa87867aa7b7fcdc52ed017b3b0fcd0b90c2f72b135d682b043e0151",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0580.json",
+        "receiptSHA256": "1e08183306688e741415799d60617284cb04cf296d9d4ecc0019b33def970c8b"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          676,
+          790
+        ],
+        "notes": [
+          "Day 23 office-door visual evidence identifies no legible name or rank; the keypad marks remain unresolved. Inspect the live translated narration by stable ID before final. Day 23 doctor’s and Day 24 broadcast’s squadron leadership descriptions are separate records from the exact Red Leader callsign."
+        ],
+        "coveredIdsSHA256": "dbe1c4d591f1a36c55d5861835d54ee75be309636f951a3ef335b5b39d247e2d",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0676.json",
+        "receiptSHA256": "dce51c0b47fdc63f2f23c21b37fe3355a4c589d741f9732b6c2a730c02bc7071"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          791,
+          878
+        ],
+        "notes": [
+          "Adjudicate military terminology across Day 24’s 10th, 9th, 4th and 12th federal infantry units. The approved character-title concepts fix «командир девятой эскадрильи», and all four source units use «escuadrón» in one ground assault scenario. Avoid altering an approved term without canonical evidence."
+        ],
+        "coveredIdsSHA256": "8825d1572de82b4c9f62e7b6cfb6d278ec6cc8712ce68894fe957bf3a00c1fa4",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0791.json",
+        "receiptSHA256": "ee5b85556ab7e99bcee3daba916462654a6172babd3e9685cc037d5cef1ed34e"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          879,
+          958
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "d70ab4e31dd707b8d30b2433296b5bbaab9df16fbfd334145958c86183aa5c8a",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0879.json",
+        "receiptSHA256": "00cc4fa62660bc0be2470af244a5e54d0a585acb9ab6d6f6cae5d711c5f64432"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          959,
+          1038
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "77d7d248387cd1f161d422ed8936b3f5db05fa3a14ae00661f2119b00b887770",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-0959.json",
+        "receiptSHA256": "56fad4a083253f1b06d976749913f796442e9b9dc614a007e8655784716871cf"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1039,
+          1120
+        ],
+        "notes": [
+          "Day 26 line 2463 source speaker a and the spoken Red 2 address both retain the authored discrepancy. Day 26 uses «ведущий» for in-flight tactical lead while Manfred calls himself «командир эскадрильи» for his standing position in line 5467. Check Day 23 doctor, Day 24 broadcast and other formal titles for matching scope."
+        ],
+        "coveredIdsSHA256": "6dc5c5aed8fce2772f9e5d96ea1fd0027ba0b210f6088dbe478a2f516e19c256",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1039.json",
+        "receiptSHA256": "1270f2ffe401d31e600878e48a271fddd31a3aee57d80367a8b4cd352ab480e9"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1121,
+          1202
+        ],
+        "notes": [
+          "Day 26 Base’s «gloria a la federación» is explicitly distinct from «Gloria a Terra»."
+        ],
+        "coveredIdsSHA256": "a8336196c187de08151b88e84bd1e29c71c8ebf57a09420f30db67d9d20e3de6",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1121.json",
+        "receiptSHA256": "96247be78082d0a890186d21a05a637a2fdcf72cbe6b72b5300c83ef8ecda43b"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1203,
+          1299
+        ],
+        "notes": [
+          "Day 27 line 1499 retains the Lydia speaker code despite the Li Wei simulator context and preserves the source feminine form. Investigate line 338 formal «comandante general» against title cases before final."
+        ],
+        "coveredIdsSHA256": "b5786cbafaec3c591609bf65cf196419395540fcfc5d0f116e7fc8bbfdfd671c",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1203.json",
+        "receiptSHA256": "ce11eb2e7bdcba695903468b5fae82c5d4d025e3721b8f8549c4065a614ffaec"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1300,
+          1385
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "690e02d2cdac0bc78c176d55de9c8538043e9f0ba52fb908c00b6ef300d28390",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1300.json",
+        "receiptSHA256": "753be9974ff9e69cc59544084b369e429a57de8709ae3ca5ba500f2b75d333f7"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1386,
+          1468
+        ],
+        "notes": [
+          "Day 29 source speaker d stays bound to lines 593 and 596 even though the book exchange points to Sam."
+        ],
+        "coveredIdsSHA256": "a8520fd0900fd37a62db82a881799ffc8376d160400ab7f9edd9605a0c63ef5f",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1386.json",
+        "receiptSHA256": "8dca5d15e420d94843c620da41cd79e50e8b90f09992533811517a224d98a7e5"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1469,
+          1557
+        ],
+        "notes": [
+          "Day 29 shared lake/shower metaphor and assignment of new Red 1–5 callsigns retain the exact referents. Day 29 dream sequence permits feminine agreement before the name is revealed because speaker is shown and explicitly qualified «amada» and «la más fuerte» within the scene."
+        ],
+        "coveredIdsSHA256": "50108488c6cbfd1412b4eadcd0f1784b066b04519ad8a06c4380f2b0800a237d",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1469.json",
+        "receiptSHA256": "6d5a495499de92e72c99290bbb4b122aa403780b10258e658637506eab755e09"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1558,
+          1657
+        ],
+        "notes": [
+          "The palace guard uses the father’s single designated Russian name «Каэлиус» for two source spellings, consistent with the scene and no second referent. Guard agreement stays neutral across explicit title, imperative and credit contexts."
+        ],
+        "coveredIdsSHA256": "6f31f69caf6249c4cab2b8d7d8d3b0d8dccae82cc0b638ad1b34a3123489af2c",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1558.json",
+        "receiptSHA256": "ba92456f5c557a7c1506f96c7af35957b20f6bec21600992fd37d4ca0e4fdd75"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1658,
+          1753
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "5ddb5dd2352134f6b03f233ea7817bad3bcd5726919637d6ca04ba396a24cdf3",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1658.json",
+        "receiptSHA256": "c1c8bf5a993c06ddb146c146c3418d9c2a273fbb58a7e5293dd46b69cee60382"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1754,
+          1845
+        ],
+        "notes": [
+          "Day 7 prepositional choice fragments correctly complete the separate candidate narration «Ты мягко потёр член, думая о…» in all three branches. Open-mouth chewing retains distorted speech. Ammo uses stable [ammo] and count-independent grammar."
+        ],
+        "coveredIdsSHA256": "e00cc8119b687e1579010a22d04fdb4195557ca19324afb21f71cdb43371f7da",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1754.json",
+        "receiptSHA256": "132d6fef159f126a0bda35ae11504e5799618a53df514c8bd77a6a0b0d76cff8"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1846,
+          1959
+        ],
+        "notes": [
+          "All foraging labels keep color, size and grammatical category. Plantitas8’s red-branch source uses adveneno1 and probarfruto2 as authored, unlike corresponding earlier branches. Candidate text preserves that control binding, which editorial does not repair.",
+          "Save/load, quick-save and sync controls retain distinct actions and formatting tokens. Russian locale routing is outside candidate evidence."
+        ],
+        "coveredIdsSHA256": "aaa4affed2d3e631c954e3b4e5116b93a5f9077b72c6aa7047aa80b4c06c9038",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1846.json",
+        "receiptSHA256": "c5c96ace09bb7eac6432c8c5e08c526a3d2189f49ffd0ca4dde53be5479c6285"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          1960,
+          2050
+        ],
+        "notes": [
+          "Controller bumper, trigger and button labels preserve naming distinctions and source line breaks. The prologue uses Red Leader, Red 2–5, and five-question-mark identity labels exactly as pinned."
+        ],
+        "coveredIdsSHA256": "00bfd6024eb35c5e3b458b28214e5d972dc6058d0637119fb12bb5f52c9a66fb",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-1960.json",
+        "receiptSHA256": "f9ae0f27ecf4ebd6affd08919943165f3905dd5cc8cb90be1f2ef2435dcadcaf"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          2051,
+          2127
+        ],
+        "notes": [],
+        "coveredIdsSHA256": "86babfd8ce3f392875e381a09be3fd846ed55a0b58bf5f1539bec06d74de756b",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-2051.json",
+        "receiptSHA256": "cc04dadf4a4941f742c238829b23f6e6f84fdf63b7286e75823219bc444e70c1"
+      },
+      {
+        "reviewRowsRangeInclusive": [
+          2128,
+          2177
+        ],
+        "notes": [
+          "Game and engine accessibility variants use the same Russian auto-advance and self-voicing vocabulary. Clipboard mode and exact inspector markers require their static consumer checks before final."
+        ],
+        "coveredIdsSHA256": "ae9d30e2116b545d0e200ec5b347cf321949fafbb1303c86ed7d77cf97723f46",
+        "receiptPath": "work/editorial-pass-01/reviewer/packet-2128.json",
+        "receiptSHA256": "274973094fce02594dd173125e30c27dfee5f4b3ebf3ae288fb64a4aecff7621"
+      }
+    ],
+    "additionalContextIds": [
+      "day11.rpy:558:6",
+      "day16.rpy:1124:6",
+      "day16.rpy:1134:6",
+      "day16.rpy:1214:6",
+      "day16.rpy:1215:6",
+      "day16.rpy:1225:6",
+      "day16.rpy:1230:6",
+      "day16.rpy:1247:6",
+      "day23.rpy:566:5",
+      "day24.rpy:1947:7",
+      "day26.rpy:4897:8",
+      "day26.rpy:5139:8"
+    ],
+    "missingFrozenReviewIds": []
+  },
+  "findings": [
+    {
+      "id": "day11.rpy:248:21",
+      "reason": "The stopping condition is that nothing more came out, not that nothing remained.",
+      "replacement": "Ты продолжал лизать и сосать, пока больше ничего не выходило."
+    },
+    {
+      "id": "day11.rpy:570:9",
+      "reason": "The branch asks what the fiancée was like when Dax met her only once as a child. Preserve the source past tense.",
+      "replacement": "Какой она была?"
+    },
+    {
+      "id": "day12.rpy:1244:9",
+      "reason": "Drops the intensity of his desperate desire for more.",
+      "replacement": "Он тяжело дышал, глотал и продолжал сосать. Ему отчаянно хотелось ещё."
+    },
+    {
+      "id": "day13.rpy:125:21",
+      "reason": "The choice explicitly reciprocates the feeling Dax just expressed. The current wording leaves what is shared implicit.",
+      "replacement": "Я чувствую то же, что и ты."
+    },
+    {
+      "id": "day13.rpy:239:13",
+      "reason": "Russian «дождался» asserts he successfully waited until it was out. This precedes the shot menu and the successful shot still has the animal’s feet in the water.",
+      "replacement": "Ты затаил дыхание и стал ждать, когда он выйдет из воды."
+    },
+    {
+      "id": "day14.rpy:1115:6",
+      "reason": "Drops the location word «sede». The next line establishes that they join the army there.",
+      "replacement": "А тех, кто выделяется физическими данными, отправляют в штаб милитарума."
+    },
+    {
+      "id": "day15.rpy:386:5",
+      "reason": "The demonstrative nominalization reads as a single self-contained gesture and obscures that actually stroking Dax calms the narrator.",
+      "replacement": "Тебе было спокойно, когда ты его гладил."
+    },
+    {
+      "id": "day16.rpy:113:5",
+      "reason": "«Bajó por» specifies downward movement along his waist, not moving toward it.",
+      "replacement": "Твоя рука скользнула вниз по его талии."
+    },
+    {
+      "id": "day16.rpy:1140:6",
+      "reason": "The chorus alternates the male «друг» and female pronouns for one animal. Use a single grammatically feminine companion referent, continuing «шира» already introduced in the verse.",
+      "replacement": "Шексаду, Шексаду, ты бросил раненую спутницу на поле боя."
+    },
+    {
+      "id": "day16.rpy:1145:6",
+      "reason": "Keep the animal companion referent coherent in the chorus. Feminine agreement follows the species word already introduced and does not identify biological sex.",
+      "replacement": "Шексаду, Шексаду, твоя спутница ждала тебя со слезами на глазах."
+    },
+    {
+      "id": "day16.rpy:1203:6",
+      "reason": "Reprise repeats the same chorus and must carry the same referent correction.",
+      "replacement": "Шексаду, Шексаду, ты бросил раненую спутницу на поле боя."
+    },
+    {
+      "id": "day16.rpy:1204:6",
+      "reason": "Reprise repeats the same chorus and must carry the same referent correction.",
+      "replacement": "Шексаду, Шексаду, твоя спутница ждала тебя со слезами на глазах."
+    },
+    {
+      "id": "day16.rpy:1225:6",
+      "reason": "The identifying possessive specifies whose forgiveness the knight begs for. The Russian drops the companion's agency here. This direct continuation of the corrected refrain lies outside the frozen closure.",
+      "replacement": "Теперь ты молишь её о прощении, да поздно."
+    },
+    {
+      "id": "day17.rpy:454:13",
+      "reason": "The two adjacent masculine «его» can point to Dax rather than the object being pulled. State the body part and object unambiguously.",
+      "replacement": "Стоило тебе попытаться вынуть член, как задница Дакса втягивала его обратно."
+    },
+    {
+      "id": "day17.rpy:553:9",
+      "reason": "«Encanta» is a declaration of strong liking. «Нравится» attenuates the chosen compliment.",
+      "replacement": "Обожаю твой член."
+    },
+    {
+      "id": "day18.rpy:109:6",
+      "reason": "«Хочу ещё больше тебя» is a literal calque that can be read as degree of liking rather than an ongoing desire following the previous night.",
+      "replacement": "Я больше не смогу себя сдерживать. После прошлой ночи… мне тебя всё мало."
+    },
+    {
+      "id": "day19.rpy:784:6",
+      "reason": "«Diezmadas» in the bombardment scene describes devastating destruction, beyond «страшно пострадали». «Удар» also adds a single strike where the source describes destructive force.",
+      "replacement": "Невероятная сила опустошила укреплённые города, служившие оплотами Империи."
+    },
+    {
+      "id": "day19.rpy:1637:6",
+      "reason": "Dax has just taken a bite out of one identified fruit, and «esa fruta» is singular. The Russian switches to plural.",
+      "replacement": "Я думал, ты выбросишь этот плод."
+    },
+    {
+      "id": "day21.rpy:844:6",
+      "reason": "The song asks where the star went. «Где теперь искать» introduces a search and removes the departure.",
+      "replacement": "Луна, скажи, куда она ушла."
+    },
+    {
+      "id": "day22.rpy:89:5",
+      "reason": "The player deliberately stays back to avoid interfering. «Отстал» suggests an unintended failure to keep pace.",
+      "replacement": "Ты остался позади, чтобы не мешать."
+    },
+    {
+      "id": "day22.rpy:365:6",
+      "reason": "«Siempre» is emphatic habitual repetition, weakened to «часто».",
+      "replacement": "Она всё время говорила, что я очень на неё похож."
+    },
+    {
+      "id": "day23.rpy:346:9",
+      "reason": "The player's branch advances a specific claim about Kergha royalty, not just a claim about general nobility. Keep this as the player's claim even if the later interrogation says first noble house.",
+      "replacement": "Этот керга — важная персона из правящего рода керга."
+    },
+    {
+      "id": "day23.rpy:359:9",
+      "reason": "The second menu option independently identifies the Kergha, paralleling the first; replacing him with a pronoun makes this standalone option less clear.",
+      "replacement": "Этот керга безобиден."
+    },
+    {
+      "id": "day24.rpy:1423:8",
+      "reason": "The first phrase changes inclusive «terminemos» to an order addressed only to others. Keep the ground-unit term in this patch pending adjudication of the related squadron naming.",
+      "replacement": "Заканчиваем работу и двигаемся дальше. Десятый отряд не отвечает. Идём к их последней известной позиции."
+    },
+    {
+      "id": "day24.rpy:2115:6",
+      "reason": "Sam heard the morale-raising speech and next confirms it was what the crew needed. «Пытался» adds uncertain or unsuccessful effort.",
+      "replacement": "Я слышал твою речь — ту, что ты произнёс, чтобы поднять боевой дух."
+    },
+    {
+      "id": "day24.rpy:3051:6",
+      "reason": "«Прогулка по парку» calques the ease idiom. Russian can preserve the spoken force in the exchange about surviving the island.",
+      "replacement": "Думаю, лёгкой прогулкой это не назовёшь."
+    },
+    {
+      "id": "day26.rpy:381:6",
+      "reason": "The self-introduction identifies two actual military statuses, current candidate and former cadet. The current text replaces the former status with training. Use title nouns without gendered personal agreement because Antoine's gender is unconfirmed.",
+      "replacement": "Антуан Дюбуа, кандидат в пилоты. Прежняя должность — кадет службы логистики, сэр."
+    },
+    {
+      "id": "day26.rpy:430:6",
+      "reason": "The criticism singles out two people by their previous jobs. The abstract Russian breaks the explicit contrast with «они же не пилоты».",
+      "replacement": "Кадет из службы логистики и помощник повара… Они же не пилоты!"
+    },
+    {
+      "id": "day26.rpy:4897:8",
+      "reason": "Manfred's order uses «casa», repeated by the player when Arthur dies and by Manfred when ordering the player's own return. Restore the callback without changing the flight instruction or Red 3 callsign. This dependency lies outside the frozen closure.",
+      "replacement": "Принято, Красный-3. Сопроводи его домой."
+    },
+    {
+      "id": "day26.rpy:5128:6",
+      "reason": "After Arthur's death, preserves the earlier order to escort him home. The player failed to bring him back, not merely to help him do so.",
+      "replacement": "Я не смог… вернуть его домой…"
+    },
+    {
+      "id": "day26.rpy:5332:6",
+      "reason": "The clarification explicitly negates the assumption that Angel is her real name before revealing Angela. Preserve both facts.",
+      "replacement": "Ангел — это прозвище. Моё настоящее имя другое."
+    },
+    {
+      "id": "day26.rpy:6134:6",
+      "reason": "The player speaks of a past exploit and explicitly rejects credit to himself. «Герой здесь он» introduces a present framing that jarred with the adjacent past-tense retelling.",
+      "replacement": "Это он был героем… Не я."
+    },
+    {
+      "id": "day27.rpy:1450:6",
+      "reason": "The distinctive military form is «cadete». The glossary deliberately separates it from «кандидат в пилоты», which the player uses in the following line.",
+      "replacement": "Надеюсь, кадет."
+    },
+    {
+      "id": "day27.rpy:1801:6",
+      "reason": "The source explicitly boasts that her intuition is very good. The Russian line only says she has intuition.",
+      "replacement": "У меня отличное чутьё… [Myname]."
+    },
+    {
+      "id": "day29.rpy:734:6",
+      "reason": "Drops «Aspirante» from a superior’s explicit formal address to Antoine during training.",
+      "replacement": "Кандидат Антуан."
+    },
+    {
+      "id": "day29.rpy:1798:5",
+      "reason": "Dax makes the doll dance, then shakes it. «Потанцевав с ней» incorrectly says Dax danced with it.",
+      "replacement": "Подвигав куклу так, будто она танцует, Дакс стал её трясти, и она принялась лягаться и махать кулаками."
+    },
+    {
+      "id": "day29.rpy:1994:6",
+      "reason": "Drops the specific sweetness of the scent in the intimate address.",
+      "replacement": "Твой запах так пьянит… Дакс, я никогда не устану вдыхать твой сладкий аромат…"
+    },
+    {
+      "id": "day30.rpy:47:5",
+      "reason": "Makes the approaching shira the local grammatical subject and then identifies «это» by armor and helmet as a guard. Separate animal from rider without assigning the guard a gender.",
+      "replacement": "Вдалеке послышался топот копыт ширы. Она быстро приближалась, а по доспехам и имперскому шлему издали было ясно, что на ней кто-то из дворцовой стражи."
+    },
+    {
+      "id": "day30.rpy:350:5",
+      "reason": "The capital’s trade purpose is explicit. Shipping goods alone leaves it out.",
+      "replacement": "В столицу везли товары на продажу со всех концов Империи. Здесь встречались керга разных рас: псовые, рептилии, кошачьи."
+    },
+    {
+      "id": "day6.rpy:114:23",
+      "reason": "The captive explicitly describes their prospective deeds as horrible. «Что вздумается» shifts the emphasis to arbitrariness.",
+      "replacement": "Зачем? Чтобы они сделали из меня игрушку для своих зверств?"
+    },
+    {
+      "id": "script.rpy:2462:25",
+      "reason": "The vow says a life given for the Federation, not that the Federation owns the life. This is a defiant response at gunpoint.",
+      "replacement": "Жизнь за Федерацию."
+    }
+  ],
+  "findingsCount": 41,
+  "findingsInMandatoryRegression": [
+    "day11.rpy:570:9",
+    "day13.rpy:125:21",
+    "day17.rpy:553:9",
+    "day23.rpy:346:9",
+    "day23.rpy:359:9",
+    "day26.rpy:381:6",
+    "day27.rpy:1801:6",
+    "day29.rpy:734:6",
+    "script.rpy:2462:25"
+  ],
+  "proposedReplacementsChecks": {
+    "completeUtterance": "reviewed against source and scene as proposed",
+    "sourceMarkupAndFormat": "pass for all proposed replacements",
+    "sharedBoundStringKeys": "pass for all proposed replacements in memory",
+    "candidateMutation": "none"
+  },
+  "nextClosureDependencies": [
+    {
+      "subject": "Shexadu's wounded shira",
+      "ids": [
+        "day16.rpy:1124:6",
+        "day16.rpy:1134:6",
+        "day16.rpy:1140:6",
+        "day16.rpy:1145:6",
+        "day16.rpy:1150:6",
+        "day16.rpy:1203:6",
+        "day16.rpy:1204:6",
+        "day16.rpy:1209:6",
+        "day16.rpy:1214:6",
+        "day16.rpy:1215:6",
+        "day16.rpy:1225:6",
+        "day16.rpy:1230:6",
+        "day16.rpy:1247:6",
+        "day16.rpy:1259:14"
+      ],
+      "reason": "Refrain noun and pronoun agreement depends on its established species antecedent, repeated punishment lines, explicit forgiveness and Dax's explanation of the companion relationship."
+    },
+    {
+      "subject": "Lead, formation command and named unit",
+      "ids": [
+        "day23.rpy:533:7",
+        "day24.rpy:1423:8",
+        "day24.rpy:1947:7",
+        "day24.rpy:1978:6",
+        "day24.rpy:1989:8",
+        "day24.rpy:1996:8",
+        "day24.rpy:1999:8",
+        "day26.rpy:5467:8",
+        "day26.rpy:6144:6",
+        "day29.rpy:944:7"
+      ],
+      "reason": "A standing commander and a tactical lead may require different titles. Spellings already approved for named federal infantry commanders remain binding. Review other related military lines when a replacement changes one of these uses."
+    },
+    {
+      "subject": "Arthur escort home callback",
+      "ids": [
+        "day26.rpy:4897:8",
+        "day26.rpy:5128:6",
+        "day26.rpy:5139:8"
+      ],
+      "reason": "Preserve Manfred's flying order, the player's immediate response when Arthur dies, and Manfred ordering the player to return using the same home motif."
+    }
+  ],
+  "mandatoryRegressions": {
+    "patreon-promo": {
+      "outcome": "wording passed; live placement, fitting, and matching rendered art unrun",
+      "assetPaths": [
+        "gui/main_menu.png",
+        "images/add.png"
+      ],
+      "mappings": {
+        "Christmas With Dax!!!!!": "Рождество с Даксом!!!!!",
+        "Christmas-themed mini-game on Patreon!!!": "Рождественская мини-игра на Patreon!!!",
+        "only for patreon": "Только для подписчиков Patreon"
+      }
+    },
+    "hunt-result": {
+      "outcome": "display map and source branch linkage passed using static substitution",
+      "fixtures": {
+        "day13.rpy:244:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        },
+        "day3.rpy:61:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        },
+        "day5.rpy:59:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        },
+        "day6.rpy:52:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        },
+        "day7.rpy:134:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        },
+        "day8.rpy:61:21": {
+          "acierto": "Попадание",
+          "fallo": "Промах"
+        }
+      }
+    },
+    "player-name": {
+      "outcome": "tokens, display defaults and static Cyrillic/Latin interpolation passed; source-order exception before blank fallback",
+      "runtimeContext": [
+        "script.rpy:2157",
+        "script.rpy:2158",
+        "script.rpy:2161"
+      ],
+      "blankBeforeFallbackVisibleIds": [
+        "script.rpy:2159:6",
+        "script.rpy:2160:11"
+      ],
+      "sourceOrder": "Source strips and capitalizes the input, interpolates it twice, then assigns the default if blank. A blank submitted value can therefore appear blank in the two earlier lines independently of the localized default. Keep source control flow unless separately authorized."
+    },
+    "identity-labels": {
+      "outcome": "protected opaque strings and authored anomaly bindings checked statically; title findings require delta adjudication",
+      "preservedAuthoredAnomalies": {
+        "day26.rpy:2463:6": "a",
+        "day27.rpy:1499:6": "l",
+        "day29.rpy:593:6": "d",
+        "day29.rpy:596:6": "d"
+      }
+    },
+    "resource-choices": {
+      "outcome": "all 41 menu captions reviewed and 15 protected branch operands byte-linked to original; authored red-branch variable reuse in plantitas8 preserved"
+    },
+    "day06-kergha-food-names": {
+      "outcome": "Офус/офуз and гхаро/гарро variants remain distinct and consistent with Day 7 singular"
+    },
+    "ammo-readout": {
+      "outcome": "invariant Russian form passed with static substitution",
+      "fixtures": [
+        "Осталось выстрелов: 0.",
+        "Осталось выстрелов: 1.",
+        "Осталось выстрелов: 2.",
+        "Осталось выстрелов: 5."
+      ]
+    },
+    "day07-mouth-full": {
+      "outcome": "both dinner branches retain identical muffled pronunciation"
+    },
+    "office-door": {
+      "outcome": "narration passed and exact source asset hash verified; saved static inspection records unreadable keypad markings and no legible name or rank",
+      "id": "day23.rpy:566:5",
+      "asset": "images/vehicles/interior/samdoor.png"
+    },
+    "engine-ui": {
+      "outcome": "clipboard mode Russian preserves actual buffer-write behavior as verified in Ren'Py source; save/load, sync controls, inspector glyphs and accessibility shortcuts reviewed statically"
+    },
+    "mandatedRows": {
+      "outcome": "findings",
+      "count": 847,
+      "idsSHA256": "17827a4eb531ff9f573945776e3fcb4b539fa71010567ce605b51ea3a66ca615",
+      "runtimeChecks": "unrun",
+      "visualChecks": "unrun"
+    }
+  },
+  "gaps": [
+    "Blank player input is interpolated in two visible lines before the source assigns the fallback. Source behavior preserved.",
+    "Native runtime, actual Russian locale activation, fonts/layout and artwork application remain unrun. The review tested authored inputs and static bindings.",
+    "No supported in-thread context reset tool was exposed at the planning boundary. Work continued in small packets in the same independent session."
+  ],
+  "reviewer": {
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "agent": "/root/ru_diff_review",
+    "threadId": "01a26485-ce4e-75e2-a76a-cb736d50bfec",
+    "telemetryPath": "/Users/antonkrutov/.codex/sessions/2026/12/11/rollout-2026-12-11T16-53-40-01a26485-ce4e-75e2-a76a-cb736d50bfec.jsonl",
+    "usage": {
+      "counts": {
+        "input_tokens": 4746175,
+        "cached_input_tokens": 4584704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17422,
+        "reasoning_output_tokens": 5815,
+        "total_tokens": 4763597
+      },
+      "measurementCutoffUTC": "2026-12-11T10:00:50.660Z",
+      "eventOrdinal": 352,
+      "scope": "Reviewer session cumulative from first billed request through cutoff. Reporting tail omitted.",
+      "lastRequest": {
+        "input_tokens": 178720,
+        "cached_input_tokens": 177280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1431,
+        "reasoning_output_tokens": 290,
+        "total_tokens": 180151
+      }
+    }
+  }
+}

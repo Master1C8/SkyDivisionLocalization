@@ -1,0 +1,97 @@
+{
+  "version": "18.0",
+  "locale": "ru",
+  "sourceLocale": "es-419",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129",
+  "firstDraftCorpusSHA256": "941725a6fbfe3f0f1b44bb78a3f87337e2c6427e5b68e09f1b0e2fbeb3feac8d",
+  "reviewer": {
+    "role": "coordinator",
+    "model": "GPT-6.2 Sol",
+    "reasoning": "medium"
+  },
+  "previousAcceptedHashes": null,
+  "semanticReviewComplete": false,
+  "independentReview": "pending",
+  "packets": [
+    {
+      "target": "locales/ru/008-day-04.json",
+      "targetSHA256": "a334549a6a65f99745b01cf86d739aade89f3694a1d6e29db80a0e84e1a3c9bc",
+      "reviewIds": [
+        "day4.rpy:5:5",
+        "day4.rpy:8:5",
+        "day4.rpy:11:6",
+        "day4.rpy:12:5",
+        "day4.rpy:16:6",
+        "day4.rpy:17:5",
+        "day4.rpy:20:5",
+        "day4.rpy:21:5",
+        "day4.rpy:22:5",
+        "day4.rpy:23:6",
+        "day4.rpy:24:6",
+        "day4.rpy:25:5",
+        "day4.rpy:28:5",
+        "day4.rpy:29:6",
+        "day4.rpy:30:6",
+        "day4.rpy:31:6",
+        "day4.rpy:32:6",
+        "day4.rpy:33:6",
+        "day4.rpy:34:6",
+        "day4.rpy:35:6",
+        "day4.rpy:36:6",
+        "day4.rpy:37:5",
+        "day4.rpy:38:6",
+        "day4.rpy:39:6",
+        "day4.rpy:40:6",
+        "day4.rpy:41:5",
+        "day4.rpy:42:5",
+        "day4.rpy:43:5",
+        "day4.rpy:44:6",
+        "day4.rpy:45:6",
+        "day4.rpy:46:6",
+        "day4.rpy:49:6",
+        "day4.rpy:50:5",
+        "day4.rpy:51:6",
+        "day4.rpy:52:6",
+        "day4.rpy:56:5",
+        "day4.rpy:57:5",
+        "day4.rpy:58:5",
+        "day4.rpy:64:5",
+        "day4.rpy:65:6",
+        "day4.rpy:67:10",
+        "day4.rpy:68:10",
+        "day4.rpy:69:9",
+        "day4.rpy:71:9",
+        "day4.rpy:74:10",
+        "day4.rpy:76:9",
+        "day4.rpy:77:9",
+        "day4.rpy:80:10",
+        "day4.rpy:81:9",
+        "day4.rpy:82:9",
+        "day4.rpy:86:5",
+        "day4.rpy:87:6",
+        "day4.rpy:88:6",
+        "day4.rpy:89:5",
+        "day4.rpy:90:6"
+      ],
+      "findings": [
+        {
+          "id": "day4.rpy:21:5",
+          "reason": "The observation covers wound infection generally. The draft narrows it to visible suppuration.",
+          "proposed": "Кровотечения не было. Признаков инфекции тоже."
+        },
+        {
+          "id": "day4.rpy:28:5",
+          "reason": "Preserve the dwindling stock of bandages, which is relevant to the resource thread.",
+          "proposed": "Ты снова перевязал раны теми немногими бинтами, что у тебя остались."
+        }
+      ],
+      "notes": [
+        "The descriptions distinguish an unambiguous male Kergha pilot from unnamed or gender-ambiguous characters. His identity is still hidden from the protagonist.",
+        "The soup, fruit and illness continuations preserve the prior menu's different consequences."
+      ]
+    }
+  ],
+  "reviewedOccurrences": 55
+}
