@@ -1,0 +1,312 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "ro",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "b76684f1dd71d61356b1fbae151ab00ebdbbde53f2eb312516afa919e2aafe69",
+  "initialCorpusSHA256": "3b0401191c8bfea7e0b8665929e70f4108702a935ab854921e84d91103735fa9",
+  "candidateCorpusSHA256": "97640fa008f236e2c7c04b0def8d883f1394fa6707917757d88d346c5396a957",
+  "displayMappingsSHA256": "a791f5dcbaadb9b8167a4bb6f42144be7c9bd96ab834ab0b5a17919d19ef9c96",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/ro.json",
+  "initialSemanticReportSHA256": "5ebd395c6838e6e3de409fa52bc156865c5bbb9f4fa6fbddef3c11fb6da72167",
+  "nativeExportManifestSHA256": "7b595cf29fd572cb3f109bbee67b15ab64d52df9424f46285c12d5123b80beb2",
+  "cycle": 4,
+  "closureManifestSHA256": "763ee05bcb20d087f7ec8b9b8adac61a0fc87b91353ceefcf431d1bb9127295c",
+  "reviewer": {
+    "threadId": "01a2673e-791e-7ef3-a5ae-0d7eee530149",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "763ee05bcb20d087f7ec8b9b8adac61a0fc87b91353ceefcf431d1bb9127295c",
+      "corpusSHA256": "97640fa008f236e2c7c04b0def8d883f1394fa6707917757d88d346c5396a957",
+      "reviewedRows": 5,
+      "outcome": "clean",
+      "regressions": [
+        "Day 14: The revised sentence preserves the long disuse of the mounted units. The source exchange confirms that the kergdominat were the kergha people’s trump card, in agreement with the pinned Romanian glossary. The listed lance question and confirmation remain coherent.",
+        "Day 29: The Romanian stutter uses lowercase after the hyphen. Both exact [Myname] tokens remain in source order, with no added identity or gender marker.",
+        "Display mappings: All five entries carry forward from display.json. Its displaySHA256 matches the pinned mapping file.",
+        "Base-engine behavior: The unchanged name-input patch carries forward its prior evidence. Runtime, compilation and visual checks were unrun in this text-only review.",
+        "Other unchanged rows, regressions and resources retain their prior receipts."
+      ]
+    },
+    "receiptSHA256": "bee50900e5152e892aecdf497919ebacf06e09a8843866f88c4c478dd662521c",
+    "reviewedIds": [
+      "day14.rpy:691:6",
+      "day14.rpy:707:6",
+      "day14.rpy:713:6",
+      "day14.rpy:718:6",
+      "day29.rpy:2264:22"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "2a1d623a1159f2ff1c2dab35e4233e20047aa7e9f422e51cc9ddd3ee568e3fc6",
+        "reviewedRows": 5
+      }
+    },
+    "displayReceiptSHA256": "556aafac033ce43aca83c09599438ebf092975f9df4ce62e2fcbb94f275912f7",
+    "checks": "5 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "258791729171001ae2eab107fd12cdbbbf9fa293a820a93e0b7b8ebb15c706a7",
+      "candidateCorpusSHA256": "36a0c39ac83628e0f4037a8d63fd618ccb000e7205638c2f94aaf04521648793",
+      "adjudicationSHA256": "690f865ecceb8f48ac2dee983c103346b35cdc3d671c9c3f5d6092a613a2213a",
+      "coverage": {
+        "initialClosure": 3984
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "87b7c2c330998bb99ed3db52a4ff52218eab99196ff530471f043c091fde5474",
+      "candidateCorpusSHA256": "9c19a70c0edbd2284aedffb0e3cd2276d793891346267e68acc9e04f9ffa9755",
+      "adjudicationSHA256": "2907739168849be522e8445922d47fc38024ac45ee6db260b8517fc9a21ac50f",
+      "coverage": {
+        "corrected": 135,
+        "new": 212,
+        "removed": 0,
+        "explicitlyInvalidated": 6,
+        "review": 353
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "d1ac118987a94bb1e2ed76da19ee16f4eca787cd59bde5e5090bb06bee57612a",
+      "candidateCorpusSHA256": "4405ae33df299d4b070d2600c9477029db5a7568566234e611b37e1690c8a0ce",
+      "adjudicationSHA256": "257343baae4f040e5a422947920af96300f85be9d4d44af866d7a07a0f68ae00",
+      "coverage": {
+        "corrected": 27,
+        "new": 30,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 58
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "763ee05bcb20d087f7ec8b9b8adac61a0fc87b91353ceefcf431d1bb9127295c",
+      "candidateCorpusSHA256": "97640fa008f236e2c7c04b0def8d883f1394fa6707917757d88d346c5396a957",
+      "adjudicationSHA256": "c31b022e363bd6d5f0cba47d0dd489a4fb88f392cc7551b41e9437fc1ba525e0",
+      "coverage": {
+        "corrected": 3,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 5
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The Spanish refers to «su» without naming the account owner in this line. The Romanian retains a third-person possessive and preserves both platform names."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The original has warning lights that «began to sound». The candidate uses a generic warning while preserving the hostile lock and guided missile. The exact warning modality is unclear."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The source uses Dax's named speaker code on this ellipsis before the usual introduction. Keep the text and flag the source label timing."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source narrator explicitly uses Dax before his introduction here and at day8.rpy:251:13. The current wording preserves both occurrences without adding identification anywhere else."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The last Spanish sentence is incomplete. Prior island meals rule out treating an uninterrupted diet of Federation rations as established. The current wording preserves the food contrast without inventing that history."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The anonymous speaker code is used for an ellipsis between the player’s utterances. The dialogue does not establish the speaker. Keep the ellipsis and the source binding."
+    },
+    "day12.rpy:769:14": {
+      "id": "day12.rpy:769:14",
+      "reason": "The Spanish says he did not speak during the ceremony and then says what happened when he spoke. The Romanian retains that tension; the source does not establish a more precise chronology."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "In the exam memory, «las guías de la federación» can denote Federation guidelines or the guide sisters mentioned in day10.rpy:468–469. The immediately preceding «reglas» supports the current guidelines reading, but the source never explicitly disambiguates the expression."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The source says Shexadu lost his mind, then says the gods kept him sane. The successive Romanian lines retain both statements. Their precise sequence remains a source issue."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "No food is named in this reply. The subsequent search for nests suggests eggs, but the preceding hunt also leaves room for other prey. The target preserves the missing noun."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The speaker label remains anonymous. The childhood friend is a possible reading, but the pinned glossary and source leave the voice behind «Ven a casa» unresolved."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The protagonist says that he killed the lizard. The preceding fight gives Dax the finishing blow at day22.rpy:203:5. The translation keeps the authored first person and does not reconcile the accounts."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The narrator explicitly gives 24 days on the island, although evacuation and the first night aboard are already in day23.rpy. The source does not establish another counting convention."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "The source pronoun «lo» could attach to the lieutenant just mentioned or point back to the commander in the medical wing. The rescue orders and following scene support the candidate's commander reading, while the original sentence is syntactically ambiguous."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The protagonist calls the unit carmesí here and Manfred explicitly introduces the same unit as Escuadrón Escarlata at day26.rpy:1180:8. Keep the pinned unit name and record the source variation."
+    },
+    "day26.rpy:1673:7": {
+      "id": "day26.rpy:1673:7",
+      "reason": "Trist says «señor» immediately after Înger's orders. The male form of address also recurs later, and the source does not resolve it. Keep «domnule»."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish cuts off its comparison at «como si fuese» without supplying what the fighter shook like. The translation avoids inventing a comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The line addresses Roșu 2 explicitly, even though the speaker code in this flashback also carries Roșu 2. Preserve the call sign and record the speaker conflict. See day26.rpy:1952:8."
+    },
+    "day26.rpy:3185:6": {
+      "id": "day26.rpy:3185:6",
+      "reason": "The protagonist says «señor» after Înger's order, repeating the unexplained masculine address at day26.rpy:1673:7. Keep «domnule»."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "«Más de cientos» is ill-formed and the approximate hundreds conflict with Manfred's immediate exact count of 191. The accepted wording keeps the discrepancy."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original day27 script binds this pilot-response line to «l» (Lydia), but Li's sprite and the adjacent narration clearly show Li in the simulator. The feminine line is sound. The source speaker binding remains inconsistent."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The original line ends at «realizando movimientos» with no object or manner to complete the movement description. The existing ellipsis preserves the fragment."
+    },
+    "day29.rpy:80:6": {
+      "id": "day29.rpy:80:6",
+      "reason": "Lydia says she will count to five, then counts down from five. The original contains both, so leave the countdown and warning intact."
+    },
+    "day29.rpy:352:6": {
+      "id": "day29.rpy:352:6",
+      "reason": "The protagonist addresses Lydia as «señor» in the source. Keep that explicit form of address even though the addressee is a woman."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The source uses Dax's binding for the offer of the book, then explicitly shows Sam finding the book. Keep the neutral wording and leave the source binding issue open."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The very next line calls this illustration a fetus. Preserve the explicit newborn description here and keep both descriptions visible as a source discrepancy."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "Keep Kealius here and Kaelius at day30.rpy:59:12. Both are documented in the canonical father entry."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "The source contains both Z3ROH at day30.rpy:1265:6 and Z3R0H here. The target keeps the letter O and digit 0 distinct without attempting to merge accounts."
+    },
+    "day30.rpy:1296:6": {
+      "id": "day30.rpy:1296:6",
+      "reason": "The source has no space between the handle and its role tag. Preserve the exact handle and original separator spacing."
+    },
+    "day11.rpy:131:14": {
+      "id": "day11.rpy:131:14",
+      "reason": "Spanish breaks off after the possessive determiner, leaving the noun unsaid. Romanian completes the possessive predicate to keep ownership without naming the noun. Check together with day11.rpy:197:22 if retaining the same interruption effect is essential."
+    },
+    "day11.rpy:197:22": {
+      "id": "day11.rpy:197:22",
+      "reason": "The same possessive interruption as day11.rpy:131:14 occurs in a different context. The Romanian feminine pronoun implies an unstated noun; the precise noun remains implicit in the source."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "The song's «sus camaradas» leaves the possessor grammatically open. «Lui» follows the immediate third-person referent, but the lyric does not independently identify whose comrades they are."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "Read with day16.rpy:1254:14. The seemingly contradictory divine intervention is explicit in the source; it cannot be resolved by revising Romanian alone."
+    },
+    "day17.rpy:259:21": {
+      "id": "day17.rpy:259:21",
+      "reason": "The option says singular «dedo», this narration says plural «dedos», the next lines alternate again. The Romanian preserves the source count at each point. See day17.rpy:255:17, day17.rpy:267:21 and day17.rpy:275:22."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "Narration explicitly says a name and rank are written on the door. The pinned samdoor asset plan reports no legible plaque and unresolved keypad markings. Keep the narration and leave artwork legibility unverified."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The second voice from unit nine shares the speaker code with the female commander already heard, but follows the shot. The current line appropriately leaves the successor unnamed and ungendered."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source calls Dan «teniente» here, «teniente segundo» at day26.rpy:959:6, and uses the cover rank of corporal elsewhere. Keep explicit ranks occurrence by occurrence."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "«Sublocotenent» preserves the distinct junior lieutenant rank in this line. The source uses different ranks for Dan elsewhere."
+    },
+    "day26.rpy:5417:8": {
+      "id": "day26.rpy:5417:8",
+      "reason": "Retain the explicit 191 rather than harmonizing it with the protagonist's preceding estimate."
+    },
+    "day26.rpy:6020:5": {
+      "id": "day26.rpy:6020:5",
+      "reason": "«Cabina de tu casa» appears to be a typo for «cabina de tu caza» in the airborne scene. The current cockpit reading follows that setting."
+    },
+    "day26.rpy:6175:6": {
+      "id": "day26.rpy:6175:6",
+      "reason": "«No lo harás» leaves the antecedent elliptical. «N-o să mă pierzi» follows Dax's immediate reassurance, but the source does not explicitly limit the loss to Dax."
+    },
+    "day27.rpy:565:6": {
+      "id": "day27.rpy:565:6",
+      "reason": "The explicit corporal rank matches Dax's public cover, even though day26.rpy:897:6 and day26.rpy:959:6 used different explicit ranks for Dan. Retain this scene's «caporale Dan»."
+    },
+    "day27.rpy:2070:5": {
+      "id": "day27.rpy:2070:5",
+      "reason": "The original has «reparación» where the surrounding wording calls for «respiración». «Respirația» follows the immediate scene and its descriptors."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "This response and the next carry Dax's speaker code, but Sam's expressions and the narration about his library indicate Sam in context."
+    },
+    "day29.rpy:1047:7": {
+      "id": "day29.rpy:1047:7",
+      "reason": "Spanish shifts from a singular hypothetical kergha to plural «ellos». The current translation follows the singular encounter. The exact scope of the plural is unstated."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The fetus description follows a line about a newborn. The source provides both, and the Romanian preserves their difference."
+    },
+    "day29.rpy:2264:22": {
+      "id": "day29.rpy:2264:22",
+      "reason": "The same imminent-climax wording occurs outside the frozen closure at day27.rpy:2234:10. The source scene confirms Dax’s clipped «E-estoy cerca!». Add that exact ID and its immediate branch exchange to the correction review. It is outside this receipt’s coverage."
+    },
+    "day29.rpy:2383:8": {
+      "id": "day29.rpy:2383:8",
+      "reason": "«Camada» can mean a litter or a cohort. The scene also uses «cachorro», but the source does not establish shared parentage. The candidate retains the cohort sense without inventing family facts."
+    },
+    "day30.rpy:59:12": {
+      "id": "day30.rpy:59:12",
+      "reason": "The same guard uses «Kaelius» here and «Kealius» at day30.rpy:221:12. Both forms are attested in the pinned glossary. Keep the source spelling at each occurrence."
+    },
+    "script.rpy:2159:6": {
+      "id": "script.rpy:2159:6",
+      "reason": "The source speaks the name introduction and welcome before applying its blank-input fallback. Both default and fallback share the pinned Jucător lookup, but the original execution order can still produce a blank first introduction. No runtime test was run."
+    }
+  }
+}

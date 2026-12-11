@@ -4,8 +4,8 @@
   "tl/None/common.rpym:654:9": "hangeffektusok némítása",
   "tl/None/common.rpym:658:9": "beszéd némítása",
   "tl/None/common.rpym:662:9": "összes hang némítása",
-  "tl/None/common.rpym:666:9": "Felolvasás a vágólapon keresztül bekapcsolva. A kikapcsoláshoz nyomd meg a Shift+C billentyűkombinációt.",
-  "tl/None/common.rpym:670:9": "Az automatikus felolvasás ezt mondaná: \"[renpy.display.tts.last]\". A kikapcsoláshoz nyomd meg az Alt+Shift+V billentyűkombinációt.",
+  "tl/None/common.rpym:666:9": "Szöveg vágólapra másolása bekapcsolva. A kikapcsoláshoz nyomd meg a Shift+C billentyűkombinációt.",
+  "tl/None/common.rpym:670:9": "Az automatikus felolvasás ezt mondaná: \"[renpy.display.tts.last]\". A hibakeresési mód kikapcsolásához nyomd meg az Alt+Shift+V billentyűkombinációt.",
   "tl/None/common.rpym:674:9": "Automatikus felolvasás bekapcsolva. A kikapcsoláshoz nyomd meg a V billentyűt.",
   "tl/None/common.rpym:678:9": "Üres.",
   "tl/None/common.rpym:682:9": "Előző",
@@ -78,5 +78,5 @@
   "tl/None/common.rpym:950:9": "következő",
   "tl/None/common.rpym:954:9": "diavetítés",
   "tl/None/common.rpym:958:9": "vissza",
-  "tl/None/common.rpym:962:9": "Megjelenítő"
+  "tl/None/common.rpym:962:9": "Renderelő"
 }

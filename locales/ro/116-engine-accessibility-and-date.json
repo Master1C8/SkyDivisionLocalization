@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "Citirea automată a fost dezactivată.",
-  "tl/None/common.rpym:10:9": "A fost activată citirea din clipboard. ",
+  "tl/None/common.rpym:10:9": "A fost activată copierea textului în clipboard. ",
   "tl/None/common.rpym:14:9": "Citirea automată a fost activată. ",
   "tl/None/common.rpym:18:9": "bară",
   "tl/None/common.rpym:22:9": "selectat",
@@ -23,7 +23,7 @@
   "tl/None/common.rpym:90:9": "Dezactivează",
   "tl/None/common.rpym:94:9": "Citire automată",
   "tl/None/common.rpym:98:9": "Oprită",
-  "tl/None/common.rpym:102:9": "Text redat vocal",
+  "tl/None/common.rpym:102:9": "Sinteză vocală",
   "tl/None/common.rpym:106:9": "Clipboard",
   "tl/None/common.rpym:110:9": "Depanare",
   "tl/None/common.rpym:114:9": "Reducerea volumului în timpul citirii automate",

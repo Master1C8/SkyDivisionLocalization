@@ -52,7 +52,7 @@
   "day27.rpy:489:6": "Ne felejtsd el, ki mentette meg az életedet és mindenki másét ebben a szemétdombban!",
   "day27.rpy:495:6": "Nem felejtem el, és hálás vagyok.",
   "day27.rpy:498:6": "Ezért reméltem, hogy békében beszélhetünk az irodámban.",
-  "day27.rpy:501:6": "Ha annyira égett benned a vágy, hogy [Myname] végre bemutatkozzon neked, szervezhettem volna egy valamivel… érdekesebb találkozót.",
+  "day27.rpy:501:6": "Ha annyira égett benned a vágy, hogy megismerd, milyen ember [Myname], én magam is szervezhettem volna egy valamivel… érdekesebb találkozót.",
   "day27.rpy:504:6": "Tudom, hogy [Myname] igen vonzó tud lenni.",
   "day27.rpy:510:6": "...",
   "day27.rpy:516:6": "Adhatnék egy kényelmes ágyat is, hogy még alaposabban megismerhesd…",
@@ -80,10 +80,10 @@
   "day27.rpy:589:6": "Igen.",
   "day27.rpy:590:6": "Ma kezded az edzésüket. Ne légy túl kemény velük.",
   "day27.rpy:595:6": "Jó, ne aggódj. De tartaniuk kell velem a tempót.",
-  "day27.rpy:598:6": "Rendes kerghaként gond nélkül fölemelek 300 kilót, és 60 kilométeres óránkénti sebességgel tudok futni.",
+  "day27.rpy:598:6": "Rendes kerghaként gond nélkül fölemelek 300 kilót, és 60 km/órás tempóban is tudok futni.",
   "day27.rpy:599:6": "...",
   "day27.rpy:602:6": "Megölöd őket, ha azt hiszed, hogy ezt a tempót bírják.",
-  "day27.rpy:603:6": "Egy átlagember futva alig éri el az óránkénti 15 kilométert, és hosszabb ideig nagy súlyt sem tudunk emelni.",
+  "day27.rpy:603:6": "Egy átlagember futva aligha lépi túl az óránkénti 15 kilométert, és hosszabb ideig nagy súlyt sem tudunk emelni.",
   "day27.rpy:604:6": "...",
   "day27.rpy:607:6": "Rendben… Majd megpróbálok kitalálni valamit.",
   "day27.rpy:610:6": "Egyelőre futtatom őket. Addig futnak, amíg bírják!",
@@ -94,7 +94,7 @@
   "day27.rpy:619:6": "Akkor rád bízom az újoncok erőnléti edzését.",
   "day27.rpy:620:6": "Nézzük meg, hogy állnak.",
   "day27.rpy:623:6": "Igen.",
-  "day27.rpy:627:5": "A teljes század már a tanteremben várta az új feladatokat és a kiképzést.",
+  "day27.rpy:627:5": "A pilótajelöltek egész százada már a tanteremben várta az új feladatokat és a kiképzést.",
   "day27.rpy:628:6": "Jó reggelt, újoncok!",
   "day27.rpy:630:13": "Jó reggelt, uram!",
   "day27.rpy:632:6": "Remélem, kipihenték magukat. Ma kezdődik az intenzív erőnléti kiképzés Dan tizedes vezetésével.",
@@ -103,5 +103,5 @@
   "day27.rpy:637:6": "Dan tizedes. Átadom őket.",
   "day27.rpy:642:6": "...",
   "day27.rpy:648:6": "Jól van, újoncok. A következő lesz…",
-  "day27.rpy:656:6": "Nem tűröm a gyengeséget. Ma megmutatják nekem, mire képesek azokkal a szánalmas emberi seggekkel."
+  "day27.rpy:656:6": "Nem tűröm a gyengeséget. Ma megmutatják nekem, mire képes a szánalmas emberi seggük."
 }

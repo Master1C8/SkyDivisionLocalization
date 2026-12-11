@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "Automatisch voorlezen uitgeschakeld.",
-  "tl/None/common.rpym:10:9": "Voorlezen via het klembord ingeschakeld. ",
+  "tl/None/common.rpym:10:9": "Kopiëren van voorleestekst naar het klembord ingeschakeld. ",
   "tl/None/common.rpym:14:9": "Automatisch voorlezen ingeschakeld. ",
   "tl/None/common.rpym:18:9": "schuifregelaar",
   "tl/None/common.rpym:22:9": "geselecteerd",
@@ -14,7 +14,7 @@
   "tl/None/common.rpym:54:9": "Lettertype wijzigen",
   "tl/None/common.rpym:58:9": "Standaard",
   "tl/None/common.rpym:62:9": "DejaVu Sans",
-  "tl/None/common.rpym:66:9": "Opendyslexic",
+  "tl/None/common.rpym:66:9": "OpenDyslexic",
   "tl/None/common.rpym:70:9": "Tekstgrootte aanpassen",
   "tl/None/common.rpym:74:9": "Herstellen",
   "tl/None/common.rpym:78:9": "Regelafstand aanpassen",
@@ -75,8 +75,8 @@
   "tl/None/common.rpym:298:9": "Pagina voor snel opslaan",
   "tl/None/common.rpym:302:9": "Opslagpagina [text]",
   "tl/None/common.rpym:306:9": "Pagina {}",
-  "tl/None/common.rpym:310:9": "Automatisch opgeslagen",
-  "tl/None/common.rpym:314:9": "Snel opgeslagen",
+  "tl/None/common.rpym:310:9": "Automatische opslag",
+  "tl/None/common.rpym:314:9": "Snelle opslag",
   "tl/None/common.rpym:318:9": "Volgende opslagpagina.",
   "tl/None/common.rpym:322:9": "Vorige opslagpagina."
 }

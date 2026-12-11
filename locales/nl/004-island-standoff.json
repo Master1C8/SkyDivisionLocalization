@@ -14,7 +14,7 @@
   "script.rpy:2460:31": "Haal geen gekke dingen uit.",
   "script.rpy:2462:25": "Mijn leven voor de Federatie.",
   "script.rpy:2463:31": "Ik zei dat je niet mocht bewegen!",
-  "script.rpy:2465:29": "Er werd vlak naast je voeten geschoten.",
+  "script.rpy:2465:29": "Vanuit die richting klonk een schot. De kogel sloeg vlak naast je voeten in.",
   "script.rpy:2466:31": "Ik zeg het geen tweede keer.",
   "script.rpy:2469:29": "Het wapen trilt in de handen van de piloot. Het is een kwestie van tijd voor de piloot flauwvalt of doodbloedt.",
   "script.rpy:2472:31": "Is er nog iemand bij je?",
@@ -76,6 +76,6 @@
   "script.rpy:2551:6": "Ik neem je mee naar mijn basis. Daar snijden we je in stukjes tot je ons iets vertelt waar we wat aan hebben.",
   "script.rpy:2552:5": "Je haalde een apparaatje uit je uniform.",
   "script.rpy:2553:6": "Dit volgsysteem geeft mijn exacte positie door aan de basis.",
-  "script.rpy:2554:6": "Ze kunnen elk moment hier zijn en maken je met de grond gelijk.",
+  "script.rpy:2554:6": "Ze komen elk moment en zullen je aan stukken scheuren.",
   "script.rpy:2555:6": "Maar tot die tijd kan ik hier niet blijven."
 }

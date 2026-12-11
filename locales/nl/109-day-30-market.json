@@ -14,8 +14,8 @@
   "day30.rpy:398:22": "De onbetwiste leider van het voornaamste legioen en de heldin van het Rijk.",
   "day30.rpy:401:22": "Je oma is bij leven een legende geworden.",
   "day30.rpy:404:22": "Niemand in het Rijk spreekt haar naam uit zonder trots te voelen.",
-  "day30.rpy:407:22": "En dat zeg ik niet alleen vanwege de verhalen. Ik was er zelf bij, met mijn lans naast de hare.",
-  "day30.rpy:410:22": "Ik heb nooit een onverschrokkener sheera-ruiter gezien, met zoveel moed als Domina.",
+  "day30.rpy:407:22": "En dat zeg ik niet alleen vanwege de verhalen. Ik was er zelf bij en hief naast haar mijn lans.",
+  "day30.rpy:410:22": "Ik heb nooit een sheera-ruiter gezien die zo onverschrokken en moedig was als Domina.",
   "day30.rpy:413:22": "Ze was geen bureaugeneraal. Als ze bevel gaf tot de aanval, ging ze zelf voorop.",
   "day30.rpy:416:22": "Ik zou haar volgen tot in het Valthein en weer terug.",
   "day30.rpy:419:22": "Twijfel daar geen ogenblik aan.",
@@ -52,7 +52,7 @@
   "day30.rpy:507:22": "Nou goed, genoeg geklets van een oude vrouw.",
   "day30.rpy:510:22": "Ik verveel je vast.",
   "day30.rpy:511:22": "Er is geen slapeloosheid die een fles gerijpte mazzathal niet verhelpt.",
-  "day30.rpy:513:13": "N-nee… Geeft niet.",
+  "day30.rpy:513:13": "N-nee… Het is niets.",
   "day30.rpy:516:22": "Kom, pup, doorlopen. Ik heb zin in een goede fles gerijpte mazzathal.",
   "day30.rpy:520:10": "En over gerijpte mazzathal gesproken…",
   "day30.rpy:525:10": "We zijn er.",
@@ -81,7 +81,7 @@
   "day30.rpy:626:10": "Voor mij zoals altijd.",
   "day30.rpy:629:10": "Een kist van je beste mazzathal, gedroogd osgokvlees en droog madoliabrood.",
   "day30.rpy:632:10": "En…",
-  "day30.rpy:637:10": "Geef me wat van dat snoep dat kinderen eten.",
+  "day30.rpy:637:10": "Geef me één zo'n snoepje dat kinderen eten.",
   "day30.rpy:642:10": "Snoep?",
   "day30.rpy:643:10": "Zeg niet dat je nu snoep eet. Daar zijn we veel te oud voor.",
   "day30.rpy:644:10": "...",
@@ -106,6 +106,6 @@
   "day30.rpy:711:10": "Je bent vast nog net zo bedreven als toen.",
   "day30.rpy:716:10": "Sommige dingen verleer je nooit, hoeveel tijd er ook verstrijkt.",
   "day30.rpy:718:9": "Hoe bent u koopman geworden?",
-  "day30.rpy:723:18": "Nou… jonge heer, na de grote kruistocht van Domina verenigden alle huizen van de kergdominat zich.",
-  "day30.rpy:728:18": "Mijn diensten waren niet meer nodig."
+  "day30.rpy:723:18": "Nou… jonge heer, toen de grote kruistocht van Domina eindigde en alle huizen van de kergdominat zich verenigden…",
+  "day30.rpy:728:18": "waren mijn diensten niet meer nodig."
 }

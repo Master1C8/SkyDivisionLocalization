@@ -1,0 +1,295 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "hu",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "ee1d2d857061b7db62ea7e4bb9d6d72ca1b17de7bc41ba1a57f0e96f97af0d99",
+  "initialCorpusSHA256": "56280f39bd922c28e0f39359c7859f445b7464fb63f22aaeb80c2ed9e33b9f44",
+  "candidateCorpusSHA256": "6d75a0b87f8daffcc7bf76b9a11361f5407e53bca8b8839291d52dbbc6f16e28",
+  "displayMappingsSHA256": "7f9c8b0857f36737c9beac1ca5e4b3ab803ce4ea7cbb08a160e9199813911caa",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/hu.json",
+  "initialSemanticReportSHA256": "8b4dfdaeb0bcd8514d5a57ae45eb5086a01bb4fbbf95bf408540a216e4febc84",
+  "nativeExportManifestSHA256": "2a15b142c124b6c1cf53abfc64f54e226f21eb023bc4dbd6d7334429b218da6f",
+  "cycle": 4,
+  "closureManifestSHA256": "2502f7cfde5d9c0b7bded8f5492fd328e6097c49f6e468fbee4679a8a00cc606",
+  "reviewer": {
+    "threadId": "01a26740-4381-7d90-b48b-f1876b1c0839",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "2502f7cfde5d9c0b7bded8f5492fd328e6097c49f6e468fbee4679a8a00cc606",
+      "corpusSHA256": "6d75a0b87f8daffcc7bf76b9a11361f5407e53bca8b8839291d52dbbc6f16e28",
+      "reviewedRows": 5,
+      "outcome": "clean",
+      "regressions": [
+        "Reviewed all five listed dialogue rows for complete-sentence fidelity, speaker and participant roles, gender neutrality, and protected fields. No placeholders or control tags occur in the listed dialogue text.",
+        "The first-time line retains the intimate meaning and concessive lead-in. The daily-running line restores the speaker group's agency and remains coherent with the dependent intimidation line. The sortie line preserves first-person participation, the morning timing, and the counts of ten and three, and remains coherent with the dependent hero-reception line.",
+        "Confirmed the display-mapping SHA-256 against the carried receipt. All five display mappings retain prior coverage. The unchanged name-input patch retains its prior evidence, as do unchanged rows and resources.",
+        "Base-engine behavior is a separate regression observation. Runtime and visual checks were unrun in this text-only delta."
+      ]
+    },
+    "receiptSHA256": "ec15c5a4e807e90dc3bcd53bd9c8ae7eee3df30cc807ae144a00ca6c157229f8",
+    "reviewedIds": [
+      "day17.rpy:953:6",
+      "day26.rpy:878:6",
+      "day26.rpy:879:6",
+      "day26.rpy:6137:6",
+      "day26.rpy:6138:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "472808e7704220bf1a4ec3c34c9823d4b23185ecf443ee9118fa0d0983db4d69",
+        "reviewedRows": 5
+      }
+    },
+    "displayReceiptSHA256": "8e7300e6aee90099d931c76dd41d6561e2cfc90b7bd4b9cb17802b3a87c4eed6",
+    "checks": "5 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "93e91a64b4e52332e9943459201bce237714b86f415b8c54fd98b7bc6ebe4907",
+      "candidateCorpusSHA256": "04814652593872eea8ef42df3e9a4a400122801f4ce480ec26d4d337b2602801",
+      "adjudicationSHA256": "48cd3f42bc1d0a5a5935c9c3d19dba5e3a3a96042b2a98391ccfd499f39f4a6a",
+      "coverage": {
+        "initialClosure": 3726
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "24e5fe36527bbe1e48951e6741935d42d178300e433c6454fedf7277a0243873",
+      "candidateCorpusSHA256": "1b62b9f3a4e713e554f297a8e5b0ef3d44496d698f0ec7321ad09e50125108b0",
+      "adjudicationSHA256": "8ebaef49df6f8218eb94dd5cc950d0ec0575aa0860587c9718496a31a9db4912",
+      "coverage": {
+        "corrected": 186,
+        "new": 359,
+        "removed": 0,
+        "explicitlyInvalidated": 4,
+        "review": 549
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "70c6a4b5b78a585c4d7743524cfab82231e3337b27e6b13e19fc075f48031636",
+      "candidateCorpusSHA256": "a2d7f11c71c4968fafdd273285370f67a459ed10b35b94a6498fda724a0b9eb3",
+      "adjudicationSHA256": "09edf1c8639ec2be4bb4dc76f3a30b2509996f329bb6fc67036c9cd56b608dee",
+      "coverage": {
+        "corrected": 22,
+        "new": 40,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 64
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "2502f7cfde5d9c0b7bded8f5492fd328e6097c49f6e468fbee4679a8a00cc606",
+      "candidateCorpusSHA256": "6d75a0b87f8daffcc7bf76b9a11361f5407e53bca8b8839291d52dbbc6f16e28",
+      "adjudicationSHA256": "61d2c8ec4a2d5f9d8d08eec055c68435273f466b4dd08fb95286ac8a37cf55ae",
+      "coverage": {
+        "corrected": 3,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 5
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "«Su» does not identify the owner of the accounts. The Hungarian names the destinations and menu location without deciding whose accounts they are."
+    },
+    "script.rpy:2442:21": {
+      "id": "script.rpy:2442:21",
+      "reason": "The source's pronoun «lo» has no unequivocal antecedent after the pocket-emptying instruction. The Hungarian leaves the falling object unnamed and retains both named kits."
+    },
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The dialogue explicitly says five days ago despite the Day 5 label. The elapsed-day convention is unresolved and the Hungarian retains five."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The source uses d, defined as the visible name Dax at script.rpy:38:23, during an otherwise anonymous exchange. The unchanged ellipsis cannot repair the speaker label."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source names Dax before the later Daxher introduction. The Hungarian follows the pinned choice to keep the pilot anonymous in both branches."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "The No parar branch already switches to source speaker code d here, which script.rpy:38 defines as the visible name Dax. That persists across the continuation lines through day8.rpy:246:22, before the Day 9 reveal at 392–398. The frozen native block preserves the speaker code and the wording adds no name. See the source regression in receipt.json."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "Parallel early Dax naming at day8.rpy:204:21. The Hungarian keeps the pilot anonymous consistently."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence lacks a complete construction. The current reading treats it as a longstanding diet comparison, though the player may already have eaten island food on some routes. The preceding dialogue establishes the comment about mild flavor."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The source temporarily switches to anonymous nn for this silent beat although Dax has already been identified. The Hungarian preserves the silence and the source binding."
+    },
+    "day16.rpy:1050:6": {
+      "id": "day16.rpy:1050:6",
+      "reason": "«Al morir» leaves the subject of death unstated. The Hungarian keeps it unspecified and preserves that shírák accompany their owners to Valthein."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The unnamed plural subject of «son muy ricos» is unresolved in the source. The candidate leaves it as «ezek», without deciding which animals are meant."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source does not clearly say who feels the tickle. The Hungarian keeps the sensation unassigned and the sequence continues with Dax describing his own reaction."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The protagonist says «the lizard I killed» after Dax kills the animal they discuss as a possible mother. «Her young» permits a separate referent, and the sequence does not securely identify the earlier kill. Keep the speaker, first-person agency and tentative parentage."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The recap explicitly says 24 days on the island, while the rescue occurs in the Day 23 script. The elapsed-time convention is unresolved and the Hungarian keeps the number."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The simile is unfinished after «como si fuese». The pinned decision retains the shaking and leaves the missing comparison unsupplied."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The source addresses Red 2 under the same speaker code associated with Red 2 by the briefing and subsequent assessment. The exact project-mandated «Red 2» remains here and the attribution remains unresolved."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The protagonist loosely asserts several hundred downed enemies, and Manfred immediately gives 191. The difference is explicit in the exchange and should remain."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The script uses Lydia's code l for the hesitant reply in the simulator sequence. Li's exchanges and immediate takeoff point to Li, but wording alone cannot settle the speaker or its visible binding. The candidate leaves the reply anonymous."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The Spanish trails off after «realizando movimientos» without specifying more movements. The Hungarian preserves the complete observation of coordinated feet and arms."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The line has Dax's source code d in Sam's office while Dax is training recruits. The Hungarian interjection remains neutral. Source speaker attribution remains unresolved."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "This line also uses d even though Sam evidently owns and retrieves the book at day29.rpy:598:5. The Hungarian leaves the speaker unspecified in the wording."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "Dax proposes training here although permission, equipment and practice already appeared on day 28. Preserve chronology as written, including the renewed need for a stick at day29.rpy:1258:6."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The protagonist describes a newborn here, while the next line explicitly calls the image a fetus. The candidate preserves the source discrepancy."
+    },
+    "day29.rpy:2354:5": {
+      "id": "day29.rpy:2354:5",
+      "reason": "«Frutos secos» may describe nuts or dried fruit. The sweet scent does not settle it. The candidate follows the pinned dried-fruit reading, and its pronoun leaves the speaker hidden."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard calls Dax's father Kaelius at day30.rpy:59:12 and Kealius here. Both are explicitly recorded in the source glossary. Preferred spelling remains unresolved."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish abbreviation names Page Down, but the associated help says rollback and shipped 00keymap.rpy binds rollback to Page Up. The candidate follows the actual static binding."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The Spanish abbreviation names Page Up, but the associated help says roll-forward and shipped 00keymap.rpy binds roll-forward to Page Down. The candidate follows the actual static binding."
+    },
+    "day10.rpy:427:6": {
+      "id": "day10.rpy:427:6",
+      "reason": "Spanish reads «no adoctrinan» in a passage describing enforced supremacist indoctrination. The Hungarian follows the context-supported reading «nos adoctrinan»."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "Spanish ends on the possessive «tu» before naming the location. The unfinished Hungarian construction preserves the truncation."
+    },
+    "day17.rpy:259:21": {
+      "id": "day17.rpy:259:21",
+      "reason": "The source switches singular and plural fingers across this exchange. The candidate retains each row's count rather than silently regularizing it."
+    },
+    "day17.rpy:593:13": {
+      "id": "day17.rpy:593:13",
+      "reason": "The original has the conflicting form «tu manos» here and singular hand in the following action. Plural is the direct local reading, but the number is inconsistent within the scene."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "«Puso tus en su cintura» omits the object. The dance positioning supports reading it as the protagonist's hands, but the source contains no noun."
+    },
+    "day21.rpy:646:5": {
+      "id": "day21.rpy:646:5",
+      "reason": "The switch to the mineral cave scene establishes the location but not their exact path. «Pasaron por» can mean passing through or by it. The Hungarian commits to passing by an opening not explicitly described here."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The pinned samdoor plan identifies this narration and the scene use at day23.rpy:564. The underlying art has no readable plaque in the plan and tiny keypad marks are unresolved. The candidate preserves both facts in the source narration without inventing a name or rank on the asset."
+    },
+    "day24.rpy:1603:6": {
+      "id": "day24.rpy:1603:6",
+      "reason": "«Fuerzas del cielo» permits both the martial aerial sense and an appeal to heavenly power. The Hungarian preserves the sky/heaven reading as part of the rallying quotation without resolving it to an air force."
+    },
+    "day26.rpy:781:5": {
+      "id": "day26.rpy:781:5",
+      "reason": "Narration repeats «el artillero», but the next line counts three arrivals and identifies only one gunner. The Hungarian keeps it as a verbal restart rather than adding a fourth person."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source explicitly says teniente Dan here, even though the pinned cover identity elsewhere is cabo Dan. «Dan hadnagy» preserves this local rank inconsistency."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The source gives teniente segundo Dan here, immediately after calling him teniente Dan earlier. The Hungarian retains the explicit second-lieutenant rank instead of harmonizing to his usual cover rank."
+    },
+    "day26.rpy:3656:5": {
+      "id": "day26.rpy:3656:5",
+      "reason": "«Tu casa» would literally mean your house. The active sortie and adjacent flight dialogue support the interpretation as an apparent typo for caza. The Hungarian retains the interior setting."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "The credits separately list Z3ROH at day30.rpy:1265:6 and Z3R0H here. Both handles are preserved, and there is no evidence that they refer to the same supporter."
+    },
+    "script.rpy:55:24": {
+      "id": "script.rpy:55:24",
+      "reason": "Lydia is the global source label for l here and at script.rpy:49:24. The Day 24 call uses anonymous nn and the Day 27 interior scene switches to l at day27.rpy:308:7 before the narration uses her name. Preserve that label boundary pending any separate source timing decision."
+    },
+    "tl/None/common.rpym:734:9": {
+      "id": "tl/None/common.rpym:734:9",
+      "reason": "The legacy placeholders are intact. The live hidden-image display at renpy/common/_developer/developer.rpym:148 uses a distinct key with four leading spaces and [name!q] [attributes!q], absent from the frozen native table. This dependency also affects 738:9."
+    },
+    "tl/None/common.rpym:738:9": {
+      "id": "tl/None/common.rpym:738:9",
+      "reason": "The legacy placeholders are intact. The live visible-image display at renpy/common/_developer/developer.rpym:152 uses a distinct key with four leading spaces and [name!q] [attributes!q], absent from the frozen native table. Both image-attribute variants need to enter the inventory/export together."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "The legacy key interpolates [Name], whereas shipped 00gamepad.rpy uses [name]. The frozen native strings already include the exact lowercase alias and preserve all three runtime fields. No casing change is needed on the legacy row."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "Shipped 00gamepad.rpy supplies literal button or axis as [kind]. The Hungarian safely keeps the interpolation separate from the grammar, but localizing the injected descriptor itself would require a separate consumer binding change."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish repeats the short representation description under watch long. The shipped console says watch long leaves the representation as is. The Hungarian correctly follows the actual command."
+    }
+  }
+}

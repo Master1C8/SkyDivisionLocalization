@@ -1,0 +1,283 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "nl",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "954151376ffb9818f22d4062d1c4661c66a39051274d3302cb5ef32430563bfb",
+  "initialCorpusSHA256": "cf3766940e79fa18c606ae2db70fd2a117a3f1c96b2132d9fa0ee496d9f5d711",
+  "candidateCorpusSHA256": "b90fd3951c16d7b5f95481cbd8f1f2ea4460684b1ec5f5e89e4b6ff463d030e4",
+  "displayMappingsSHA256": "f490f3f88f6418629d6be1ead8fa8fefaacb1374105bcaeef05407734b734304",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/nl.json",
+  "initialSemanticReportSHA256": "0bb6429f4a10a18bc3e2b3c49e9f8c376f88413ac0ea894ec96cfcfc93a51e03",
+  "nativeExportManifestSHA256": "0f20df389b048233d467f82b18612db0f256b12224fd790c06738c86ea6c8066",
+  "cycle": 5,
+  "closureManifestSHA256": "99ae03ac9724864c7f94801bf7f0326e4d9209ea8a5d930cec5984c9f2083147",
+  "reviewer": {
+    "threadId": "01a2673f-4b0b-7be1-894b-b97b53d21b65",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "99ae03ac9724864c7f94801bf7f0326e4d9209ea8a5d930cec5984c9f2083147",
+      "corpusSHA256": "b90fd3951c16d7b5f95481cbd8f1f2ea4460684b1ec5f5e89e4b6ff463d030e4",
+      "reviewedRows": 4,
+      "outcome": "clean",
+      "regressions": [
+        "Day 24 separation wording checked against Latin American Spanish and the three listed dependent lines. The changed promise preserves mutual separation and its recurrence, and remains consistent with the later request to live apart again.",
+        "Speaker and narration fields checked with the complete listed sentences. The change introduces no gender or identity marker and alters no placeholders or markup.",
+        "Five display mappings carry forward from output/display.json on the matching source hash. The unchanged name-input patch carries its prior evidence.",
+        "Base-engine behavior remains a separate regression surface. Runtime and visual checks were unrun for this text-only review."
+      ]
+    },
+    "receiptSHA256": "5097b68017df0f5b2232ce3ab6815265213ec85c1364b0b389b4c77082af5d92",
+    "reviewedIds": [
+      "day24.rpy:2253:5",
+      "day24.rpy:2259:6",
+      "day24.rpy:2265:6",
+      "day24.rpy:2358:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "09f3dcbc4cf7eefcb8f13e0e6546ca2e5d923d39b1fd93354c8f0df33136d5f1",
+        "reviewedRows": 4
+      }
+    },
+    "displayReceiptSHA256": "f2abee30b6fad7a4e9d6617210f7c6b93d5a4cd48469311e88fbb38a3397c4f6",
+    "checks": "4 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "63218a936cfcba4f642774133c0f831c174dadc8a06e5fce3bcbe0b4fb648319",
+      "candidateCorpusSHA256": "be0976a719bbaee1731fd9b241beaa4d8288bffeeab26a829171016b1ce71dd6",
+      "adjudicationSHA256": "38e2d8baa418057170fd9627b84bb14dcfd72cd7e93d21e73b2c22c186420049",
+      "coverage": {
+        "initialClosure": 4072
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "0ddc71e208c18c4d9b1ebbaaec0c45390ab0fa45a80355fb8809d0bb37b520b6",
+      "candidateCorpusSHA256": "af8dd2f80edff3fb238f6f56ccb36d5fa0f13390102f511e431373e224b0ae10",
+      "adjudicationSHA256": "16724e2719357da13c35f0f56ae74192cf8acb4a55edac3ade3eeab26c1e3bfc",
+      "coverage": {
+        "corrected": 95,
+        "new": 103,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 198
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "b9e962e5285a43cc5a0e0608bb6f7aa80ae57af38a11e24d5d4f40802a1485c9",
+      "candidateCorpusSHA256": "1d284f41d9977561986fdfaf4a154f621846b53ee9e8183bcdb435e98e521086",
+      "adjudicationSHA256": "983f77e859e2c992ac425baae7a6938030144e5db2549f7d4a2c4e17b491f4e1",
+      "coverage": {
+        "corrected": 11,
+        "new": 10,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 21
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "048bd1afd2f92ec16c38ee8a4c71cbf5d2a444ad0bc85ed650e6b80d9cae4957",
+      "candidateCorpusSHA256": "55327a71d079277fb4ed95280c4812422f08727a24aa8b66aad686ee71ba1c7c",
+      "adjudicationSHA256": "732e1e2687494a42cc5eea9e31b6a41c5729096a5b1febfa9839d86cba6de8b2",
+      "coverage": {
+        "corrected": 1,
+        "new": 3,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 4
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "99ae03ac9724864c7f94801bf7f0326e4d9209ea8a5d930cec5984c9f2083147",
+      "candidateCorpusSHA256": "b90fd3951c16d7b5f95481cbd8f1f2ea4460684b1ec5f5e89e4b6ff463d030e4",
+      "adjudicationSHA256": "a1dd1ff1662f48cf8ecff10ad9a4fb89551febf994bd585611c09aa7c17ce6e0",
+      "coverage": {
+        "corrected": 1,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 4
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The link notice abruptly switches to su after Marius introduces himself in the first person. The candidate retains the third-person reading without converting it to Marius's direct first-person claim."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The source says warning lights started sounding. The Dutch preserves the audible warning without assigning a separate light cue."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "The Spanish phrase is malformed and does not establish the form of the protein ration. Eiwitrantsoenen preserves that uncertainty without assigning a bar, filling or jelly."
+    },
+    "day8.rpy:82:13": {
+      "id": "day8.rpy:82:13",
+      "reason": "The source displays a bare infinitive as narration in the foraging branch. The Dutch preserves the fragment and its Day 13 callback."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source names Dax in narration before his spoken introduction as Daxher. Retain the early narrator disclosure and the original anonymous speaker labels."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "The matching branch also names Dax in narration before the spoken Daxher introduction. Retain the original disclosure and anonymous speaker labels."
+    },
+    "day9.rpy:66:5": {
+      "id": "day9.rpy:66:5",
+      "reason": "The narration identifies the shooter as the enemy pilot before the player asks who fired. Keep the narration and the question in their source order."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence lacks a complete predicate. The Dutch fragment avoids asserting a ration-only period contradicted by some earlier meal routes."
+    },
+    "day13.rpy:262:13": {
+      "id": "day13.rpy:262:13",
+      "reason": "The foraging branch displays a bare infinitive as narration. The Dutch preserves its register and the matching Day 8 callback."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "Guías can refer to guidance/rules or recall the women called hermanas guía at day10.rpy:469:6. The immediately preceding cheating discussion supports rules, but the script does not settle the referent."
+    },
+    "day16.rpy:1050:6": {
+      "id": "day16.rpy:1050:6",
+      "reason": "The unexpressed subject of al morir leaves open whose death is meant. Na de dood retains the ambiguity in the Valthein callback."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The legend says Shexadu went mad here, then says the gods kept him sane at day16.rpy:1259:14. Preserve both statements as a source contradiction."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The script has no conclusive plural antecedent for son immediately after the suggestion to look for more food. Ze retains the unstated referent."
+    },
+    "day19.rpy:563:6": {
+      "id": "day19.rpy:563:6",
+      "reason": "Lo mismo may echo Dax's feelings for the player or the preceding fear about their cause. Voel je nog steeds hetzelfde preserves the echo."
+    },
+    "day19.rpy:1689:10": {
+      "id": "day19.rpy:1689:10",
+      "reason": "Lo has no explicit referent before the player specifies the desire at day19.rpy:1694:10. Ik wil het retains the suspended reference."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player takes first-person credit for killing the apparent young, while day22.rpy:203:5 shows Dax killing the larger animal. Keep the source speaker and first person. The missing lead-in day22.rpy:312:6 explicitly proposes the mother relationship before this line. Include that exact localized line when checking the tentative kinship disclosure."
+    },
+    "day24.rpy:1110:5": {
+      "id": "day24.rpy:1110:5",
+      "reason": "The line says the player had never looked an enemy in the eyes despite the earlier encounter with Dax at script.rpy:2448:21. The source leaves a possible qualification during a kill unstated."
+    },
+    "day26.rpy:115:5": {
+      "id": "day26.rpy:115:5",
+      "reason": "The loudspeaker changes the addressed groups after Repito. The candidate preserves the mismatch and the speaker prefix."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The source calls this assignment unidad carmesí, with a different color term from escarlata in Manfred's introduction. Karmozijnrode eenheid preserves the distinction."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source cuts off at como si fuese and gives no comparison target. The Dutch conveys the shaking without guessing what the jet was likened to."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The original speaker a appears to address their own call sign as assigned at day26.rpy:1952:8. Preserve the attributed speaker and exact Red 2 wording."
+    },
+    "day27.rpy:969:6": {
+      "id": "day27.rpy:969:6",
+      "reason": "Es muy interesante can describe Dax or the chance to speak with a kergha. Heel interessant leaves both interpretations open."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The response uses Lydia's l speaker code while Li is operating the simulator. The Dutch leaves the first-person stammer usable without resolving the source attribution."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The line says they did not do it the previous night, although Day 27 has branches where they do. Preserve the line as authored and check any later branch-specific fix against both choices."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The source breaks off after realizando movimientos without specifying the movements. The Dutch completes the intelligible description of the rhythm and invents no additional movement."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The book search takes place in Sam's office and Sam searches the shelves, but the source assigns this interjection to d. Preserve the speaker code and neutral sound."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "The lesson is proposed anew even though the practice with broom handles is shown on Day 28. Keep the authored order and Dax's tentative proposal."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The source calls the image a newborn before identifying it as an early foetus in the next line. Preserve both statements."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same expected audience is introduced with Kaelius at day30.rpy:59:12 and Kealius here. Keep the spellings at their original occurrences."
+    },
+    "day10.rpy:439:6": {
+      "id": "day10.rpy:439:6",
+      "reason": "Sacrificarse allows a reflexive or passive reading. The surrounding cog metaphor and account of the arks support the candidate’s passive reading, while the source leaves the agency open."
+    },
+    "day23.rpy:346:9": {
+      "id": "day23.rpy:346:9",
+      "reason": "Realeza is this branch's claim about the kergha's royal standing, while the glossary identifies Dax as kergdominat nobility. The candidate retains royal association and leaves formal membership open."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The script explicitly puts a name and rank on the door. The pinned samdoor asset review reports no legible name or rank; preserve the narration pending authorized visual verification."
+    },
+    "day26.rpy:52:5": {
+      "id": "day26.rpy:52:5",
+      "reason": "Missing dependency for this pronoun check: original day26.rpy:51:5 supplies lo's immediate antecedent, and the line is outside the numbered packet closure. Include that localized line with day26.rpy:52:5 to verify Dutch grammatical agreement and any ownership ambiguity."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "Teniente Dan is explicit here despite the Cabo Dan cover identity elsewhere. Keep luitenant Dan and recheck the neighboring title callback at day26.rpy:959:6."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "Teniente segundo Dan is explicit in the source. Keep tweede luitenant alongside the separate luitenant and korporaal labels where each occurs."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "The literal des makes Li the giver of the green light, but the player explicitly gives the takeoff cue at day27.rpy:1500:6. The candidate follows what the scene does."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The same source speaker conflict carries into this line: d announces finding the book before the narration returns to Sam. Preserve the original attribution and wording."
+    },
+    "day29.rpy:1582:6": {
+      "id": "day29.rpy:1582:6",
+      "reason": "Missing dependency for a join: day29.rpy:1579:6 supplies Y... Después de eso. The packet begins with the following translated fragment Neem ik je mee…; verify the localized lead-in, punctuation and assembly as a pair."
+    },
+    "day30.rpy:316:6": {
+      "id": "day30.rpy:316:6",
+      "reason": "Missing dependency for the split complaint: day30.rpy:313:6 supplies the parallel verb before Y terminar and has no localized row in this packet closure. Check its exact translation before fixing the conjunction and finite verb at day30.rpy:316:6."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "Spanish repeats the short representation in the watch long description. The shipped console's old help string and actual mode distinguish the two; the Dutch reflects that distinction and preserves the exact command names."
+    }
+  }
+}
