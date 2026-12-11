@@ -76,6 +76,12 @@ The static native export has 13,568 dialogue bindings and 685 unique lookup keys
 
 The activation patch SHA-256 is `6a0c2a72baf4f7f8d95a31f52ab2da34dfef890106f4de4e637fd652434af0f7`. The generator verifies all native-export files against the manifest accepted in the independent audit and both base scripts against their original hashes. `git apply --check` passed against the read-only game directory. The in-memory application and reversal matched the accepted edited and original bytes.
 
+For a multilingual build, generate the shared name-entry patch from the original game scripts and the exact native layers included in the build. Use the main native layer as the second argument and add one `--layer` flag per additional native layer. The patch binds the input prompt, default name, and later blank-name fallback to the active locale's string table at their existing script positions.
+
+```sh
+python3 -B tools/write-activation-patch.py ~/Downloads/skydivision.app path/to/first-native-layer path/to/player-input.patch --player-input work/script-inventory-v4.json --layer path/to/another-native-layer
+```
+
 The Day 23 office-door narration triggered a second static asset inspection. The artwork has no readable name or rank, and its small keypad display remains unresolved at source-pixel scale. The translated narration carries the nameplate reference. See `data/editorial/asset-samdoor.json` for the scene binding, source hash and inspected crop.
 
 ## Static feasibility evidence
