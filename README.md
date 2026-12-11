@@ -21,11 +21,22 @@ open "dist/Sky Division RU.app"
 
 The builder reconstructs the Spanish inventory, native bindings, and accepted Russian editorial snapshot. It verifies the native export against the clean independent review before applying the activation edits to a staged app. The build starts in Russian on a fresh profile, keeps the in-game language selector, and stores its local saves under `~/Library/RenPy/skydivision2-1714112738-ru/`.
 
-The builder applies `data/ru-runtime-fixes.json` after the reviewed activation edits. Its pinned replacements raise the Russian dialogue window height and fix two foraging paths. Day 6 records the outcome when the player gathers red fruit. Day 8 sends a renewed search back to its own foraging label. In both chapters, the expired search returns once a replacement search finishes. Defaults cover saved games that lack the two state variables.
+The builder applies `data/ru-runtime-fixes.json` after the reviewed activation edits. Its pinned replacements give the shared dialogue window at least 416 virtual pixels of height and outline its text for contrast. Day 6 records the outcome when the player gathers red fruit. Day 8 sends a renewed search back to its own foraging label. In both chapters, the expired search returns once a replacement search finishes. Defaults cover saved games that lack the two state variables.
 
 On December 12, 2026 all 1,225 source image files matched the repaired build byte for byte. The opening capture under `work/ru-launch-20261212/` verified Russian narration, the «Игрок» player-name substitution and visible quick-menu labels.
 
 An accelerated replay of the repaired app reached the end of Day 30 with 12,087 dialogue widgets. The two regression replays reached Days 7 and 9 with the correct retained fruit outcomes. Ren’Py resolved all 13,568 dialogue bindings to the accepted Russian text. The 667 lines absent from the earlier routes were drawn separately through their native dialogue nodes. All three previously oversized dialogue lines fit the new dimensions. A targeted replay of `day26.rpy:1167:5` visually confirmed the complete last line. See `work/ru-repair-20261212/report.json`. The replays cover these routes and text surfaces. Other choice combinations and save/load behavior remain untested.
+
+## Native layers for other locales
+
+```sh
+mkdir -p work/exports
+python3 -B tools/export-native-text.py ~/Downloads/skydivision.app work/script-inventory-v4.json work/native-bindings-v4.json locales/fr work/exports/fr --locale fr
+```
+
+The native layer exporter escapes ordinary percent signs at the Ren’Py dialogue boundary and preserves legacy named formatting fields. The displayed French and Chinese wording follows the authored text. The Persian layer sets right-aligned ADV and NVL dialogue and enables right-to-left rendering while Persian is active. The other locale layers use the same shared dialogue window in the repaired app. Locale-specific fonts for the multilingual QA run come from the local test environment.
+
+The post-fix suite in `work/qa-all-fixed-20261212/report.json` records 29 completed Day 30 routes and separate Day 6 regression replays. Every route retained the replacement fruit in the Day 8 regression. The suite verified all 13,568 dialogue bindings per locale and rendered the dialogue outside each recorded route separately. The ten previous percent failures and 44 dialogue overflow measurements cleared. Real menu layout checks also fit the previously flagged Hindi, Thai and Ukrainian choice groups. A German capture shows the full six-line sample. A Persian capture shows both lines sharing a right edge with their numeric groups intact. All 1,225 original image files matched the repaired app byte for byte.
 
 ## Source and Russian text
 

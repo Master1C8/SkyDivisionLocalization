@@ -36,7 +36,7 @@ def controls(text):
     return [m.group(0) for m in CONTROLS.finditer(text)]
 
 
-def validate(inventory, batches, special):
+def validate(inventory, batches, special, *, source_date_formats=False):
     source = {row["id"]: row for row in inventory["visible"]}
     expected_special = {
         key for case in special["cases"] if case["id"] == "hunt-result"
@@ -61,7 +61,12 @@ def validate(inventory, batches, special):
             elif controls(original) != controls(russian):
                 raise ValueError(f"{key}: markup or placeholders changed")
             if key in DATE_FIELDS:
-                if DATE_FORMAT.findall(russian) != DATE_FIELDS[key]:
+                fields = DATE_FORMAT.findall(russian)
+                expected = DATE_FIELDS[key]
+                if source_date_formats:
+                    fields = sorted(fields)
+                    expected = sorted(DATE_FORMAT.findall(original))
+                if fields != expected:
                     raise ValueError(f"{key}: unexpected localized date fields")
             elif PERCENT_FORMAT.findall(original) != PERCENT_FORMAT.findall(russian):
                 raise ValueError(f"{key}: percent-format placeholders changed")

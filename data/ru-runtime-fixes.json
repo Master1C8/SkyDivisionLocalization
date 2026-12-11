@@ -1,11 +1,15 @@
 {
   "screens.rpy": {
     "sourceSHA256": "340d92ae14123b718a33a4a8950f066674accc11d8384439bf58f22930b629ee",
-    "resultSHA256": "376cd8570f07c0436939680fdf9047e47cf98280ebfec6345dffbd0c289b9933",
+    "resultSHA256": "ebddd5e1cf154465016d2fbee013fbd7025ee573005aad0e797b42cb2b5ace1b",
     "replacements": [
       {
         "old": "screen say(who, what):\n    style_prefix \"say\"\n\n    window:\n        id \"window\"",
-        "new": "screen say(who, what):\n    style_prefix \"say\"\n\n    window:\n        id \"window\"\n        ysize (max(gui.textbox_height, 384) if _preferences.language == \"ruso\" else gui.textbox_height)"
+        "new": "screen say(who, what):\n    style_prefix \"say\"\n\n    window:\n        id \"window\"\n        ysize max(gui.textbox_height, 416)"
+      },
+      {
+        "old": "style say_dialogue:\n    properties gui.text_properties(\"dialogue\")",
+        "new": "style say_dialogue:\n    properties gui.text_properties(\"dialogue\")\n    outlines [(2, \"#000a\", 0, 0)]"
       }
     ]
   },

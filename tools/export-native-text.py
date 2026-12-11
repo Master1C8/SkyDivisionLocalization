@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export Russian Ren'Py text sources from the pinned editorial candidate."""
+"""Export native Ren'Py text sources for Sky Division 18.0."""
 
 import argparse
 import ast
@@ -18,6 +18,7 @@ EDIT = runpy.run_path(str(ROOT / "tools/prepare-editorial.py"))
 SAY_TEXT = runpy.run_path(str(ROOT / "tools/native-bindings.py"))["say_text"]
 SAY_KINDS = {"dialogue", "narration", "special-visible-state"}
 STRING_KINDS = CHECK["BOUND_AS_STRING"] | {"input-placeholder", "input-prompt"}
+SAY_PERCENT = re.compile(r"%%|%\([^)]+\)[#0+ -]*\d*(?:\.\d+)?[diouxXeEfFgGcrsa%]|%")
 
 
 def literal(text):
@@ -34,7 +35,15 @@ def say_literal(text):
     return value
 
 
-def emit(game, inventory, bindings, targets, display_mappings):
+def say_runtime_text(text):
+    # This Ren'Py build applies Python's legacy percent interpolation to dialogue.
+    # Translations store displayed wording; an ordinary percent sign is not a field.
+    return SAY_PERCENT.sub(lambda match: "%%" if match[0] == "%" else match[0], text)
+
+
+def emit(game, inventory, bindings, targets, display_mappings, language="ruso", locale="ru"):
+    if not re.fullmatch(r"[A-Za-z_]\w*", language, re.ASCII):
+        raise ValueError(f"Invalid Ren'Py language identifier: {language}")
     script_files = {entry["path"]: entry["sha256"] for entry in inventory["files"]}
     identifiers = {r["id"]: r["renpy_id"] for r in bindings["bindings"]}
     if bindings["missing"] or bindings["mismatched"] or bindings["menu_errors"]:
@@ -78,18 +87,49 @@ def emit(game, inventory, bindings, targets, display_mappings):
             raise ValueError(f"Source text span changed: {stable_id}")
         # The authored speaker can have display attributes, such as the `d 8` record.
         say = source_line[:offset].lstrip()
-        say += say_literal(value) + source_line[offset + len(original):]
-        texts[path].append(f"# {stable_id}\ntranslate ruso {identifier}:\n    {say}\n")
+        say += say_literal(say_runtime_text(value)) + source_line[offset + len(original):]
+        texts[path].append(f"# {stable_id}\ntranslate {language} {identifier}:\n    {say}\n")
 
     if seen_bindings != identifiers.keys():
         raise ValueError("Native dialogue bindings and visible IDs differ")
     for key, value in display_mappings["hunt-result"].items():
         add_key(key, value, f"display-mappings:hunt-result:{key}")
     strings = [f"    old {literal(key)}\n    new {literal(value)}\n" for key, value in translations.items()]
-    files = {f"tl/ruso/{path}": "\n".join(blocks).encode("utf-8") for path, blocks in texts.items()}
-    files["tl/ruso/zz_skydiv_strings.rpy"] = ("translate ruso strings:\n\n" + "\n".join(strings)).encode("utf-8")
+    files = {f"tl/{language}/{path}": "\n".join(blocks).encode("utf-8") for path, blocks in texts.items()}
+    files[f"tl/{language}/zz_skydiv_strings.rpy"] = (f"translate {language} strings:\n\n" + "\n".join(strings)).encode("utf-8")
+    layout = locale_layout(language, locale)
+    if layout:
+        files[f"tl/{language}/zz_skydiv_layout.rpy"] = layout
     return files, {"dialogueBindings": len(seen_bindings), "stringKeys": len(translations),
                    "stringOccurrences": sum(map(len, origins.values()))}, origins
+
+
+def locale_layout(language, locale):
+    if locale != "fa":
+        return b""
+    if not re.fullmatch(r"[A-Za-z_]\w*", language, re.ASCII):
+        raise ValueError(f"Invalid Ren'Py language identifier: {language}")
+    return (
+        "init python in skydiv_persian_direction:\n"
+        "    import renpy\n"
+        "    active = False\n"
+        "    previous_rtl = False\n\n"
+        "    def on_language_change():\n"
+        "        global active, previous_rtl\n"
+        f"        if renpy.game.preferences.language == {language!r}:\n"
+        "            if not active:\n"
+        "                previous_rtl = renpy.config.rtl\n"
+        "            active = True\n"
+        "            renpy.config.rtl = True\n"
+        "        elif active:\n"
+        "            renpy.config.rtl = previous_rtl\n"
+        "            active = False\n\n"
+        "    renpy.config.change_language_callbacks.append(on_language_change)\n\n"
+        f"translate {language} style say_dialogue:\n"
+        "    textalign 1.0\n\n"
+        f"translate {language} style nvl_dialogue:\n"
+        "    textalign 1.0\n"
+    ).encode("utf-8")
 
 
 def activation_sources(game, inventory, display_mappings):
@@ -156,6 +196,50 @@ def activation_sources(game, inventory, display_mappings):
     return font.encode("utf-8"), activation
 
 
+def write_export(output, files, manifest):
+    temporary = Path(tempfile.mkdtemp(prefix=".export-", dir=output.parent))
+    try:
+        for path, blob in files.items():
+            destination = temporary / path
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(blob)
+        (temporary / "manifest.json").write_bytes(EDIT["json_bytes"](manifest))
+        if output.exists() or output.is_symlink():
+            raise FileExistsError(output)
+        temporary.rename(output)
+    finally:
+        if temporary.exists():
+            shutil.rmtree(temporary)
+
+
+def export_layer(app, inventory_path, bindings_path, locale_folder, output, locale, language):
+    if not re.fullmatch(r"[a-z]{2,3}(?:-[A-Z]{2})?", locale, re.ASCII):
+        raise ValueError(f"Invalid locale identifier: {locale}")
+    source_review = CHECK["read_json"](ROOT / "data/editorial/independent-02.json")
+    pins = {}
+    for path, key in ((inventory_path, "sourceInventorySHA256"), (bindings_path, "nativeBindingsSHA256")):
+        pins[key] = EDIT["sha256"](path.read_bytes())
+        if pins[key] != source_review[key]:
+            raise ValueError(f"Input differs from the pinned game build: {path}")
+    inventory = CHECK["read_json"](inventory_path)
+    scenes = CHECK["read_json"](ROOT / "data/special-scenes.json")
+    target = CHECK["validate"](inventory, list(locale_folder.glob("[0-9]*.json")), scenes,
+                               source_date_formats=locale != "ru")
+    if set(target) != {row["id"] for row in inventory["visible"]}:
+        raise ValueError("Incomplete authored corpus")
+    display = CHECK["read_json"](locale_folder / "display-mappings.json")
+    if set(display["hunt-result"]) != {"acierto", "fallo"} or len(set(display["hunt-result"].values())) != 2:
+        raise ValueError("The two native hunt results must stay distinct")
+    game = app / "Contents/Resources/autorun/game"
+    files, counts, origins = emit(game, inventory, CHECK["read_json"](bindings_path), target, display,
+                                  language, locale)
+    manifest = {"locale": locale, "language": language, **pins, "counts": counts,
+                "files": {path: EDIT["sha256"](blob) for path, blob in sorted(files.items())},
+                "stringOrigins": origins}
+    write_export(output, files, manifest)
+    print(json.dumps(counts))
+
+
 def export(app, inventory_path, bindings_path, candidate, output):
     plan = CHECK["read_json"](candidate / "changes.json")
     for path, key in [(inventory_path, "sourceInventorySHA256"), (bindings_path, "nativeBindingsSHA256")]:
@@ -182,19 +266,7 @@ def export(app, inventory_path, bindings_path, candidate, output):
                 "nativeBindingsSHA256": plan["nativeBindingsSHA256"],
                 "files": {path: EDIT["sha256"](blob) for path, blob in sorted(files.items())},
                 "stringOrigins": origins}
-    temporary = Path(tempfile.mkdtemp(prefix=".export-", dir=output.parent))
-    try:
-        for path, blob in files.items():
-            destination = temporary / path
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_bytes(blob)
-        (temporary / "manifest.json").write_bytes(EDIT["json_bytes"](manifest))
-        if output.exists() or output.is_symlink():
-            raise FileExistsError(output)
-        temporary.rename(output)
-    finally:
-        if temporary.exists():
-            shutil.rmtree(temporary)
+    write_export(output, files, manifest)
     print(json.dumps(counts))
 
 
@@ -202,9 +274,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("app", "inventory", "bindings", "candidate", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--locale", help="Export a single authored locale directory as a native layer")
+    parser.add_argument("--language", help="Ren'Py language identifier for --locale")
     args = parser.parse_args()
+    if args.language and not args.locale:
+        parser.error("--language requires --locale")
     try:
-        export(args.app, args.inventory, args.bindings, args.candidate, args.output)
+        if args.locale:
+            language = args.language or ("ruso" if args.locale == "ru" else args.locale.lower().replace("-", "_"))
+            export_layer(args.app, args.inventory, args.bindings, args.candidate, args.output, args.locale, language)
+        else:
+            export(args.app, args.inventory, args.bindings, args.candidate, args.output)
     except (KeyError, OSError, ValueError) as error:
         parser.error(str(error))
 
