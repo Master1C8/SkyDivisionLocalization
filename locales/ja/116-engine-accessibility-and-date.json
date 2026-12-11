@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "自動読み上げはオフです。",
-  "tl/None/common.rpym:10:9": "クリップボード読み上げはオンです。 ",
+  "tl/None/common.rpym:10:9": "読み上げテキストのクリップボード転送はオンです。 ",
   "tl/None/common.rpym:14:9": "自動読み上げはオンです。 ",
   "tl/None/common.rpym:18:9": "スライダー",
   "tl/None/common.rpym:22:9": "選択済み",
@@ -24,7 +24,7 @@
   "tl/None/common.rpym:94:9": "自動読み上げ",
   "tl/None/common.rpym:98:9": "オフ",
   "tl/None/common.rpym:102:9": "テキスト読み上げ",
-  "tl/None/common.rpym:106:9": "クリップボード",
+  "tl/None/common.rpym:106:9": "クリップボードにコピー",
   "tl/None/common.rpym:110:9": "デバッグ",
   "tl/None/common.rpym:114:9": "自動読み上げ時の音量低減",
   "tl/None/common.rpym:118:9": "このメニューではアクセシビリティの設定を変更できます。一部のゲームでは機能しない場合があり、設定の組み合わせによってはプレイできなくなることがあります。ゲームやエンジンの不具合ではありません。フォントを変更するときは、元の文字サイズに近い設定をおすすめします。",

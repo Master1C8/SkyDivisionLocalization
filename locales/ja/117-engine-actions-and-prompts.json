@@ -63,7 +63,7 @@
   "tl/None/common.rpym:570:9": "ボイスの再生を維持",
   "tl/None/common.rpym:574:9": "自動読み上げ",
   "tl/None/common.rpym:578:9": "自動読み上げ時の音量低減",
-  "tl/None/common.rpym:582:9": "クリップボード読み上げ",
+  "tl/None/common.rpym:582:9": "読み上げテキストのクリップボード転送",
   "tl/None/common.rpym:586:9": "デバッグ読み上げ",
   "tl/None/common.rpym:590:9": "特定の音声を強調",
   "tl/None/common.rpym:594:9": "ロールバックに使う画面端",

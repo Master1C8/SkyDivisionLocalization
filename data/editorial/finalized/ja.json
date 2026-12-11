@@ -1,0 +1,307 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "ja",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "02ee933616f6d2b3870edb929f9600a157b5128a8ae74717b07104b03b20342f",
+  "initialCorpusSHA256": "3246be794148e8952dbceb0f16b9a4ac53fb82d6a07b031984bbd51c88b966a2",
+  "candidateCorpusSHA256": "9b2e2be705d66549bdfc10d2449011900d1e36823e66563a924950892390e2d5",
+  "displayMappingsSHA256": "11b20d5619ac4d02e1ee610af31a40a200ac1de7ab147ae4f0d1888548cfdb1b",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/ja.json",
+  "initialSemanticReportSHA256": "6f1194599fc906a11ac0a0fae23d5a1317cc377ba0f12624910058872353421b",
+  "nativeExportManifestSHA256": "9a9fc67cb3c066b40e197aac3c2702b4996cace778c0227064af1b079949bc89",
+  "cycle": 4,
+  "closureManifestSHA256": "2b230bad281b59ad1ed3319132405292425786ca26c946f9f92c0a8d8e9df328",
+  "reviewer": {
+    "threadId": "01a26712-d0f8-7ae0-895d-fb359e89a544",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "2b230bad281b59ad1ed3319132405292425786ca26c946f9f92c0a8d8e9df328",
+      "corpusSHA256": "9b2e2be705d66549bdfc10d2449011900d1e36823e66563a924950892390e2d5",
+      "reviewedRows": 14,
+      "outcome": "clean",
+      "regressions": [
+        "Model verification confirmed GPT-6.2 Sol, medium effort. The packet covers five corrected rows and nine new dependencies. Explicit invalidations are empty. Stable IDs, source statements, previous and edited text, and the frozen native strings were reconciled for all fourteen rows.",
+        "Day 24 preserves the title 司令官 across the anonymous Katyusha radio introduction, the lieutenant’s reply, and both later addresses. The original nn, m and l bindings remain intact. The radio speaker gives a title during the anonymous turn, and the later named speaker binding remains in its original place. The lieutenant credits the commander directly for saving lives. The nearby player-name interpolation and rank remain [Myname]中尉.",
+        "Day 26 preserves the first-person plural, conditional solidarity and the comparison with others. The carried Day 27 callback at day27.rpy:1913:6 uses the same Japanese opening and retains its own stronger conclusion. No additional dependency was required for the packet.",
+        "Carried regression spot checks confirmed that day26.rpy:897:6 stays ダン中尉, day26.rpy:959:6 stays ダン少尉, and day26.rpy:2463:6 stays レッド2. The source gives Dan differing ranks and explicitly says Red 2 in the flashback line despite the established Red 2 and Red 3 assignments. These source discrepancies remain open. The prologue string binding retains レッド2 and the anonymous label remains ?????.",
+        "Both hunt outcomes are distinct in Japanese. The six native display echoes use !t with the original variable names, and all 41 protected spans in the closure match the original source, including the hunt values and comparison operands. The three Patreon copy mappings retain Dax, the Christmas mini-game and the Patreon restriction. The plan identifies two artwork placements.",
+        "Residual asset issue at day23.rpy:566:5. The narration asserts that a name and rank are visible on the door. The pinned samdoor plan records no readable name or rank and unresolved keypad markings. This remains a source/asset question. The frozen closure source-uncertainties catalog retains the other carried source issues.",
+        "Runtime and visual checks unrun. This receipt covers the exact text delta, targeted carried regression checks and the five display mappings."
+      ]
+    },
+    "receiptSHA256": "161d8f33856732f0042f5e4651a0a33f55926408698b4daf0f6fcff25f03ad21",
+    "reviewedIds": [
+      "day24.rpy:1631:5",
+      "day24.rpy:1632:7",
+      "day24.rpy:1633:8",
+      "day24.rpy:1634:7",
+      "day24.rpy:1635:6",
+      "day24.rpy:1636:7",
+      "day24.rpy:2055:6",
+      "day24.rpy:2056:6",
+      "day24.rpy:2057:6",
+      "day24.rpy:2061:6",
+      "day24.rpy:2062:6",
+      "day24.rpy:2063:6",
+      "day24.rpy:2064:6",
+      "day26.rpy:699:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "38b019caae34fa13dd35c51c6c991fc9d3adf99057f8df8fcd8d59f3ac692298",
+        "reviewedRows": 14
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "14 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "3d2bdd505eaa6930a8dfded734dac8903f1d7fa76d2c3a89652a3924824651b8",
+      "candidateCorpusSHA256": "6c8af07cd0d189072998bb7d448a8c289dedeffa586dd29d102a411fbe3a65af",
+      "adjudicationSHA256": "8b27bb483816f50c01d22f5a79fca761b94f5bd6d9d9c1d4a762482c8c353885",
+      "coverage": {
+        "initialClosure": 2985
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "acb9ad29b53b4a00de708e594fae59a7bd4aba382bd45c9ea477878e58bcb667",
+      "candidateCorpusSHA256": "e8c34c54cf08b4b84fe2c9107f54ce4987475387b0eefdb25ecd54c80058b703",
+      "adjudicationSHA256": "7a28c2498db6db6036b9b87946c8861032ba1bd56b23f9bd8cfa103c6d772bc3",
+      "coverage": {
+        "corrected": 99,
+        "new": 168,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 269
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "fbc5174d0c170d97ae5792ca2006e0af54676220a19ecdff824af478daa834eb",
+      "candidateCorpusSHA256": "14e941dd02eae69775e4b5381815a4aa1e123e2d2594a45b79a8975e6e5f062b",
+      "adjudicationSHA256": "3bd59db801b20fb2d6d1d4d17a3a30d6097e83500f8b2e40175c0d2a2f2c32b1",
+      "coverage": {
+        "corrected": 14,
+        "new": 9,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 24
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "2b230bad281b59ad1ed3319132405292425786ca26c946f9f92c0a8d8e9df328",
+      "candidateCorpusSHA256": "9b2e2be705d66549bdfc10d2449011900d1e36823e66563a924950892390e2d5",
+      "adjudicationSHA256": "58618272a09112c7916c9de7a28d0022ddd9a8d2ff7183e1a70594940078e988",
+      "coverage": {
+        "corrected": 5,
+        "new": 9,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 14
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The source makes warning lights sound. The scene also includes an audible alarm and visual warnings. 警告音 preserves the immediate sound without making the lights themselves audible."
+    },
+    "script.rpy:2442:21": {
+      "id": "script.rpy:2442:21",
+      "reason": "The singular lo has no explicit antecedent after the order to empty pockets. それ preserves the unspecified object without deciding that it is either kit."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The wash scene switches from anonymous nn to named d for the ellipsis, then back to nn, before Daxher's formal introduction. Preserve the neutral ellipsis and record the source binding mismatch."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The stop branch explicitly names Dax in its narration before his formal introduction. Preserve the authored timing and check the matching branch at day8.rpy:251:13."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "The second branch repeats the early explicit narration name, while the dialogue still uses the anonymous binding. Both translations match the source reveal timing."
+    },
+    "day8.rpy:277:9": {
+      "id": "day8.rpy:277:9",
+      "reason": "The source narrates preparation in this hunting branch before the player announces intent and the soup is subsequently ready. The candidate preserves that chronology."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The malformed Hace mucho que no fueran omits a well-formed predicate. The surrounding gratitude for Dax's food supports the retained reading of eating something other than Federation rations after a long interval."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The anonymous nn binding reappears after the formal naming in day9.rpy:393:6. The ellipsis itself is neutral and the source binding inconsistency remains."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The clause after no pudiste evitar is malformed. The scene establishes contact with the buttock, but the mechanics of the movement are unresolved. The revision omits the prior invented hip motion."
+    },
+    "day13.rpy:426:6": {
+      "id": "day13.rpy:426:6",
+      "reason": "This passage and day12.rpy:336:5 say rifle, while day2.rpy:34:5 calls the weapon recovered from Dax a small pistol. 銃 preserves ownership and avoids deciding between incompatible weapon references."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "The source ends at en tu with the possessed noun missing. The narration supplies the destination at day16.rpy:774:29. The candidate keeps the unfinished dialogue."
+    },
+    "day18.rpy:109:6": {
+      "id": "day18.rpy:109:6",
+      "reason": "Day 18 repeatedly says last night. Day 17 recalls the preceding explicit encounter as morning. A separate nighttime event is possible but unconfirmed, so the candidate preserves last night."
+    },
+    "day18.rpy:626:6": {
+      "id": "day18.rpy:626:6",
+      "reason": "Mythirl has the same spelling here and in day21.rpy:633:6. It may be a canonical spelling or a recurring typo. The established ミスリル remains consistent in both lines."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "Unaccented mate most naturally reads as maté, but Dax delivers the killing blow at day22.rpy:203:5. The neutral reference preserves the relationship without assigning the kill to the party or inventing another action."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "Traerlo can grammatically refer to the lieutenant or commander. The order names the medical wing and the later mission explicitly rescues the commander (day24.rpy:1774:6, day24.rpy:1838:6), supporting the candidate's reading."
+    },
+    "day24.rpy:3412:6": {
+      "id": "day24.rpy:3412:6",
+      "reason": "Nos es fácil appears to be a source typo for No es fácil. The following description of children being treated like objects and the player's endurance supports the negative."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "Como si fuese leaves the comparison unfinished. The candidate preserves the blast and violent shaking without supplying an invented simile."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Ángel is assigned Red 2 and the player Red 3 in the flashback (day26.rpy:1538:7). The source nevertheless says rojo dos here. The Japanese preserves the explicit call sign pending source adjudication."
+    },
+    "day26.rpy:5550:5": {
+      "id": "day26.rpy:5550:5",
+      "reason": "Manteca can mean butter or rendered fat in Latin American usage. The cookie description permits butter, but no source ingredient specification settles the sense."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "The omitted subject is inferred to be Ángela later (day26.rpy:6056:8 and day26.rpy:6064:6). The candidate leaves the subject unstated at this point in the recollection."
+    },
+    "day27.rpy:1420:6": {
+      "id": "day27.rpy:1420:6",
+      "reason": "The source sentence is malformed. The scene supports the comparison between the simulators and real machines, while the degree and aspects of equivalence remain unspecified."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "Des grammatically assigns the go-ahead to the trainee. The instructor gives the operative ¡Ahora! in the script. The translation correctly leaves the signal-giver implicit."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The script uses l even though Li's portrait is showing and Li performs the takeoff. The Japanese dialogue itself is neutral and the discrepancy belongs to the source speaker binding."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The line says they could not do it last night, although a preceding optional branch depicts intimacy. Keep the time and claim as spoken without resolving whether the branch callback was intended."
+    },
+    "day28.rpy:184:6": {
+      "id": "day28.rpy:184:6",
+      "reason": "Escobas literally means brooms, but the next line describes a square, spongy removable head and the items recur in weapon training. The candidate follows the described object consistently."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The code d assigns the response to Dax, who was left leading the recruits. Sam's portrait and his search of his own shelf point to Sam. The line itself remains unattributed."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The same d binding is used for the book offer even though Sam immediately searches his shelf. The Japanese avoids forcing an identity in the dialogue."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "The source presents spear instruction as a new proposal after Day 28's permission, mop handles and practice. Missing closure dependencies are the Day 29 elaboration at day29.rpy:1258:6–1282:6, including the request for a stick, its use as a spear, and the repeated offer to teach the protagonist. Those out-of-packet lines were consulted in the source script for context and have no candidate review coverage."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "Day29.rpy:1435:6 describes a newborn while the book is explicitly read as feto here. Both source descriptions survive and the scene does not reconcile them."
+    },
+    "day29.rpy:2354:5": {
+      "id": "day29.rpy:2354:5",
+      "reason": "In this dream, frutos secos could be nuts or dried fruit. The sweet aroma supports the retained dried-fruit reading, but the script never identifies what produces the smell."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish key caption Av. pág. is inconsistent with its rollback description. Page Up matches the default rollback binding. Page Down matches roll-forward at screens.rpy:1050:17."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The preceding source line says Shexadu went mad, then this line says the gods kept him sane. The Japanese retains the tension. The source supplies no explicit restoration cycle."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source explicitly calls Dan teniente here. ダン中尉 preserves the line even though his cover is cabo elsewhere. The source gives no explanation for the rank mismatch."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The source explicitly says teniente segundo, distinct from teniente in day26.rpy:897:6 and cabo in the later cover. The candidate preserves 少尉 here. The source supplies no reconciliation."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The player's rough estimate uses the odd phrase más de cientos before Manfred gives exactly 191. Keep the distinction between the player's overestimate and the precise correction."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "Realizando movimientos is an unfinished trailing clause after the description of coordinated feet and arms. The candidate preserves what the source establishes without specifying missing movements."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "Kealius differs from Kaelius at day30.rpy:59:12. The candidate preserves both source spellings using ケアリウス and カエリウス respectively."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish help repeats corta for watch short and watch long. The English engine help and separate long command description establish long/full representation. The candidate preserves that distinction."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The script calls the weapon a rifle here and a small pistol at day2.rpy:34:5. 銃 preserves the action without deciding which weapon the source intended."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The narration names a written name and rank. The frozen asset plan reports no legible name or rank on the door and unresolved keypad markings. The Japanese follows the narration. Visual status unrun."
+    },
+    "day24.rpy:1924:10": {
+      "id": "day24.rpy:1924:10",
+      "reason": "The title dependency extends to day24.rpy:1632:7 and day24.rpy:1635:6 (the anonymous radio introduction and its reply), and day24.rpy:2056:6 and day24.rpy:2063:6 (the two direct addresses during thanks for Katyusha air support). All four are outside the frozen closure and still use the captain title in the native text. Add these exact IDs to the title dependency and preserve the source speaker bindings and naming timing. The targeted binding check does not count these rows as reviewed."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Day 29 revisits the need for an improvised spear and the offer of instruction after Day 28 already depicted permission, prepared handles and practice. The full seven-row elaboration is present in this delta and preserves the source sequence. The source supplies no reconciliation."
+    },
+    "day7.rpy:15:6": {
+      "id": "day7.rpy:15:6",
+      "reason": "The unaccented Si lo necesitas is malformed alongside the subsequent warning. The treatment exchange supports an affirmative followed by the consequence of leaving the wounds untended. The Japanese preserves that reading."
+    },
+    "day29.rpy:1685:5": {
+      "id": "day29.rpy:1685:5",
+      "reason": "The preceding collision explicitly disables Marcus's and Jakub's fighters. Antoine's own status after impact and the exact surviving count remain unspecified. The edited wording preserves that uncertainty."
+    },
+    "day29.rpy:2383:8": {
+      "id": "day29.rpy:2383:8",
+      "reason": "Camada and the nearby cachorro address support a cohort with an animal register. The scene leaves actual kinship within the cohort open. Keep the cohort wording and anonymous nnn binding until the source switches to dom."
+    },
+    "day5.rpy:168:5": {
+      "id": "day5.rpy:168:5",
+      "reason": "The anonymous pilot recognizes their own weapon in the player's possession after the menu rejoins. Source references call the recovered weapon a small pistol and elsewhere a rifle. The generic 銃 preserves the ownership clue and leaves the weapon subtype open."
+    }
+  }
+}
