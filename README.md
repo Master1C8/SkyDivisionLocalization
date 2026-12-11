@@ -21,7 +21,11 @@ open "dist/Sky Division RU.app"
 
 The builder reconstructs the Spanish inventory, native bindings, and accepted Russian editorial snapshot. It verifies the native export against the clean independent review before applying the activation edits to a staged app. The build starts in Russian on a fresh profile, keeps the in-game language selector, and stores its local saves under `~/Library/RenPy/skydivision2-1714112738-ru/`.
 
-On December 12, 2026 the 1,225 source image files matched their counterparts in the build byte for byte. The live opening rendered Russian narration and the Russian quick menu in the same active window. The native capture hash is `55780c1aadf4d04c4251a9eccc8e700da8adb013a4d18c57b27ac70f4f51240c` under `work/ru-launch-20261212/`. This frame confirmed Cyrillic, two-line narration, the localized player-name substitution «Игрок» at `script.rpy:2168:5`, and the visible quick-menu labels. Later branches and save/load behavior remain untested.
+The builder applies `data/ru-runtime-fixes.json` after the reviewed activation edits. Its pinned replacements raise the Russian dialogue window height and fix two foraging paths. Day 6 records the outcome when the player gathers red fruit. Day 8 sends a renewed search back to its own foraging label. In both chapters, the expired search returns once a replacement search finishes. Defaults cover saved games that lack the two state variables.
+
+On December 12, 2026 all 1,225 source image files matched the repaired build byte for byte. The opening capture under `work/ru-launch-20261212/` verified Russian narration, the «Игрок» player-name substitution and visible quick-menu labels.
+
+An accelerated replay of the repaired app reached the end of Day 30 with 12,087 dialogue widgets. The two regression replays reached Days 7 and 9 with the correct retained fruit outcomes. Ren’Py resolved all 13,568 dialogue bindings to the accepted Russian text. The 667 lines absent from the earlier routes were drawn separately through their native dialogue nodes. All three previously oversized dialogue lines fit the new dimensions. A targeted replay of `day26.rpy:1167:5` visually confirmed the complete last line. See `work/ru-repair-20261212/report.json`. The replays cover these routes and text surfaces. Other choice combinations and save/load behavior remain untested.
 
 ## Source and Russian text
 

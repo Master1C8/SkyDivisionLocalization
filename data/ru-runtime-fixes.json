@@ -1,0 +1,60 @@
+{
+  "screens.rpy": {
+    "sourceSHA256": "340d92ae14123b718a33a4a8950f066674accc11d8384439bf58f22930b629ee",
+    "resultSHA256": "376cd8570f07c0436939680fdf9047e47cf98280ebfec6345dffbd0c289b9933",
+    "replacements": [
+      {
+        "old": "screen say(who, what):\n    style_prefix \"say\"\n\n    window:\n        id \"window\"",
+        "new": "screen say(who, what):\n    style_prefix \"say\"\n\n    window:\n        id \"window\"\n        ysize (max(gui.textbox_height, 384) if _preferences.language == \"ruso\" else gui.textbox_height)"
+      }
+    ]
+  },
+  "plantitas/plantitas6.rpy": {
+    "sourceSHA256": "7ba955e2ab66eb3ac794ea4688dae8152cb053d28d840d88f4850a51532c333f",
+    "resultSHA256": "e6ce142dd0ca518b603848bb02e1bc5f4a018a1a3abf3b1864dc4bffd897e44f",
+    "replacements": [
+      {
+        "old": "                    call plantitas6 from _call_plantitas6_2",
+        "new": "                    call plantitas6 from _call_plantitas6_2\n                    return"
+      },
+      {
+        "old": "                        call plantitas6 from _call_plantitas6_3",
+        "new": "                        call plantitas6 from _call_plantitas6_3\n                        return"
+      },
+      {
+        "old": "                    call plantitas6 from _call_plantitas6_4",
+        "new": "                    call plantitas6 from _call_plantitas6_4\n                    return"
+      },
+      {
+        "old": "                        call plantitas6 from _call_plantitas6_5",
+        "new": "                        call plantitas6 from _call_plantitas6_5\n                        return"
+      },
+      {
+        "old": "            $ probarfruto3 = True",
+        "new": "            $ probarfruto3 = True\n            $ day6 = \"fruto3\""
+      }
+    ]
+  },
+  "plantitas/plantitas8.rpy": {
+    "sourceSHA256": "7da8c9a544c4447621edc6820c92a790a69896ab83407aab0841afd7aefeaa65",
+    "resultSHA256": "c1a0da5935475bdc19cb1901d2a6caab2f4b2bfe6a35adc185cf83129a0a234d",
+    "replacements": [
+      {
+        "old": "                    call plantitas8 from _call_plantitas8_2",
+        "new": "                    call plantitas8 from _call_plantitas8_2\n                    return"
+      },
+      {
+        "old": "                        call plantitas8 from _call_plantitas8_3",
+        "new": "                        call plantitas8 from _call_plantitas8_3\n                        return"
+      },
+      {
+        "old": "                    call plantitas8 from _call_plantitas8_4",
+        "new": "                    call plantitas8 from _call_plantitas8_4\n                    return"
+      },
+      {
+        "old": "                        call plantitas6 from _call_plantitas6_6",
+        "new": "                        call plantitas8 from _call_plantitas6_6\n                        return"
+      }
+    ]
+  }
+}

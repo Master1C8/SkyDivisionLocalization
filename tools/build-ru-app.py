@@ -18,12 +18,33 @@ GAME = Path("Contents/Resources/autorun/game")
 SAVE_DIRECTORY = "skydivision2-1714112738-ru"
 LOCALE = "ruso"
 
+
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def run(*command):
     subprocess.run([str(arg) for arg in command], check=True)
+
+
+def apply_runtime_fixes(game):
+    fixes = json.loads((ROOT / "data/ru-runtime-fixes.json").read_bytes())
+    for relative, record in fixes.items():
+        path = game / relative
+        source = path.read_bytes()
+        if hashlib.sha256(source).hexdigest() != record["sourceSHA256"]:
+            raise ValueError(f"Runtime fix source differs: {relative}")
+        newline = b"\r\n" if b"\r\n" in source else b"\n"
+        result = source
+        for replacement in record["replacements"]:
+            old = replacement["old"].encode().replace(b"\n", newline)
+            new = replacement["new"].encode().replace(b"\n", newline)
+            if result.count(old) != 1:
+                raise ValueError(f"Runtime fix has no unique anchor: {relative}")
+            result = result.replace(old, new, 1)
+        if hashlib.sha256(result).hexdigest() != record["resultSHA256"]:
+            raise ValueError(f"Runtime fix output differs: {relative}")
+        path.write_bytes(result)
 
 
 def build(source, output):
@@ -65,11 +86,14 @@ def build(source, output):
         for relative, record in activation["sourceEdits"].items():
             path = game / relative
             path.write_bytes(edits.checked_edit(path.read_bytes(), record))
+        apply_runtime_fixes(game)
         shutil.copytree(native / "tl" / LOCALE, game / "tl" / LOCALE, dirs_exist_ok=True)
         (game / "zz_skydivision_ru_local.rpy").write_text(
             f'define config.default_language = "{LOCALE}"\n'
             'define config.enable_language_autodetect = False\n'
-            f'define config.save_directory = "{SAVE_DIRECTORY}"\n',
+            f'define config.save_directory = "{SAVE_DIRECTORY}"\n'
+            'default day6 = None\n'
+            'default dia8 = None\n',
             encoding="utf-8",
         )
         if output.exists():
