@@ -1,0 +1,288 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "th",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "2d184f6eb43015c1fa2ca1b38303c931255efddad8c4ab4918f0cb892634e91d",
+  "initialCorpusSHA256": "796494450a5c93cf43556d1ab3f49abce81b50e58cf295ae7d76c05b75630661",
+  "candidateCorpusSHA256": "447b55d0c3dd193f1095b4c92bb0a5239a3bfbd31ffaab9bfb9cb5a60a89da95",
+  "displayMappingsSHA256": "50874c6098b1fb267df5dae5971c56e70fdfb0797ff5e59623d62cc4dab67e18",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/th.json",
+  "initialSemanticReportSHA256": "0b4512bdd3f6d5af9bd57d2b6756a78c45928a782be2ab3b8155c911a23232fc",
+  "nativeExportManifestSHA256": "6f1b362ace7ba80d413ce7e8aa989520218772a350a8e51da36922935d1f2d0a",
+  "cycle": 6,
+  "closureManifestSHA256": "469b1180b516aff7d724871ca0eb45307593d0ae24723995eae91a7604109473",
+  "reviewer": {
+    "threadId": "01a2672a-6385-77b2-9f35-cade40661a7a",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "469b1180b516aff7d724871ca0eb45307593d0ae24723995eae91a7604109473",
+      "corpusSHA256": "447b55d0c3dd193f1095b4c92bb0a5239a3bfbd31ffaab9bfb9cb5a60a89da95",
+      "reviewedRows": 3,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": [
+        "Coverage came from numbered packet 001 only: one corrected row, two new dependencies, zero explicitly invalidated rows. Recomputed the frozen corpus and closure hashes and checked the native manifest and its file hashes. Matched the three full Thai lines to their native dialogue or narration blocks and checked all 41 pinned protected literals against their source positions. Unchanged carried wording was outside this cycle’s semantic read.",
+        "Day 9, day9.rpy:476:6, :492:5 and :497:6. The oxygen line follows the instruction to open the ration cube. After the cube expands at :481–482, ก้อนนั้น clearly refers to that cube and บิ conveys breaking off a piece. Dax gives the piece to the player and tells them to eat it, with the mild-flavor/nutrition contrast preserved. The handoff precedes the player’s bite at :507. Dax’s identity is already available in the scene and the three lines introduce no title, call sign or extra name. The malformed second Spanish sentence at day9.rpy:509:5 remains source provenance of the nearby Federation-ration contrast. It does not change the three reviewed lines.",
+        "Player input, script.rpy:2156 and :2162. The companion hunk matches the base and changes those two call sites. It resolves ? to ? and Player to ผู้เล่น in the actual translate th strings table at native/tl/th/zz_skydiv_strings.rpy:867–871. The localized spoken question precedes the input. The native lines for script.rpy:2159 and :2160 preserve [Myname]. The pinned strip/capitalize sequence at :2157–2158 runs ahead of both substitutions. An empty or whitespace-only entry therefore reaches the two substitutions with an empty name, and the :2161–2162 fallback assigns ผู้เล่น afterward. This ordering comes from the base script.",
+        "Gamepad template, tl/None/common.rpym:1090:9. The complete Thai native line at zz_skydiv_strings.rpy:1717 retains the exact [control!s] and [kind] interpolation. renpy/common/00gamepad.rpy:171–198 and :207–212 supply raw control names and literal button/axis kinds to the template at :60. Their display is an engine dependency.",
+        "Hunt outcomes. The native strings table binds acierto to ยิงโดน and fallo to ยิงพลาด. The six native echo bindings retain their bala variable and use !t at day3.rpy:61:21, day5.rpy:59:21, day6.rpy:52:21, day7.rpy:134:21, day8.rpy:61:21 and day13.rpy:244:21. renpy/substitutions.py:281–282 routes !t through translation. The 24 protected source state and comparison operands still use the raw keys.",
+        "Patreon promotion. Reviewed the three complete mappings against the pinned patreon-promo plan for gui/main_menu.png and images/add.png. The copy retains Dax’s glossary spelling, the Christmas mini-game, Patreon branding and exclusivity. The pinned samdoor plan and original asset hash still match. The plan reports no legible plaque for the name and rank asserted in day23.rpy:566:5 and unresolved keypad marks. Artwork display was unrun.",
+        "Rank, Red 2 and identity context. The source distinguishes teniente Dan at day26.rpy:897:6 from teniente segundo Dan at :959:6. The general qualifier in comandante general at day27.rpy:338:6 remains a pinned source question. The prologue radio and flare callbacks at script.rpy:2240–2249 and :2277–2279 use the call sign without revealing the pilot. The Thai glossary pins แดง 2 and neutral wording there. The source speaker/addressee collision at day26.rpy:2463:6 and the literal split/order conflict at :4501–4503 remain carried source observations. No rank, identity or repeated callback was changed by this delta."
+      ]
+    },
+    "receiptSHA256": "2bfe237c3f4318d53ee55fe0cdf3ae4035b551dbb624b373813036b6f6c3b24e",
+    "reviewedIds": [
+      "day9.rpy:476:6",
+      "day9.rpy:492:5",
+      "day9.rpy:497:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "57a3e3910a253e27fe2dec9d934bf0116480bf769757e2f3bf75eb59107b4215",
+        "reviewedRows": 3
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "3 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "3dccacad046641a9ef04b2cbbe303d3a9981fd8afd007f306667b2395256b301",
+      "candidateCorpusSHA256": "adfc3b070083ebb32667bdbe0689456aab6c792514cb73995c083eebe1a67f92",
+      "adjudicationSHA256": "29584d3a0b2c0f4be6ef655a148340c3395a580afeae5732d0cb21dd16be13aa",
+      "coverage": {
+        "initialClosure": 3909
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "70665aed3ae7a6af04ab7a7a67b39358d0544d0f9e37dd8033fb71b04cf6579e",
+      "candidateCorpusSHA256": "73b3697f885a044c91a2d7a2e2f8040ac50bdeb00d24db4920ce78297abb8b1d",
+      "adjudicationSHA256": "0826a0294c09eaa01468a8f8ff1132a9330d7cd37c8bce35e69fb21442907af5",
+      "coverage": {
+        "corrected": 102,
+        "new": 278,
+        "removed": 0,
+        "explicitlyInvalidated": 7,
+        "review": 387
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "73bc7cfd0b65c21310a76a95c72015cb9740754e1a58926aefab761ba51f7209",
+      "candidateCorpusSHA256": "511ffc74b8763546c57ca6b0b396a40f0a5b557c0ca4dbaa25b0c5f0612c6a25",
+      "adjudicationSHA256": "78ba298acb8dc34a9adf3ffb274c22e0387b606b03edc836be6a2e4d38e8ab24",
+      "coverage": {
+        "corrected": 17,
+        "new": 32,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 54
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "1f74ee2476624b37e4b4d65743f742a6de6805aa4b9f41d0222043026c6b6448",
+      "candidateCorpusSHA256": "5a1d83ca95ba76ed008d32595b5b8ee72140cd379b60b546c3fb3fee0c736f42",
+      "adjudicationSHA256": "7fc4ee5422d4b47801ef6830a54cf8cbea10d0618353481c1e4bf367d03ff57a",
+      "coverage": {
+        "corrected": 5,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 7
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "b80ee59c443a6efcf86d611c3b4281d6993869815114ef0d482642c7e4dedae1",
+      "candidateCorpusSHA256": "5a1d83ca95ba76ed008d32595b5b8ee72140cd379b60b546c3fb3fee0c736f42",
+      "adjudicationSHA256": "a51fa701754e8a8e4e61259477da0ac09485ef39f27f31eb9d7eeae0ca9cf17e",
+      "coverage": {
+        "corrected": 0,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 6,
+      "closureManifestSHA256": "469b1180b516aff7d724871ca0eb45307593d0ae24723995eae91a7604109473",
+      "candidateCorpusSHA256": "447b55d0c3dd193f1095b4c92bb0a5239a3bfbd31ffaab9bfb9cb5a60a89da95",
+      "adjudicationSHA256": "f430b771b28249df81153272784aeba6ad1849d4021a2ab7cdbadf094f88fedd",
+      "coverage": {
+        "corrected": 1,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 3
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "The original can parse humano as a vocative after an omitted comma or as a modifier of infierno. The opaque alien phrase offers no decisive evidence. Thai retains the shared vocative reading used in the other death branch."
+    },
+    "script.rpy:2489:23": {
+      "id": "script.rpy:2489:23",
+      "reason": "This alternate death route repeats the same line after the same alien phrase. The scope of humano remains unresolved and the Thai consistently keeps the plausible vocative reading."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "Las malditas llenador de proteína is malformed and does not identify the ration type. Generic อาหารโปรตีน leaves the exact form open and keeps the hard protein bars and gelatin separate at day3.rpy:119:17 and day3.rpy:136:18."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source names Dax in narration while the surrounding branch still uses nn and the story’s introduction comes on Day 9. The parallel scene at day8.rpy:251:13 supports the same neutral Thai choice pending confirmation of an intentional player-only disclosure."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "This alternate path repeats the source’s early Dax reference while the speaker remains anonymous. The Thai avoids revealing the name in both paths. The source timing remains ambiguous."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence is missing its main clause. A contrast with Federation rations is recoverable, but the precise elapsed time and food reference are unclear given prior island meals. The Thai preserves the contrast without claiming the protagonist has eaten only Federation rations for a long time."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "The preceding dialogue about breaking the rules supports the current guidelines reading. Guías could still refer to the Federation's guides, the hermanas guía introduced at day10.rpy:469:6. The flashback does not settle the referent."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The neck-licking exchange establishes Dax's tongue as the cause, but leaves the person who feels the tickle implicit. The following almost-addictive remark can describe the effect or the act. The Thai leaves the experiencer implicit."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The original speaker code is m and the first-person maté is explicit, though narration at day22.rpy:203:5 gives Dax the finishing blow. Keep the source attribution in Thai pending clarification of the line or speaker code."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The source recap explicitly says 24 days, although the rescue and return to base already occur on Day 23. The Thai retains 24. Resolving the discrepancy requires clarification of the source timeline."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "En la primera hora can qualify the launch cohort or the timing of the losses. The Thai takes it as timing the losses. The source does not settle which reading controls the statistic."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish breaks off at como si fuese without supplying the comparison. The Thai conveys the strong shaking and supplies no comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The source statement has speaker a with Angel on screen, and addresses Red 2. Angel is explicitly Red 2 at day26.rpy:1218:8 and day26.rpy:1538:7. The frozen Thai native line retains speaker a and the Red 2 address. Speaker or addressee attribution remains a source concern."
+    },
+    "day26.rpy:5550:5": {
+      "id": "day26.rpy:5550:5",
+      "reason": "Manteca can denote butter or another cooking fat in Latin American Spanish. The cookie scene gives an aroma without naming the recipe or specifying the fat. เนย is plausible and the ingredient remains unconfirmed."
+    },
+    "day27.rpy:338:6": {
+      "id": "day27.rpy:338:6",
+      "reason": "Comandante general is explicit in this formal introduction. The source glossary and Day 23 establish Lehmann as commander, but that evidence does not settle whether general denotes a separate grade or a formal qualifier. Confirm the source title before expanding the established Thai rank."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The source has l as the speaker, though Li reports maximum afterburner just before it and performs the takeoff just after it. The Thai uses a feminine reply that fits either. The scene leaves a source binding anomaly."
+    },
+    "day27.rpy:1957:5": {
+      "id": "day27.rpy:1957:5",
+      "reason": "The narration has Jakub leave before the next exchange with him and the dismissal at day27.rpy:1962:7–1968:7. The Thai preserves that sequence; the source does not show whether a moment was skipped."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The Day 28 line says they could not do it last night, though both Day 27 role branches depict sex before the transition. Keep the source claim while the chronology or referent remains unconfirmed."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The Spanish stops after realizando movimientos and gives no further description. The candidate preserves coordinated feet and arms without inventing a particular move."
+    },
+    "day29.rpy:80:6": {
+      "id": "day29.rpy:80:6",
+      "reason": "The original threat says count to five, but inspection of the original scene confirms a countdown. The candidate preserves the threat and both frozen endpoints. The numbered closure omits the intermediate spoken numbers at day29.rpy:89:6, day29.rpy:95:6 and day29.rpy:101:6, so those three target lines have no independent coverage in this packet set."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The source tags this line d while Sam immediately searches his shelves at day29.rpy:598:5 and continues speaking at day29.rpy:599:6. The Thai keeps the first person without inserting the name of either speaker."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Dax asks for a stick or staff, although Day 28 already shows him obtaining broom handles and training with them at day28.rpy:595:5–708:5. The Thai preserves the repeated request."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The player calls the illustration a newborn at this line and then reads that it is a fetus at day29.rpy:1436:6. Both descriptions remain distinct in Thai."
+    },
+    "day30.rpy:59:12": {
+      "id": "day30.rpy:59:12",
+      "reason": "The original guard says Kaelius here and Kealius at day30.rpy:221:12. The canon records both spellings for Dax's father. Thai consistently uses เคลิอุส, while the preferred Latin-script spelling remains unresolved."
+    },
+    "day30.rpy:1347:6": {
+      "id": "day30.rpy:1347:6",
+      "reason": "The two-space separator begins with Junkman and is consistent in the original through day30.rpy:1385:6. The Thai preserves it. Whether the additional spacing was intended remains a source formatting question."
+    },
+    "day16.rpy:1260:9": {
+      "id": "day16.rpy:1260:9",
+      "reason": "The glossary gives Calystria as Dax's grandmother, with no parental side. The words คุณยาย here and at day16.rpy:1406:6 select the maternal side. Day 30's parallels between Calystria and Dax's mother are suggestive, but the source passages checked do not explicitly settle the kinship side."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source calls the cover identity teniente Dan here and teniente segundo Dan at day26.rpy:959:6, after introducing second-in-command Dan at day26.rpy:311:6. The Thai preserves the distinction between ร้อยโท and ร้อยตรี, without deciding whether the earlier address is shorthand or a continuity discrepancy."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "The literal No separaremos conflicts with the immediate orders giving different targets to Red 2 and Reds 3–4. The candidate follows the split expressly ordered in the next lines, treating No as the likely typo for Nos."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "Des is second person in the source instruction, but the instructor's ¡Ahora! at day27.rpy:1500:6 is the actual start cue to Li. Thai follows the source scene's action and assigns the cue to the instructor."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The hesitation and the next line use Dax's source speaker code while the player is in Sam's office and Dax is training the recruits. The hesitation adds no identity in Thai."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The original names a rifle during the attack, while day2.rpy:34:5 explicitly describes the recovered weapon as a small pistol. The Thai preserves the two source weapon terms. The source inspected does not resolve the continuity."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The narration explicitly gives both the name and rank on the door. The pinned samdoor asset plan reports no legible plaque and unresolved keypad markings. Thai correctly preserves the narration. Art remains unverified in this review."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The source reuses sof across multiple people. After the shot the Ninth Squadron voice announces surrender without naming itself. The Thai leaves that voice unnamed and does not reattribute it to the previous leader."
+    },
+    "day26.rpy:781:5": {
+      "id": "day26.rpy:781:5",
+      "reason": "Spanish repeats el artillero. The sprites, roster and three-person greeting at day26.rpy:782:6 support three arrivals and Shin as the only gunner here."
+    },
+    "day26.rpy:4502:8": {
+      "id": "day26.rpy:4502:8",
+      "reason": "These orders and day26.rpy:4503:8 give Reds 3–4 the escorts and Manfred’s pair the bombers. The previous No separaremos is inconsistent with that instruction and plausibly a typo for Nos. Retain the contextual split reading."
+    },
+    "day29.rpy:2417:8": {
+      "id": "day29.rpy:2417:8",
+      "reason": "Missing review dependency. The original scene at day29.rpy:2411:8 and day29.rpy:2414:8 moves directly from Calystria’s ‘mi hija’ to Dax’s ‘tu madre’ before this sentence continues with her presence. These two dialogue rows are absent from the closure and the numbered packets. The source exchange supports maternal คุณยาย and changes the earlier scope assessment. Include both frozen target rows in the next review to verify that the kinship bridge survives."
+    },
+    "day2.rpy:34:5": {
+      "id": "day2.rpy:34:5",
+      "reason": "The original here explicitly calls the pilot’s weapon a small, heavy pistol. The later encounter explicitly uses rifle wording in its source context. Weapon continuity remains unresolved in the source. Preserve the individual weapon descriptions and avoid implying an unrecorded exchange."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "자동 음성 읽기가 꺼졌습니다.",
-  "tl/None/common.rpym:10:9": "‘클립보드 음성 읽기’가 켜졌습니다. ",
+  "tl/None/common.rpym:10:9": "읽을 텍스트를 클립보드에 복사하는 모드가 켜졌습니다. ",
   "tl/None/common.rpym:14:9": "자동 음성 읽기가 켜졌습니다. ",
   "tl/None/common.rpym:18:9": "막대",
   "tl/None/common.rpym:22:9": "선택됨",
@@ -14,7 +14,7 @@
   "tl/None/common.rpym:54:9": "글꼴 바꾸기",
   "tl/None/common.rpym:58:9": "기본값",
   "tl/None/common.rpym:62:9": "DejaVu Sans",
-  "tl/None/common.rpym:66:9": "Opendyslexic",
+  "tl/None/common.rpym:66:9": "OpenDyslexic",
   "tl/None/common.rpym:70:9": "텍스트 크기 배율",
   "tl/None/common.rpym:74:9": "초기화",
   "tl/None/common.rpym:78:9": "줄 간격 배율",

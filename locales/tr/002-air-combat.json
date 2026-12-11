@@ -41,7 +41,7 @@
   "script.rpy:2249:10": "Isı fişeklerini atıyorum!",
   "script.rpy:2250:6": "Nişangâhımda.",
   "script.rpy:2251:6": "Sağa dön!",
-  "script.rpy:2252:5": "Kırmızı 2 sertçe sağa dönüp önünü açtı.",
+  "script.rpy:2252:5": "Kırmızı 2 sertçe sağa dönüp ateş edebilmen için önünü açtı.",
   "script.rpy:2257:5": "Düşman avcı uçağı nişangâhına girer girmez tetiğe bastın.",
   "script.rpy:2259:5": "Mermiler sağ kanada isabet etti. Bazıları doğrudan düşman pilotun kokpitine girip ağır hasar verdi.",
   "script.rpy:2260:5": "Yine de kaçınma manevralarıyla çatışmadan uzaklaşmaya çalışıyordu.",
@@ -64,5 +64,5 @@
   "script.rpy:2290:6": "Kaçmana izin vermeyeceğim... Kergha...",
   "script.rpy:2296:5": "Bir düşman uçağı sana kilitlenip güdümlü füze ateşleyince uyarı sistemi devreye girdi.",
   "script.rpy:2297:6": "...",
-  "script.rpy:2298:5": "Karşı tedbirleri devreye soktun ve düşman füzesi uçuş hattından saptı."
+  "script.rpy:2298:5": "Karşı tedbirleri devreye soktun ve düşman füzesi senin uçuş hattından saptı."
 }

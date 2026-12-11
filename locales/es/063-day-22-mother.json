@@ -21,7 +21,7 @@
   "day22.rpy:343:6": "[Myname]...",
   "day22.rpy:346:6": "No llegué a conocer a mi madre.",
   "day22.rpy:349:6": "...",
-  "day22.rpy:352:6": "No sé por qué, pero... me dio pena oír a ese animal llorar por su cría.",
+  "day22.rpy:352:6": "No sé por qué, pero... me dio pena ver a ese animal llorar la muerte de su cría.",
   "day22.rpy:355:6": "¿Qué le pasó a tu madre...?",
   "day22.rpy:358:6": "Enfermó cuando nací y murió poco después.",
   "day22.rpy:361:6": "No tengo ningún recuerdo... Ni siquiera de su rostro...",
@@ -37,9 +37,9 @@
   "day22.rpy:385:6": "Te quiero, [Myname].",
   "day22.rpy:386:6": "Intentemos dormir un poco.",
   "day22.rpy:387:6": "Sí, estoy bastante cansado.",
-  "day22.rpy:392:5": "Te tumbaste junto al fuego y Dax se acurrucó a tu lado.",
+  "day22.rpy:392:5": "Te tumbaste junto al fuego y Dax se acercó a ti.",
   "day22.rpy:393:6": "Descansa.",
   "day22.rpy:394:6": "Zzz...",
   "day22.rpy:395:5": "Dax se había quedado dormido de puro cansancio.",
-  "day22.rpy:397:5": "El crepitar del fuego y el ruido de los insectos te fueron adormeciendo."
+  "day22.rpy:397:5": "El crepitar del fuego y el ruido de los insectos te fueron adormeciendo hasta que te quedaste dormido."
 }

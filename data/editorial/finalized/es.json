@@ -1,0 +1,292 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "es",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "5253628831a77e4d5d2b42767711999b0deddbc01e479a458f529eb68d0b2de1",
+  "initialCorpusSHA256": "a2f6343bdda8992ae0fd4185ffb97145f3f628f308bd3415aceb2952e9a34bfc",
+  "candidateCorpusSHA256": "2e18ba5ce60eac4b8dfd76431e279c551cb610cdd7a5dc730f05068ca695036f",
+  "displayMappingsSHA256": "90655961b4655b5094040d8ca33bf80bbad000d92e385ef76af0a8df92c6f1b2",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/es.json",
+  "initialSemanticReportSHA256": "9fc62211cb3063fac5efaafabd70085113cc68f564e731a1019186d753220e56",
+  "nativeExportManifestSHA256": "d8ed3a54a820d60afd003fcee98b4b3b0a569446ebda82d8a10209c3b73ad7bb",
+  "cycle": 5,
+  "closureManifestSHA256": "7a87442121724f6afe72eb9c01c07d7f84cbb8097bf22e6c79a155bf25a1b574",
+  "reviewer": {
+    "threadId": "01a26727-d44e-7763-9dc8-580801c5dd6f",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "7a87442121724f6afe72eb9c01c07d7f84cbb8097bf22e6c79a155bf25a1b574",
+      "corpusSHA256": "2e18ba5ce60eac4b8dfd76431e279c551cb610cdd7a5dc730f05068ca695036f",
+      "reviewedRows": 2,
+      "outcome": "clean",
+      "regressions": {
+        "session": "verify-one.py es confirmed gpt-6.2-sol, medium, before localization inputs were opened.",
+        "coverage": "Read packet 001 in full and matched both edited sentences to the authored corpus and their native lines. The frozen delta is two corrected rows, zero new dependencies and zero explicit invalidations. Other referenced lines were consulted only for targeted regressions. Verified the frozen closure, corpus and all 36 native text-file hashes.",
+        "deltaWording": "day26.rpy:3896:5 preserves Manfred's single target, the shootdown and the enemy pilot's near-total lack of reaction time. The malformed modifier in the preceding source line at day26.rpy:3895:6 is tracked in source-uncertainties.json. day29.rpy:2404:5 preserves the hands, reassuring shield metaphor, habitual imperfect and plural adversities in one sentence.",
+        "playerInput": "Matched the player-input.patch hunk to the original script. At script.rpy:2156:29/44 the es branch resolves '?' to '?' and 'Player' to 'Jugador' in native/tl/es/zz_skydiv_strings.rpy:867–871. The later es fallback at script.rpy:2162:20 uses that same unique 'Player' key. Non-es branches retain the original literals. The pinned source order strips and capitalizes input at script.rpy:2157–2158, then interpolates [Myname] in both lines at script.rpy:2159–2160 before the empty test at script.rpy:2161 and fallback at :2162. Blank or whitespace-only input can therefore leave these two interpolations empty before the later value becomes 'Jugador'. Source ordering provenance.",
+        "gamepad": "tl/None/common.rpym:1090:9 maps via the exact English old key to the complete native 'Pulsa o mueve «[control!s]» ([kind]).' Both placeholders are exact and ordered. The actual bundled renpy/common/00gamepad.rpy:45–60 consumer receives control/kind directly. At :171–198 and :207–212 the engine supplies raw button/axis labels such as leftshoulder and lefttrigger and the raw kinds button and axis. Their display is a residual engine dependency. The active calibration title takes lowercase [name] at :56. The uppercase [Name] key at tl/None/common.rpym:1086:9 is carried with no active consumer established.",
+        "displayMappings": "Reviewed all five authored mappings. The six hunt echoes at day3.rpy:61:21, day5.rpy:59:21, day6.rpy:52:21, day7.rpy:134:21, day8.rpy:61:21 and day13.rpy:244:21 use the native !t conversion to render Acierto/Fallo from exact acierto/fallo values. Verified all 41 pinned protected literals against the source spans, including the raw hunt choices and comparisons. The three Patreon strings retain the Dax Christmas theme, minigame and Patreon exclusivity for gui/main_menu.png and images/add.png.",
+        "ranksAndRed2": "In the rank regression the lieutenant introduces Dan as second in command at day26.rpy:311:6, calls him teniente segundo at day26.rpy:959:6, and the Day 27 lines at :565:6 and :632:6 call him cabo Dan. The localized values preserve each source distinction. In the flashback Ángel is appointed Rojo 2 at day26.rpy:1538:7 and :1952:8, but the source at :2463:6 uses Ángel's a code and sprite to address Rojo 2. The native text preserves that source attribution, the separate pilot references at :2011:5 and :2226:6, and the loss report at :2512:8. The later assignment to Shin at day29.rpy:1634:6 and the neutral prologue radio sequence at script.rpy:2240:6–2279:10 preserve their respective contexts.",
+        "identityAndCallbacks": "Verified the shared ????? lookup, anonymous Domina cue at day29.rpy:2360:8 through the named binding at :2397:8 and Abuela at :2400:6, Ángel's nickname followed by the Ángela introduction at day26.rpy:5332:6 and :5336:6, and the Ninth Squadron utterance at day24.rpy:2007:8 with the source's unidentified post-shot speaker. Checked the repeated «fuertes y regios por la humanidad» at day26.rpy:1266:7 and :1875:7, and the grammatical continuations at day16.rpy:1113:6–1114:6 and day30.rpy:723:18–728:18.",
+        "artworkProvenance": "Verified the pinned asset plan and original file hash for images/vehicles/interior/samdoor.png (script.rpy:435, day23.rpy:564). The prior asset plan could establish no readable plaque and left tiny keypad markings unresolved. The wording at day23.rpy:566:5 preserves the source claim that both name and rank are on the door.",
+        "runtime": "unrun",
+        "visual": "unrun"
+      }
+    },
+    "receiptSHA256": "696f01a62bf945f5dca32055afc956ce1c335c8120850dba3f36b9e6db4136dc",
+    "reviewedIds": [
+      "day26.rpy:3896:5",
+      "day29.rpy:2404:5"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "d6eb93bdfac838c32a316eb9710e9f2c4a323bb0b8358833cf44b9f026838ab0",
+        "reviewedRows": 2
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "2 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "6941acc17a3f73df3c354aae7aacc13281a32e692dc4c28dfdf2a2fc2acca431",
+      "candidateCorpusSHA256": "9fc8716aee4bfa522bb931b877e608865d13f1172b31dab399a227dfeb13ec3d",
+      "adjudicationSHA256": "6d63c2e7ab8723f7dd96e50440d08f6cd8c3e83b396f064633e92381b36f9d1e",
+      "coverage": {
+        "initialClosure": 5444
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "7f1fd58604fbb68036ec6d6575f9e90265a2335c6d4ea6b2356eaf67a7d923ac",
+      "candidateCorpusSHA256": "9df10d998f194c38d4829d4ed5017a2e6e3ee9d08f6de54bce6c9455b886048c",
+      "adjudicationSHA256": "78797ebfd0e0ba1a1e0cfcd82e74afe58adbc09eabb1e1552c0481d30a713896",
+      "coverage": {
+        "corrected": 219,
+        "new": 314,
+        "removed": 0,
+        "explicitlyInvalidated": 14,
+        "review": 547
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "8e0d0bb4fb08b020e2ee7cbd041546fae99e095962a520bf0d855a4bfc35e8e1",
+      "candidateCorpusSHA256": "e32a9c6409dd63b5f0298056e33de6c2518170912d9631370954b1575727b374",
+      "adjudicationSHA256": "aa728318c5ed4673636a962e08ce44585e22271b756b089b1483d0c9ee4c2d7b",
+      "coverage": {
+        "corrected": 28,
+        "new": 39,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 72
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "325973f80d438c50d259436ca1c4133972e692604a3666b4ef22b3b0322cf624",
+      "candidateCorpusSHA256": "0df9edd5f2fa505675887ea469bb14072a080a8466f5813e02ba9d5a3c6e94b1",
+      "adjudicationSHA256": "631cfccd4a10b314846cde1b62f7270ed65bb27d1a204e51bc546c00c5658404",
+      "coverage": {
+        "corrected": 5,
+        "new": 5,
+        "removed": 3,
+        "explicitlyInvalidated": 1,
+        "review": 11
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "7a87442121724f6afe72eb9c01c07d7f84cbb8097bf22e6c79a155bf25a1b574",
+      "candidateCorpusSHA256": "2e18ba5ce60eac4b8dfd76431e279c551cb610cdd7a5dc730f05068ca695036f",
+      "adjudicationSHA256": "29a76a78929038dbb16808c5c9e0fe6ca4f53bb3584685f479265415062282ab",
+      "coverage": {
+        "corrected": 2,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 2
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The source possessive «su» is ambiguous in isolation. The shipped About text identifies the main-menu Twitter link as Marius’s and the candidate leaves Fiverr ownership open."
+    },
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "The source leaves «humano» unpunctuated in both fatal branches. It could modify «infierno» or address the player. Preserve the unresolved scope and singular «Te veré»."
+    },
+    "script.rpy:2489:23": {
+      "id": "script.rpy:2489:23",
+      "reason": "This repeats script.rpy:2402:15. Preserve whether «humano» is a vocative or qualifies «infierno», and keep the speaker’s singular verb."
+    },
+    "day9.rpy:66:5": {
+      "id": "day9.rpy:66:5",
+      "reason": "The narration identifies the enemy pilot before the player asks who fired and recognizes him. Preserve that information sequence. The reason for the authorial ordering remains unresolved."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second source sentence is syntactically incomplete. Earlier hunted or foraged meals rule out imposing a branch-wide timeline from the fragment. Keep the enjoyment and comparison with Federation rations."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source omits a verb after «no pudiste evitar» and switches to a present subjunctive. The candidate supplies pressure against the buttock and interprets the depth as slight. The exact degree is unspecified in the source."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "«Guías» may mean Federation rules or refer to the institutional title «hermanas guía» at day10.rpy:469:6. The preceding objection to copying supports «normas», so retain that reading while the source referent remains unconfirmed."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The song uses a single endless forest, while Dax's explanation uses plural «bosques infinitos» and says Shexadu goes mad. Preserve the plural and the apparent contradiction with the gods keeping him sane at day16.rpy:1259:14."
+    },
+    "day17.rpy:452:13": {
+      "id": "day17.rpy:452:13",
+      "reason": "«Aceptarte» can be physical accommodation or emotional acceptance. Penetration has already happened at day17.rpy:432:13, so the candidate correctly retains both readings."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source does not specify who feels the tickle. Dax says he likes licking the player and calls it addictive immediately after, which supports the current reading without conclusively resolving the experiencer."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "Keep the protagonist’s explicit «maté». Dax delivers the narrated killing blow at day22.rpy:203:5 and also claims killing the offspring at day23.rpy:228:6. The conflicting source attribution is unresolved."
+    },
+    "day23.rpy:346:9": {
+      "id": "day23.rpy:346:9",
+      "reason": "The player calls Dax part of the «realeza kergha», consistent with the language at day20.rpy:186:6. Noble-house membership is established, but the exact royal status is unresolved. Preserve the claim in this choice as dialogue."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "«Traerlo de vuelta» could refer to the commander or the lieutenant. The candidate preserves the source pronoun and both antecedents."
+    },
+    "day24.rpy:3602:6": {
+      "id": "day24.rpy:3602:6",
+      "reason": "The text distinguishes «raza imperial» from Dax’s own race. Canon leaves the former referent unresolved. The edit preserves that difference without equating it with the Empire’s residents."
+    },
+    "day26.rpy:1266:7": {
+      "id": "day26.rpy:1266:7",
+      "reason": "Keep «fuertes y regios por la humanidad» with its exact recurring phrase at day26.rpy:1875:7. The source does not establish whether «regios» is literal or a mistaken word."
+    },
+    "day26.rpy:1875:7": {
+      "id": "day26.rpy:1875:7",
+      "reason": "The exact slogan «fuertes y regios por la humanidad» matches Trist’s line at day26.rpy:1266:7. Neither scene resolves the unusual «regios»."
+    },
+    "day26.rpy:2053:8": {
+      "id": "day26.rpy:2053:8",
+      "reason": "«Pilotos de acción» has no confirmed rank or unit meaning. The generic designation retains the 1-minute scramble time and leaves the source designation unresolved."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The comparison is missing after «como si fuese». The candidate preserves the interruption without supplying an object or manner."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Manfred appoints Ángel as Rojo 2. The simulator shows Rojo 2 as separate from the player, yet the native script uses Ángel’s «a» code and sprite for this order addressed to Rojo 2. Preserve the call sign, attribution and subsequent loss report pending source resolution."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The source estimate «más de cientos» is malformed and inconsistent with Manfred’s exact 191 in the response. «Cientos» keeps the character’s rough claim and the discrepancy."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The native line uses «l» (Lydia), while Li is shown at the controls before the cue and named as the pilot who acts afterward. Preserve the feminine stammer and source speaker binding pending clarification."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The source assigns this offer to Dax’s d code even though Sam then searches, selects and presents the book. The candidate correctly preserves the source binding and the repeated perfecto. The speaker mismatch remains unresolved."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "Dax’s suggestion follows the earlier spear proposal to Sam and demonstration at day28.rpy:442:6 and day28.rpy:625:6. The apparent repetition is in the source. The candidate avoids adding a claim that this is the first proposal."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The player describes a newborn, then reads that the same image shows a fetus. The candidate retains both descriptions and leaves the source inconsistency open."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "Dax already took off his helmet at day29.rpy:1725:5 and is not shown putting it back on. The edit preserves the unexplained second removal."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same escort calls Dax’s father «Kaelius» at day30.rpy:59:12 and «Kealius» here. Both spellings are in the native script and pinned canon. Preserve them pending source resolution."
+    },
+    "day30.rpy:1250:6": {
+      "id": "day30.rpy:1250:6",
+      "reason": "The source repeats the exact credited alias «John» from day30.rpy:1214:6. Both credit occurrences must be retained as authored."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "The source has «Z3R0H» with zero here and «Z3ROH» with capital O at day30.rpy:1265:6. Their relationship is unverified. Both aliases remain exact."
+    },
+    "day30.rpy:1347:6": {
+      "id": "day30.rpy:1347:6",
+      "reason": "The final 39 tier labels through day30.rpy:1385:6 preserve two source spaces before the parenthetical tier. The purpose of the spacing is unknown."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "The bundled _gamepad_control screen takes lowercase [name]. No active consumer of the uppercase [Name] legacy lookup is established. Keep both case-sensitive variants and check the current lowercase consumer separately."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The asset sidecar for images/vehicles/interior/samdoor.png records no readable name or rank in the original artwork. Preserve the source narration that both are written on the door. In-game artwork display remains unrun."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The source calls the event «anoche» here and in the alternate Day 18 callbacks. Its chronology conflicts with the preceding scene’s morning framing. Preserve the source time reference until the timeline is adjudicated."
+    },
+    "day2.rpy:34:5": {
+      "id": "day2.rpy:34:5",
+      "reason": "The early reference identifies a small pistol. The later rifle reference at day23.rpy:147:5 raises a source continuity question. Preserve the weapon type named at each point pending clarification."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The shared «sof» label continues after the shot. The original identifies the ninth squadron but does not identify who gives its final surrender announcement."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The lieutenant introduces Dan as second in command at day26.rpy:311:6 and here calls him «teniente segundo». Day 27 calls him «cabo Dan» at day27.rpy:565:6 and day27.rpy:632:6. Preserve the exact rank spoken at each point pending source clarification."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The source says they could not do it the previous night, but the Day 27 branch context at day27.rpy:2091:9 and day27.rpy:2200:9 depicts the event. Preserve the day reference and negative statement pending source clarification."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The native Day 8 scene uses the named Dax speaker code «d» before the later spoken introduction. The continuation and its stammered lines retain that authored binding. The reason for the early label remains unresolved."
+    },
+    "day24.rpy:1767:5": {
+      "id": "day24.rpy:1767:5",
+      "reason": "The source says that the blast acabó con los enemigos and immediately has the player order another attack and finish off enemies still moving. The candidate keeps the source wording and plural. The three lines establish survivors of the initial blast, while the reason for the source’s wording remains open."
+    },
+    "day26.rpy:781:5": {
+      "id": "day26.rpy:781:5",
+      "reason": "The source repeats el artillero. The three people shown, the lieutenant’s a los tres, and Shin’s count support the candidate’s single reference to Shin as artillero. The reason for the duplicated source phrase remains unknown."
+    },
+    "day27.rpy:1501:5": {
+      "id": "day27.rpy:1501:5",
+      "reason": "The previous instruction supports palanca for the malformed de la del timon. The action explicitly names Li, while the preceding stammer at day27.rpy:1499:6 uses Lydia’s code in the source. Maintain both until the author clarifies the binding."
+    },
+    "day26.rpy:3895:6": {
+      "id": "day26.rpy:3895:6",
+      "reason": "The source has the malformed phrase «un tarde». Manfred’s immediately preceding report establishes that the fighters apparently came to aid the fleet. «Demasiado tarde para eso» preserves the tactical reading, though the exact intended modifier cannot be recovered from the source."
+    }
+  }
+}

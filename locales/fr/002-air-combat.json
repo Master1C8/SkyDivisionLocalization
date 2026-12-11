@@ -5,7 +5,7 @@
   "script.rpy:2181:6": "Restez sur vos gardes. Ces ordures de Kerghas peuvent surgir à tout moment.",
   "script.rpy:2183:6": "Compris ?",
   "script.rpy:2185:10": "Reçu, chef. On ouvre l’œil.",
-  "script.rpy:2186:10": "Oui, mon commandant.",
+  "script.rpy:2186:10": "Oui, chef.",
   "script.rpy:2188:10": "Compris.",
   "script.rpy:2190:10": "Reçu.",
   "script.rpy:2192:6": "...",
@@ -45,12 +45,12 @@
   "script.rpy:2257:5": "Quand le chasseur ennemi entra dans ton viseur, tu pressas les détentes.",
   "script.rpy:2259:5": "Les projectiles frappèrent l’aile droite. Certains touchèrent directement le cockpit ennemi et causèrent de lourds dégâts.",
   "script.rpy:2260:5": "Pourtant, le chasseur poursuivait ses manœuvres d’évitement pour échapper au combat.",
-  "script.rpy:2262:6": "Continuez. Je vais finir ce Kergha.",
+  "script.rpy:2262:6": "Continuez votre travail. Je vais en finir avec ce kergha.",
   "script.rpy:2263:10": "Compris, chef. Bonne chasse.",
-  "script.rpy:2267:5": "Tu quittas ton escadron pour poursuivre le chasseur ennemi qui zigzaguait en laissant une traînée de fumée pour esquiver tes rafales.",
+  "script.rpy:2267:5": "Tu quittas ton escadron pour poursuivre le chasseur ennemi. Il virait à gauche et à droite pour esquiver tes rafales, en laissant derrière lui un sillage de fumée.",
   "script.rpy:2269:6": "Ça ne sert à rien… Il est temps de crever, Kergha de merde.",
   "script.rpy:2271:10": "J’en ai touché un !",
-  "script.rpy:2273:10": "Merde… On m’a touché, je saigne !",
+  "script.rpy:2273:10": "Merde… J’ai pris un coup, je saigne !",
   "script.rpy:2275:10": "Rouge 3, couvre Rouge 4.",
   "script.rpy:2277:10": "Merde, on me verrouille encore !",
   "script.rpy:2279:10": "Je n’ai plus de leur—",
@@ -64,5 +64,5 @@
   "script.rpy:2290:6": "Je ne te laisserai pas t’échapper… Kergha…",
   "script.rpy:2296:5": "L’alarme retentit : un appareil ennemi t’avait verrouillé et venait de tirer un missile guidé.",
   "script.rpy:2297:6": "...",
-  "script.rpy:2298:5": "Tu activas les contre-mesures de ton chasseur et le missile ennemi dévia de sa trajectoire."
+  "script.rpy:2298:5": "Tu activas les contre-mesures de ton chasseur et le missile ennemi s’écarta de ta trajectoire."
 }

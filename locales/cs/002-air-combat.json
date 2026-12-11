@@ -31,7 +31,7 @@
   "script.rpy:2229:6": "Zničte je!",
   "script.rpy:2230:10": "Ano, pane!",
   "script.rpy:2232:10": "Už letí!",
-  "script.rpy:2236:5": "Černými mračny se závratnou rychlostí řítily salvy střepin a tříštivých střel.",
+  "script.rpy:2236:5": "Oblohou zataženou černými mraky se závratnou rychlostí řítily salvy střepin a výbušných střel.",
   "script.rpy:2238:10": "Mám vás, parchanti! O jednoho míň!",
   "script.rpy:2240:6": "Rudý 2, máš jednoho za sebou.",
   "script.rpy:2242:10": "Zahajuju úhybné manévry.",
@@ -49,10 +49,10 @@
   "script.rpy:2263:10": "Rozumím, pane. Dobrý lov.",
   "script.rpy:2267:5": "Odpojil ses od letky a pustil se za kouřící stíhačkou. Kličkovala doleva a doprava a vyhýbala se tvým dávkám.",
   "script.rpy:2269:6": "Marná snaha… Je čas chcípnout, zasranej Kerghu.",
-  "script.rpy:2271:10": "Jednoho mám!",
+  "script.rpy:2271:10": "Zásah! Jeden to schytal!",
   "script.rpy:2273:10": "Do prdele… dostali mě, krvácím!",
   "script.rpy:2275:10": "Rudý 3, kryj Rudého 4.",
-  "script.rpy:2277:10": "Do prdele, zase mě mají zaměřeného!",
+  "script.rpy:2277:10": "Do prdele, zase mě drží v zaměřovači!",
   "script.rpy:2279:10": "Došly mi svět-",
   "script.rpy:2281:10": "Stíhačka Rudého 2 šla k zemi…",
   "script.rpy:2283:10": "Pane, máme příliš velké ztráty. Musíme se stáhnout.",
@@ -64,5 +64,5 @@
   "script.rpy:2290:6": "Nenechám tě utéct… Kerghu…",
   "script.rpy:2296:5": "Rozezvučel se poplach. Nepřátelský letoun tě zaměřil a vypálil naváděnou střelu.",
   "script.rpy:2297:6": "...",
-  "script.rpy:2298:5": "Aktivoval jsi obranné systémy stíhačky a nepřátelská střela uhnula z kurzu."
+  "script.rpy:2298:5": "Spustil jsi protiopatření stíhačky a nepřátelská střela se odchýlila od tvé letové dráhy."
 }

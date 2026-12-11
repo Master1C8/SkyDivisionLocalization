@@ -1,0 +1,394 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "vi",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "3430a3ecb90b0cf00f68df12fe0f80a5a889692114901f69b12ccab69d0d28a5",
+  "initialCorpusSHA256": "ab50b3f88b1e9e24e43f848cfd33a932528aec742ac83095e8f92b04dbe5526c",
+  "candidateCorpusSHA256": "b27826458aa51b4bcf24e5921528abdb2590eeede11484dc23a5f878de220673",
+  "displayMappingsSHA256": "3a43350d3d98c941c559ee70a12a21200c22425887c96456b5bb48c2e7492f97",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/vi.json",
+  "initialSemanticReportSHA256": "367050f3ff2ead1c82e94ca0fdd20abae39258ef4aa8a218668b43a29c1e8b82",
+  "nativeExportManifestSHA256": "9507c2ae5471318e7e892cc7cd4751a310facddf0caf1249acadc880c813920d",
+  "cycle": 5,
+  "closureManifestSHA256": "82b398daef332db25176ef280a5b101a572406880e3a03c34db4ccd3d14f0190",
+  "reviewer": {
+    "threadId": "01a2672c-d331-7333-9145-7aba6d4fc743",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "82b398daef332db25176ef280a5b101a572406880e3a03c34db4ccd3d14f0190",
+      "corpusSHA256": "b27826458aa51b4bcf24e5921528abdb2590eeede11484dc23a5f878de220673",
+      "reviewedRows": 12,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": {
+        "scope": "Sky Division 18.0, es-419 to vi, cycle 5. The model verifier confirmed gpt-6.2-sol at medium effort. The exact numbered packet covered 5 corrected rows, 7 new dependencies and 0 explicitly invalidated rows. All 12 native dialogue bindings match the reviewed wording and speakers. Additional anchors below were inspected as regression context and add no packet coverage.",
+        "dialogue": "The return to base for a waiting doctor at day23.rpy:439:6 is supported by the return order at 445. The separate denial and reasons at day24.rpy:1650:7–1651:7 retain the refusal and inability without exposing the ????? speaker or adding gendered address. The pest wording at day24.rpy:2825:6 fits the nearby insect reveal and retains the two processing outcomes. At day26.rpy:2766:7–2809:8, Arthur asks broadly what the Kergha are like, and the infantry hearsay, Trist's dismissal, Manfred's immediate rebuttal, the silence and his combat characterization follow in sequence. The previously missing delta dependencies are present.",
+        "sourceDialogueObservation": "day26.rpy:2773:8 and day26.rpy:2802:8. Manfred says he has never seen the Kergha and later says he fought them. The scene leaves open how directly he encountered them. The locale preserves both claims.",
+        "rankAndCallSign": "day29.rpy:509:6 keeps the explicit address cabo as hạ sĩ in the order handing the recruits to Dax, immediately before his acknowledgement. At day23.rpy:563:7 the native line retains Hạm trưởng Lehmann, and day23.rpy:566:5 retains the claim that the name and rank are on the door. The pinned Sam-door asset plan supplies no legible plaque text. The native string table maps Rojo 2 to Đỏ 2. The local exception at day26.rpy:2463:6 retains exact Red 2 and speaker code a. The earlier temporary command assignment at day26.rpy:1952:8 supports the call sign as a role, and the exception leaves the source's speaker/addressee ambiguity intact.",
+        "playerInputBinding": "Compared the exact pinned player-input.patch hunk with script.rpy:2153–2165. At script.rpy:2156, for vi, renpy.translate_string resolves both '?' and 'Player' in native/tl/vi/zz_skydiv_strings.rpy:867–871 to '?' and 'Người chơi'. At script.rpy:2162 the same dictionary key supplies 'Người chơi' on the empty branch. Other languages use the original literals in both call sites. The Ren'Py translation API selects the current preference language, and the Vietnamese default retains its spelling through capitalization.",
+        "playerInputSourceProvenance": "script.rpy:2157–2162. Strip and capitalize run first. Both dialogues at 2159:6 and 2160:11 still interpolate [Myname] before the empty test at 2161:18 and the fallback at 2162:20. Blank or whitespace-only input can therefore appear blank in those two lines. This order is inherited from the pinned base and has been preserved.",
+        "gamepad": "tl/None/common.rpym:1090:9 and native/tl/vi/zz_skydiv_strings.rpy:1716–1717. The complete Vietnamese calibration template retains exact [control!s] and [kind]. In the installed engine, renpy/common/00gamepad.rpy:171–198 defines raw identifiers and literal button/axis kinds, and 207–212 passes them to _gamepad_control, whose line 60 interpolates them. Localization of those dynamic operands depends on the engine consumer. The template was accepted as authored.",
+        "displayMappings": "Bắn trúng and Bắn trượt map to exact acierto and fallo keys. All six native hunt echoes retain the original bala variable and apply !t, which the installed Ren'Py substitution code passes to the string table at renpy/substitutions.py:281–282. All 41 pinned protected literals were checked at their base-source anchors, including the 24 hunt choice and branch literals. All three Vietnamese promo lines preserve Dax, Christmas, the mini-game offer and Patreon exclusivity. The two planned source assets are gui/main_menu.png and images/add.png, with the second used by script.rpy:2149. The review covers their authored copy plan."
+      }
+    },
+    "receiptSHA256": "8e7a5cb0e5ce6327d154811eb1c5f477dd6ddd8d8169285012298614b5b2513b",
+    "reviewedIds": [
+      "day23.rpy:439:6",
+      "day24.rpy:1650:7",
+      "day24.rpy:1651:7",
+      "day24.rpy:2825:6",
+      "day26.rpy:2766:7",
+      "day26.rpy:2774:8",
+      "day26.rpy:2781:7",
+      "day26.rpy:2788:8",
+      "day26.rpy:2795:7",
+      "day26.rpy:2802:8",
+      "day26.rpy:2809:8",
+      "day29.rpy:509:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "69daa550a96854e2acde248ff2759e22cde2feb8dafc853b84d4b8f4cc91e5ea",
+        "reviewedRows": 12
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "12 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [
+    {
+      "id": "day26.rpy:2802:8",
+      "reason": "Source context: Manfred says he has never seen the Kergha at day26.rpy:2773:8, then says he has fought them here. The scene does not resolve whether he means fighting without seeing them directly. The Vietnamese preserves his account without adding an explanation."
+    }
+  ],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "ffa19938ac73658743bcb93c4d6af6574f647afbc80b1a75a8b2c65a85ab8d34",
+      "candidateCorpusSHA256": "a028563d652c81f0469357e4ea63dee2016ce3ed9eaf2d93cb0e49784d7412db",
+      "adjudicationSHA256": "b1ae60e5f3dec4e1f029d7d7d690bd54e169c1567ac405d51919ef3be2b95920",
+      "coverage": {
+        "initialClosure": 4439
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "cf7d988feb45b3ce7f461b0fccc48bd047eff06e18e79da51104df5adeab7130",
+      "candidateCorpusSHA256": "2a1033a77eba1e8ae0a9407618cfa026a1aaf7f11dac58e1463d58f4870b09e8",
+      "adjudicationSHA256": "0033fc7610031af95be5e153c2b640f74ef97db2dc6b32fce7871d569a63485f",
+      "coverage": {
+        "corrected": 119,
+        "new": 331,
+        "removed": 0,
+        "explicitlyInvalidated": 8,
+        "review": 458
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "1097124c9dcb012a854fbe70d2f59962758c761681c9758abf6b7ea340b860f7",
+      "candidateCorpusSHA256": "1c67efa0599bf4952101e3aa90b3382e445abd38a3fe4d15543e9a1ce70d40fe",
+      "adjudicationSHA256": "bc8ea598f3af003d1a6913f53fd2bf655c4caba0952489ae74995ebee99bfe44",
+      "coverage": {
+        "corrected": 27,
+        "new": 107,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 136
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "fd9f07d5f30a34a5074c148de5e4d9a7a6ecc9a4176c8c32c97a9b8dc35ccb21",
+      "candidateCorpusSHA256": "99b70c99f6b744032a3eb7a04afee22d26c56e48f5eac3689aa047267f777fca",
+      "adjudicationSHA256": "99bd4a6d8c4bb5ca92343b6ca7098939c1d36cb8e397e47c1a1090d81563bad8",
+      "coverage": {
+        "corrected": 9,
+        "new": 27,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 38
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "82b398daef332db25176ef280a5b101a572406880e3a03c34db4ccd3d14f0190",
+      "candidateCorpusSHA256": "b27826458aa51b4bcf24e5921528abdb2590eeede11484dc23a5f878de220673",
+      "adjudicationSHA256": "d3e26fddde5604e206fc55e7be1850987f43d79c7954701581feceaf1e048561",
+      "coverage": {
+        "corrected": 5,
+        "new": 7,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 12
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The source switches to 'su' after Marius's first-person introduction, leaving account ownership uncertain. The candidate preserves both platforms without assigning ownership."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The source has warning lights 'begin to sound'. The candidate describes the alert without inventing an audible bell or resolving the sensory mismatch."
+    },
+    "script.rpy:2595:5": {
+      "id": "script.rpy:2595:5",
+      "reason": "The source removes the enemy pilot's helmet here after the earlier removal at script.rpy:2534:5. It never shows the helmet being put back on in the interim. The target preserves both actions."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "The malformed llenador de proteína does not identify a particular ration format. Mấy thứ nhồi đạm leaves the type open."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "Source names Dax explicitly in this stop branch and again at day8.rpy:251:13, with anonymous dialogue adjacent. The continuation uses d but its narration leaves him unnamed. The candidate retains the source's uneven disclosure timing."
+    },
+    "day9.rpy:66:5": {
+      "id": "day9.rpy:66:5",
+      "reason": "The narrator identifies the shooter as the enemy pilot before the protagonist asks who fired. The candidate preserves the split in knowledge and still withholds his personal name. The spoken Daxher reveal follows at day9.rpy:393:6."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence is malformed and suggests an interval since eating outside Federation rations, despite the earlier island meals. The candidate retains that plausible reading. The chronology remains unresolved."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The Spanish sentence leaves the object of restraint and the precise movement syntactically unclear. The edited line retains contact with one buttock, consistent with the preceding contact, without inferring penetration."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The source changes from the pistol named at day2.rpy:34:5 to a rifle without a clear handover. The candidate preserves each explicit weapon type."
+    },
+    "day12.rpy:538:6": {
+      "id": "day12.rpy:538:6",
+      "reason": "The source says thousands of medications but does not distinguish distinct kinds, doses or exaggeration. The target keeps the scale without assigning a unit."
+    },
+    "day14.rpy:48:6": {
+      "id": "day14.rpy:48:6",
+      "reason": "Singular construirla occurs amid discussion of the beds in plural. The candidate leaves the object of completion implicit."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "The Spanish stops after the possessive 'tu', with no noun. The next narration indicates where the act ends. The Vietnamese appropriately leaves the spoken line unfinished."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The song's explanation first says Shexadu went mad, then says the gods kept him sane while subjecting him to the cries. The candidate preserves the apparent tension."
+    },
+    "day17.rpy:259:21": {
+      "id": "day17.rpy:259:21",
+      "reason": "This branch shifts between explicit singular and plural fingers. The candidate keeps the plural here; the proposed repair at day17.rpy:275:22 restores the other explicit plural without harmonizing the intervening singular."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player uses first person 'maté' even though narration credits Dax with the final strike. The candidate preserves the source speaker's claim and the uncertainty about kinship. The original scene leaves the discrepancy unresolved."
+    },
+    "day26.rpy:149:6": {
+      "id": "day26.rpy:149:6",
+      "reason": "The officer designation and uniform here are explicit. Day26 calls Dan trung úy and thiếu úy in different source lines, and day27 calls him hạ sĩ. Preserve each local rank and the alias without imposing a consistent grade."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "The Spanish 'en la primera hora' can attach to dispatch or to losses. The candidate takes the losses reading, which the scene permits without settling."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source stops at 'como si fuese' without the object of comparison. The candidate keeps the preceding shaking and introduces no object."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Confirmed exact 'Red 2' at the frozen exception, with speaker code a unchanged. Manfred's orders at day26.rpy:1952:8 identify Red 2 as the temporary leader. The scene does not settle why the line is addressed to that call sign under speaker code a."
+    },
+    "day26.rpy:4397:5": {
+      "id": "day26.rpy:4397:5",
+      "reason": "The restless subject is implicit. The preceding paragraph concerns the protagonist, while the main clause introduces Angel's speech. The candidate keeps the introductory subject implicit."
+    },
+    "day27.rpy:338:6": {
+      "id": "day27.rpy:338:6",
+      "reason": "The source introduces 'comandante general Lehman' here, with one n. 'Tổng chỉ huy Lehman' preserves the expanded title and spelling without assigning a separate military grade. The scope of that office remains unstated."
+    },
+    "day27.rpy:969:6": {
+      "id": "day27.rpy:969:6",
+      "reason": "The implicit subject of es muy interesante could be Dax or the opportunity to talk to him. The edited wording leaves it implicit."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The source speaker code is l, while liface2, the adjacent simulator lines, and day27.rpy:1501:5 point to Li. The candidate preserves the stammer without adding identity information. The speaker binding remains unresolved."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The day28 line is unconditional. Day27 contains an optional sex3 == \"active\" scene before the jump to day28, so this recollection can conflict with that route. The translation preserves the dialogue as written."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "Both the hesitation at day29.rpy:593:6 and book offer use source speaker code d, but Sam's sprite and immediate search in his library imply Sam. The target introduces no new attribution and the binding remains unresolved."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "The source revisits a training proposal after the analogous approval and broom-handle lesson in day28. The candidate retains the repeated sequence and the deliberately broad 'cách chiến đấu'."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "Newly born is explicit even though the next line calls the subject a fetus. Keep both designations at their source positions."
+    },
+    "day30.rpy:5:5": {
+      "id": "day30.rpy:5:5",
+      "reason": "Lilas and violetas permit both color and flower-name readings. The candidate opts for overlapping shades of purple, retaining a plausible visual description without adding a particular species."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard uses Kaelius at day30.rpy:59:12 and Kealius here. Both forms are retained, and the guard remains neutral."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish key abbreviations in this pair are swapped relative to their actions. The installed engine's static keymap assigns PAGEUP to rollback and PAGEDOWN to rollforward, which agrees with the Vietnamese labels. No keys were exercised."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "'Sus camaradas' does not identify the possessor unambiguously in this verse. The Vietnamese leaves the possessor implicit."
+    },
+    "day17.rpy:1220:8": {
+      "id": "day17.rpy:1220:8",
+      "reason": "Closure dependency missing: the immediately following day17.rpy:1221:8 ('Que nos mienten..') completes what the question is asking about. Include that line and the native adjacency to day17.rpy:1220:8 when verifying the joined exchange. Only the anchor is in the numbered packets. The earlier 'El anciano' supports 'ông ấy' at the anchor."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "Closure dependency missing: day18.rpy:109:6, day18.rpy:195:6. Temporal callbacks in the alternate Day 18 branches for the source morning/last-night conflict. The listed rows do not contribute to packet review coverage."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "'Tus' lacks a noun in Spanish. The dance staging and Dax's own hands on the player's shoulders support reading it as the player's hands. The candidate retains that interpretation."
+    },
+    "day21.rpy:630:5": {
+      "id": "day21.rpy:630:5",
+      "reason": "The smaller body of water is distinguishable from the separate 'Un enorme lago' at day18.rpy:531:5, confirmed in the original scene. That line is outside the frozen closure. If revising the terminology selector for this dependency, include the two water bodies' identifying lines and the route/cave references so 'laguna' and 'lago' stay distinct."
+    },
+    "day23.rpy:519:8": {
+      "id": "day23.rpy:519:8",
+      "reason": "Closure dependency missing: day23.rpy:517:8 supplies the same unidentified speaker's explicit address 'Comandante'. Include it with the reply when verifying the rank sequence in this exchange."
+    },
+    "day23.rpy:579:6": {
+      "id": "day23.rpy:579:6",
+      "reason": "Required samdoor regression missing from packet coverage: day23.rpy:563:7 calls the person 'comandante Lehmann', day23.rpy:564 loads samdoor, and day23.rpy:566:5 narrates the name and rank on the door. The pinned asset report says no plaque text was legible. Include the spoken title and narration with this entrance scene; do not infer a specific inscription or reproduce it in art on that basis."
+    },
+    "day24.rpy:757:6": {
+      "id": "day24.rpy:757:6",
+      "reason": "The two declared ark-mining callback anchors day24.rpy:747:6 and day29.rpy:1558:6 are absent from the packet index. The original day24 anchor explicitly says Terra's government sends mining arks to steal resources and enslave alien races. Include both anchor rows and the related mining-purpose and expansion exchange before accepting that terminology regression."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "The order's traerlo leaves the referent open between the commander and lieutenant, even though later action establishes the rescue objective. The candidate preserves that distinction."
+    },
+    "day24.rpy:1990:8": {
+      "id": "day24.rpy:1990:8",
+      "reason": "The original post-shot radio turn uses the shared Federal Soldier speaker and does not identify the voice. Preserve that uncertainty. The delta includes the previously missing surrounding rows through the immediate post-shot ellipsis."
+    },
+    "day26.rpy:742:6": {
+      "id": "day26.rpy:742:6",
+      "reason": "The declared Keya callback anchor at day26.rpy:699:6 is absent. The changed or frozen wording of the conversation introducing Keya and her advice cannot be checked from the packets. Include it and the corresponding advice to Jakub at day27.rpy:1913:6."
+    },
+    "day26.rpy:772:5": {
+      "id": "day26.rpy:772:5",
+      "reason": "Closure dependency missing: day26.rpy:782:6, day26.rpy:791:7, day26.rpy:792:7. Three first arrivals and Shin’s account of the two candidates who fell behind. The listed rows do not contribute to packet review coverage."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source says 'teniente Dan' here but explicitly 'teniente segundo Dan' at day26.rpy:959:6. The localization correctly differentiates 'trung úy' and 'thiếu úy'. Preserve the explicit difference even if the earlier use is shorthand or an inconsistency."
+    },
+    "day26.rpy:1238:5": {
+      "id": "day26.rpy:1238:5",
+      "reason": "The declared slogan anchor day26.rpy:1266:7 is missing from the frozen packets. The original is Trist's Ark 5 introduction including 'fuertes y regios por la humanidad'. Include that first use together with day26.rpy:1875:7 and the hero designation at day26.rpy:6134:6 when checking the recurring language."
+    },
+    "day26.rpy:3813:7": {
+      "id": "day26.rpy:3813:7",
+      "reason": "Closure dependency missing: day26.rpy:3886:8, day26.rpy:3877:6. Angel’s immediately preceding radio identification of the attackers as Kergha. The listed rows do not contribute to packet review coverage."
+    },
+    "day26.rpy:5183:5": {
+      "id": "day26.rpy:5183:5",
+      "reason": "The three declared Arthur escort anchors are absent from the packets: day26.rpy:4897:8 (escort him home), day26.rpy:5128:6 (could not take him home), and day26.rpy:5139:8 (return home). Include all three and the immediate radio exchange around Arthur's death to review the repeated 'casa' language."
+    },
+    "day27.rpy:565:6": {
+      "id": "day27.rpy:565:6",
+      "reason": "Closure dependency missing: day27.rpy:129:6. Direct addresses to Dan as Corporal, including the reply just before the rest order. The listed rows do not contribute to packet review coverage."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The source first describes something newly born, then reads the label as 'feto'. The target retains both descriptions without substituting one for the other."
+    },
+    "day30.rpy:273:5": {
+      "id": "day30.rpy:273:5",
+      "reason": "The Dayra address anchors day30.rpy:277:10 and day30.rpy:967:10 are absent from the numbered packets. The original uses 'cachorro' in her initial training greeting and later dismissal. Include those lines and her other puppy-address uses to verify the pinned 'cún con' across the relationship."
+    },
+    "script.rpy:63:26": {
+      "id": "script.rpy:63:26",
+      "reason": "Closure dependency missing: day29.rpy:2393:8. Anonymous Domina exchange through the explicit grandmother reveal and first named attribution. The listed rows do not contribute to packet review coverage."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "For input that is empty after stripping, the source runs both [Myname] dialogue substitutions before assigning the fallback. Those two displays can therefore be blank even after binding the Vietnamese fallback correctly. This is pre-existing source behavior."
+    },
+    "script.rpy:72:24": {
+      "id": "script.rpy:72:24",
+      "reason": "Closure dependency missing: day26.rpy:5332:6, day26.rpy:5336:6, day26.rpy:5340:6, day26.rpy:5344:6. Angel’s nickname explanation and Angela reveal with the protagonist’s response. The listed rows do not contribute to packet review coverage."
+    },
+    "script.rpy:2247:10": {
+      "id": "script.rpy:2247:10",
+      "reason": "Closure dependency missing: script.rpy:2240:6, script.rpy:2245:10, script.rpy:2279:10. Prologue Red 2 radio responses, targeting, flares and interrupted flare call. Keep the call sign and leave the pilot’s identity open. The listed rows do not contribute to packet review coverage."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "The legacy Spanish key contains [Name], while the installed gamepad screen uses lowercase [name]. The separate renpy/common/00gamepad.rpy:56:17 fallback matches the real key and is present in the frozen native string table. Both placeholder shapes were kept distinct."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "The control name and kind are runtime operands. The installed gamepad loop passes raw button/axis and controller identifiers. This row preserves both fields; localizing the dynamic kind requires a separate consumer-dependent binding."
+    },
+    "day23.rpy:332:7": {
+      "id": "day23.rpy:332:7",
+      "reason": "Missing closure dependency at day23.rpy:319:7. The same soldier’s Comandante Lehmann immediately precedes the report and sets up the title-to-honorific contrast at 332. Include the address in the next rank dependency closure."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "Preserve the narration's name-and-rank claim. The pinned samdoor plan documents tiny unresolved markings and no legible plaque, so there is no exact name/rank artwork wording to infer. Visual status unrun."
+    },
+    "day26.rpy:5307:6": {
+      "id": "day26.rpy:5307:6",
+      "reason": "Missing closure dependency at day26.rpy:5311:6. The protagonist immediately quotes Angel’s bestias sin cerebro back to her while saying they killed their friends. Include the exact reply to verify the insult callback and keep its register consistent."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "Spanish ‘más de cientos’ is malformed and gives no precise numerical cutoff. Retain the scale of hundreds in this boast without adding an exact figure."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "Missing closure dependency at day26.rpy:4502:8. The immediately following order assigns Red 3 and Red 4 to the escorts, completing the two-group split and identifying who is distinct from Red 2. The Spanish statement was consulted for context. Its Vietnamese row requires coverage in the next Red 2 dependency closure."
+    },
+    "day26.rpy:2766:7": {
+      "id": "day26.rpy:2766:7",
+      "reason": "Closure dependency missing at day26.rpy:2802:8. This is Manfred’s later characterization of the Kergha. It establishes the concrete scope of Arthur’s question beyond appearance. The Spanish source was inspected for context. Include the Vietnamese characterization in the next packet covering this exchange."
+    },
+    "day26.rpy:2774:8": {
+      "id": "day26.rpy:2774:8",
+      "reason": "Closure dependencies missing at day26.rpy:2781:7 and day26.rpy:2788:8. Trist calls the infantry stories lies and Manfred immediately disputes that dismissal. Include both Vietnamese callback turns with the hearsay correction. The source replies were inspected for context."
+    },
+    "day29.rpy:511:6": {
+      "id": "day29.rpy:511:6",
+      "reason": "Closure dependency missing at day29.rpy:509:6. The preceding order explicitly addresses Dax as cabo and anchors the rank and addressee of the bare acknowledgement. The native context confirms hạ sĩ, but the explicit rank row is absent from the numbered packets and has no packet coverage here."
+    }
+  }
+}

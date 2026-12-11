@@ -5,7 +5,7 @@
   "tl/None/common.rpym:658:9": "ztlumit hlasy",
   "tl/None/common.rpym:662:9": "ztlumit vše",
   "tl/None/common.rpym:666:9": "Výstup předčítání do schránky zapnut. Vypnete jej stisknutím 'Shift+C'.",
-  "tl/None/common.rpym:670:9": "Předčítání přečte \"[renpy.display.tts.last]\". Vypnete je stisknutím 'alt+shift+V'.",
+  "tl/None/common.rpym:670:9": "Předčítání by přečetlo \"[renpy.display.tts.last]\". Ladicí režim vypnete stisknutím 'alt+shift+V'.",
   "tl/None/common.rpym:674:9": "Hlasové předčítání zapnuto. Vypnete je stisknutím 'v'.",
   "tl/None/common.rpym:678:9": "Prázdné.",
   "tl/None/common.rpym:682:9": "Předchozí",
@@ -76,7 +76,7 @@
   "tl/None/common.rpym:942:9": "Obrázek [index] z [count] je uzamčen.",
   "tl/None/common.rpym:946:9": "předch.",
   "tl/None/common.rpym:950:9": "další",
-  "tl/None/common.rpym:954:9": "prezentace",
+  "tl/None/common.rpym:954:9": "automatické promítání",
   "tl/None/common.rpym:958:9": "zpět",
   "tl/None/common.rpym:962:9": "Vykreslování"
 }

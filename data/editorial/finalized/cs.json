@@ -1,0 +1,229 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "cs",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "fead7871e1ec6c502f7071e10b3834a75171b9d9c08e0f8c5368cec8b4bd744d",
+  "initialCorpusSHA256": "631d76c82aa5c3126aa97c89008149d50f16d6e02ece7f0596df4bb6e3c4d09c",
+  "candidateCorpusSHA256": "ab72ff78ab1640c3b415d0448bf3b0efcb230929dafe8f7a7b6a00aa34848f69",
+  "displayMappingsSHA256": "915fd32cb9b84bb108453a516861985c9194ae46650e56b9e8c8ad5efebf7c14",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/cs.json",
+  "initialSemanticReportSHA256": "2a9d0be27f084103340634fca8acba968d549c3d4c048f6aba8fbb01a0ba8443",
+  "nativeExportManifestSHA256": "d410683dc2455dce2dec9595e31fe07b5e2ae3f2d3555773802069d6c2fc5b2c",
+  "cycle": 4,
+  "closureManifestSHA256": "6e104da7c83e0345ec5bf90309666731df032bd52802f4a4743a64e77455a61f",
+  "reviewer": {
+    "threadId": "01a26735-f8f3-7993-a17d-0eaa9ebdbc2d",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "6e104da7c83e0345ec5bf90309666731df032bd52802f4a4743a64e77455a61f",
+      "corpusSHA256": "ab72ff78ab1640c3b415d0448bf3b0efcb230929dafe8f7a7b6a00aa34848f69",
+      "reviewedRows": 2,
+      "outcome": "clean",
+      "regressions": {
+        "coverage": "Verified GPT-6.2 Sol at medium effort before opening localization data. Packet 001 contains one corrected row and one explicitly invalidated row. The cycle added no dependencies. The packet IDs and order match the index and the frozen delta, and the two rows match their native dialogue bindings. Checked the closure, corpus, and 36 native file hashes. Compared all 41 protected literals in the closure context with their exact original source spans. Additional native binding checks contributed zero packet rows.",
+        "ranksAndAnonymity": "day29.rpy:734:6 and day29.rpy:735:6 form one formal reprimand. The name-only interruption leaves Antoine's gender open. The next sentence carries the explicit pilot-trainee status through the group term, keeps the ranking broad, and preserves the third-attempt takeoff and dry qualification. The source title-as-vocative shifts into the following sentence by design. The native bindings retain the distinction among frekventanti, former cadet and the ranks desátník (day29.rpy:703:6) and podporučík (day26.rpy:959:6). Checked neutral Antoine and anonymous ????? speaker values and the preservation of Rudý 2 through the prologue exchange, including the interrupted flare call at script.rpy:2279:10. The call sign discloses no pilot identity.",
+        "callbacks": "Targeted native bindings retain jezírko at day24.rpy:2183:6 and day29.rpy:1966:6, and domů across day26.rpy:4897:8, day26.rpy:5128:6 and day26.rpy:5139:8.",
+        "playerInput": "The pinned patch hunk matches the base script. Its two edits at script.rpy:2156 and script.rpy:2162 use the active Czech native table for the prompt and both default-name uses. The exact old keys '?' and 'Player' resolve to '?' and 'Hráč' in tl/cs/zz_skydiv_strings.rpy:867–871. The base strip and capitalize steps at script.rpy:2157–2158 and [Myname] in the introduction, greeting and subsequent narration retain their bindings. Source-order provenance: clearing the input or entering only whitespace still leaves [Myname] empty in the two greeting lines at script.rpy:2159–2160. The empty check and localized fallback happen afterward at script.rpy:2161–2162, before the later narration at script.rpy:2168. This order is pinned.",
+        "gamepad": "The complete native sentence for tl/None/common.rpym:1090:9 is \"Stiskněte ovládací prvek '[control!s]' ([kind]) nebo jím pohněte.\" Checked both interpolations verbatim and the complete press-or-move meaning. Engine display dependency: renpy/common/00gamepad.rpy:171–198 defines raw control identifiers and raw button/axis kind strings. Lines 207–212 pass them to the screen, whose line 60 interpolates them. The full Czech template remains valid and the inserted values can still be raw.",
+        "displayMappings": "The six native hunt echoes (day3.rpy:61:21, day5.rpy:59:21, day6.rpy:52:21, day7.rpy:134:21, day8.rpy:61:21 and day13.rpy:244:21) use [balaN!t]. The engine translates the interpolated value through the native table, which binds acierto to Zásah and fallo to Vedle. Random assignments and comparisons keep the original keys. The three Czech Patreon captions preserve the Christmas offer, Dax, and Patreon exclusivity for the source plan's two art surfaces, gui/main_menu.png and images/add.png (gui.rpy:119 and script.rpy:2149–2150). Reviewed wording and static references.",
+        "samDoor": "The referenced asset plan and the source samdoor image match their pinned digests. The narration at day23.rpy:566:5 preserves the explicit name-and-rank claim tied to day23.rpy:564 and script.rpy:435. The existing plan reports no legible plaque and unresolved tiny keypad markings. The artwork dependency remains visual and unrun.",
+        "runtime": "unrun",
+        "visual": "unrun"
+      }
+    },
+    "receiptSHA256": "a4a9a093b9760f3700ccd43a871b82af1d38c8cc5cb1df69c2759ae5be29db2f",
+    "reviewedIds": [
+      "day29.rpy:734:6",
+      "day29.rpy:735:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "2577e3192674374e607d68152e3a474cb289a73cdddb7ca0e7814f8f43dde487",
+        "reviewedRows": 2
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "2 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "ca34c19deac0bb83bbe822f3230e3bbbcb923cf609ad3adbd74d286bbe3b9c09",
+      "candidateCorpusSHA256": "2ddd360f1bb2e401e8d016a8b34b8cad23b32ab1b8093ff32fc389abbeb80294",
+      "adjudicationSHA256": "d7828766b3e88a55fd0acfcca17458397641554e00b5e6a4c4176124eb74df4d",
+      "coverage": {
+        "initialClosure": 2820
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "88ac98078bdaf85bdbc20277e67569792c52f08be37813ba110783537b30bfd5",
+      "candidateCorpusSHA256": "425a3402322d4da700f951f9f41232325ab6b9565e6890376590c08e9306beb9",
+      "adjudicationSHA256": "eae3ed79c9541ea7a6098a2b03f2283cafdc2149387f95c90881e4c07d9734b6",
+      "coverage": {
+        "corrected": 80,
+        "new": 84,
+        "removed": 0,
+        "explicitlyInvalidated": 14,
+        "review": 178
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "432cf3b01c945aa63306feaf2a02687e4cf056716c90996e7055b7158dd952a1",
+      "candidateCorpusSHA256": "039466eed45cc47cb50e359836cc9ad104378e20ad4304cfa22eee9da6d55d48",
+      "adjudicationSHA256": "5aa8f43ecdbbce293f8583b69bddf6846283ab9cd536c84cb2e208ba5d0bfc69",
+      "coverage": {
+        "corrected": 6,
+        "new": 3,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 10
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "6e104da7c83e0345ec5bf90309666731df032bd52802f4a4743a64e77455a61f",
+      "candidateCorpusSHA256": "ab72ff78ab1640c3b415d0448bf3b0efcb230929dafe8f7a7b6a00aa34848f69",
+      "adjudicationSHA256": "558930808205efdca0cc437a5f89f5e2375302d9ca3393ff18a80bf4395a68c3",
+      "coverage": {
+        "corrected": 1,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 2
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day8.rpy:410:15": {
+      "id": "day8.rpy:410:15",
+      "reason": "The same Osgok-only warning occurs at day8.rpy:404:15 and day8.rpy:410:15 in the same fruit branch. The intervening insult confirms the repeat is an authored line. The Czech mirrors it exactly."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "Hace mucho que no fueran lacks a predicate connecting the time span to the rations. The Czech keeps the fragment unresolved and avoids reinstating a long exclusive ration diet that recent scenes do not support."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source omits the action between the preceding contact and the stated result. The ellipsis preserves that gap."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The branch says last night, as do day18.rpy:109:6 and day18.rpy:195:6. Day17.rpy:883:5 explicitly says morning. The scripts leave it unclear whether these are separate encounters. The Czech preserves each time reference."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "Son muy ricos leaves the noun implicit. The nearby quarry is one possible referent, but the Czech correctly leaves what tastes good unnamed."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The source assigns the first-person claim to the protagonist, but day22.rpy:203:5 shows Dax delivering the fatal blow and day23.rpy:228 has Dax claim it. Preserve the frozen speaker and first person pending source clarification."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The source calls the assignment unidad carmesí here, then introduces escuadrón escarlata at day26.rpy:1180:8. It does not establish whether these are the same unit or successive assignments. Keep the two names distinct."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The original sentence ends at como si fuese. The script proceeds to another line without supplying a comparison. The Czech preserves the unfinished comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Angela is the speaker, although the addressee in the scene is the protagonist, introduced as Rudý 3. The script explicitly says rojo dos, so keep Rudý 2 until the source attribution is clarified."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "The original leaves the subject of ya no estaba unspoken. Neither the flash nor Angel can be asserted at this point. The edit avoids the premature feminine attribution, while the exact referent remains unresolved."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The dialogue binding is l for Lydia, but the simulator shows Li and the next narration names Li as the recruit taking off. Both are women. Preserve the existing binding and feminine Czech pending source clarification."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The source says it did not happen the previous night, despite the preceding day27.rpy branches at lines 2073 and 2143 depicting a completed encounter before the day28 transition at line 2262. The Czech retains the callback and its contradiction. The intended source state remains unresolved."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The source uses d in both this line and day29.rpy:596:6, but Sam's expressions are shown and Sam then searches the bookshelf. The Czech wording fits either binding. Speaker conflict remains in the source."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "The script asks for a stick again despite the broom handles and prior lesson at day28.rpy:595:5 through day28.rpy:725:6. No source condition reconciles them. Keep the recurrence."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The speaker calls the image a newborn here and a fetus in day29.rpy:1436:6. Both descriptions are explicit in the source. Preserve them."
+    },
+    "day30.rpy:1155:8": {
+      "id": "day30.rpy:1155:8",
+      "reason": "Un Calystria suggests a maxim connected with the name, but the source does not establish the family's membership or whether the name marks a dynasty. The Czech retains the maxim without supplying family facts."
+    },
+    "day19.rpy:1679:5": {
+      "id": "day19.rpy:1679:5",
+      "reason": "The immediate antecedent day19.rpy:1678:5 is absent from the numbered packets. Read as context, it confirms the Czech plural je refers to sliny. For the minimal dependency include that one preceding narration row."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The static samdoor plan binds this narration to day23.rpy:564 and script.rpy:435. It documents no legible plaque and leaves keypad marks unresolved. Preserve the explicit name-and-rank narration. Visual status remains unrun."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source explicitly says teniente Dan here and teniente segundo Dan at day26.rpy:959:6. The Czech preserves poručík and podporučík respectively. The discrepancy remains in the source."
+    },
+    "day26.rpy:5778:8": {
+      "id": "day26.rpy:5778:8",
+      "reason": "Day26.rpy:5772:8 supplies the noun sestřelů and sets up the direct address and two-way tally. It is absent from the packet closure and was read only as context. The missing dependency is that one preceding line."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The script stops at realizando movimientos and then changes to dialogue. The type of movement is unspecified in this line. The Czech renders the complete preceding motion clause and invents no ending."
+    },
+    "day29.rpy:734:6": {
+      "id": "day29.rpy:734:6",
+      "reason": "Aspirante is explicit military address. The glossary’s direct Czech singular vocative would assign gender to Antoine, whose gender is unspecified. Keep the bare name as the neutral address and carry the trainee status into 735. The exact title-as-vocative force remains a Czech trade-off."
+    },
+    "day29.rpy:2353:5": {
+      "id": "day29.rpy:2353:5",
+      "reason": "The masculine Czech adjective agrees with hlas, not the anonymous speaker. Day29.rpy:2352:5 supplies that noun and is outside the numbered closure. It was checked as context only and is the minimal missing dependency."
+    },
+    "day30.rpy:89:5": {
+      "id": "day30.rpy:89:5",
+      "reason": "The preceding prosperity sentence day30.rpy:88:5 is outside the numbered closure. Read as context, it supplies the only available antecedent for the dangling gerund. Add that one preceding row for the split; the source does not clearly identify who promotes respect."
+    },
+    "day4.rpy:28:5": {
+      "id": "day4.rpy:28:5",
+      "reason": "The Czech pronoun je depends on rány in day4.rpy:25:5, which is outside the numbered closure and was checked only as context. That one preceding narration row supplies the missing antecedent."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish label Av. pág. conventionally names Page Down, but its help describes rollback and the bundled keymap binds rollback to Page Up. Keep the Czech label aligned with the actual key."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The Spanish Re. pág. conventionally names Page Up, but the help describes roll-forward and the bundled keymap binds it to Page Down. Keep the Czech label aligned with the actual key."
+    },
+    "script.rpy:2648:5": {
+      "id": "script.rpy:2648:5",
+      "reason": "Jednu refers to termofólií in script.rpy:2647:5. That preceding row is absent from the packet closure and was checked only as context. It is the minimal missing antecedent."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish help repeats corta for watch long. The bundled console defines watch short as abbreviated and watch long as the unshortened representation. The Czech preserves the command names, indentation, and actual behavior."
+    }
+  }
+}

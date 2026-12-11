@@ -1,0 +1,298 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "tr",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "0f32a6a8c38cd3c3d28bc3c46b280935b323a8e82a44387fd0a30357c30495fe",
+  "initialCorpusSHA256": "078ddc1f84a136157a35aaefaf4de54858d83f3f4e124ef8743879ec813c9c79",
+  "candidateCorpusSHA256": "96cc81f64f7711ec2f9b66efb52fa3eccb02dedf50ff7bc52f0f2bcd5bf19724",
+  "displayMappingsSHA256": "81a85d3b7b128585672100a08843f65fab8713c60e80829fa4dcc9d4c9cd8f74",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/tr.json",
+  "initialSemanticReportSHA256": "6d915da7964c15075bff952d58297a2118f4597407fcc329051d397f53759a41",
+  "nativeExportManifestSHA256": "ea886d4c769bbce7d548d1a76e56d026b247aeca2802e91ace50cbf91d4d9b29",
+  "cycle": 6,
+  "closureManifestSHA256": "6a1096a80c7a042ed439a69dbc7588dccdca3c05f9cefbbec6d834fa9a7cc07b",
+  "reviewer": {
+    "threadId": "01a26722-9074-79f3-9342-bd6b619d96dd",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "6a1096a80c7a042ed439a69dbc7588dccdca3c05f9cefbbec6d834fa9a7cc07b",
+      "corpusSHA256": "96cc81f64f7711ec2f9b66efb52fa3eccb02dedf50ff7bc52f0f2bcd5bf19724",
+      "reviewedRows": 5,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": [
+        "Verified GPT-6.2 Sol at medium effort before opening localization data. The exact frozen delta contains five explicitly invalidated rows, zero corrected rows and zero new dependencies. Packet 001 matches the index and frozen candidate. The native translation file hashes match cycle 05. Carried rows retain prior coverage.",
+        "Static player-input binding: the patch hunk matches the base script and changes only lines 2156 and 2162. For the tr preference, the line 2156 prompt (script.rpy:2156:29) resolves the native '?' key to '?', and the default (script.rpy:2156:44) and line 2162 fallback (script.rpy:2162:20) both resolve 'Player' to 'Oyuncu'. The prompt is a static binding check outside the five-row review packet. The bundled input source passes the selected default to the input widget. The native dialogue and narration match the packet at script.rpy:2159:6, script.rpy:2160:11 and script.rpy:2168:5, preserving each [Myname] token, the dynamic speaker and the canonical Kızıl Filo designation. The Turkish wording introduces no gender marking or premature identity.",
+        "Source provenance at script.rpy:2162:20: strip and capitalization precede both name interpolations at script.rpy:2159:6 and script.rpy:2160:11. Empty or whitespace-only input leaves the name slot blank in both lines. The protected empty-string comparison at script.rpy:2161:18 runs afterward, setting Oyuncu in time for script.rpy:2168:5. This chronology is pinned in the source and the patch preserves it. The earlier default-binding observation is addressed by the static companion patch.",
+        "Carried static rank and identity checks: day26.rpy:897:6 keeps Teğmen Dan and day26.rpy:959:6 keeps Asteğmen Dan. Day27.rpy:565:6, day27.rpy:632:6 and day27.rpy:637:6 retain the explicit Onbaşı Dan cover rank. The native Rojo 2 label is Kırmızı 2 and the shared anonymous label stays ?????. The opened prologue radio bindings at script.rpy:2242:10 and script.rpy:2279:10 retain the rojo2 speaker and neutral wording. Day26.rpy:2463:6 retains the owner-specified literal Red 2 and the source speaker code a. The apparent self-address in the flashback remains a pinned source inconsistency. These spot checks and unchanged native hashes account for carried rank, anonymity and callback evidence without adding reviewed rows.",
+        "Display wording: İsabet and Karavana distinguish a hit and a miss in the shooting context. Checked the exact native table entries, all six !t echo bindings and all 24 protected source operands in the hunt-result case. Dax'la Noel!!!!!, Noel temalı mini oyun Patreon'da!!! and Yalnızca Patreon destekçilerine preserve the event, mini-game and Patreon restriction. The three captions apply to the two pinned promotion surfaces gui/main_menu.png and images/add.png.",
+        "The pinned Sam-door asset plan documents the source claim at day23.rpy:566:5 via the scene at day23.rpy:564 and the definition at script.rpy:435. The source asset digest matches the plan. The prior plan records no legible name or rank on the artwork and unresolved keypad marks. The narration remains source provenance. Game runtime and visual verification were unrun."
+      ]
+    },
+    "receiptSHA256": "d78786b9df327856f7d66799ea7803070a943565888c7b4d64ea1de97e46ac27",
+    "reviewedIds": [
+      "script.rpy:2156:44",
+      "script.rpy:2159:6",
+      "script.rpy:2160:11",
+      "script.rpy:2162:20",
+      "script.rpy:2168:5"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "5adb21d79b92baaf76bfe0cb04be4737b6b1fc6df4ef3bf6e3b0b7f1cd9fca20",
+        "reviewedRows": 5
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "5 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "dd86d053d013c1da4d4981cde5cc793df49a66e888ce7a66bc9202b8621f922d",
+      "candidateCorpusSHA256": "f2ba68460065d0bcdf4e69a5f75e506a3c5c3c2c21b344f09a9b8fae7bf3bbce",
+      "adjudicationSHA256": "721fa76a4f107ba40650c61c48e1c8246ad2c228b5a0e1bc3ff88c19d2fb96ee",
+      "coverage": {
+        "initialClosure": 2484
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "4666a6aaa2c5670a180f4fb68cecfd4f2d5c4e718aa755ad7f754d6a7559b9f5",
+      "candidateCorpusSHA256": "8281d92f3990b8ae8ac6fcd6a8bbe978f7f4cf5d5e80f893c46f0b8a8958bff9",
+      "adjudicationSHA256": "258592ea98b122f553b7073b8b929a53c9fe7bb8b92abb51beb6422303eca5c3",
+      "coverage": {
+        "corrected": 87,
+        "new": 147,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 239
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "89bb844cdca9c243016bf887f7b729c3ba25501dae09f72563e17c9a7aa5e361",
+      "candidateCorpusSHA256": "47679fead39cdfbf30041208fc68c5cdf7002016c12e18600a84ed8460c72585",
+      "adjudicationSHA256": "f8f7a456f932d631ae324faaf861cba2a8623abda5a02a74cfdf3ec4897beb0e",
+      "coverage": {
+        "corrected": 19,
+        "new": 17,
+        "removed": 0,
+        "explicitlyInvalidated": 4,
+        "review": 40
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "83252b3c1d225dcb0c7beb6febaaf6f98f3e85e47d55dae29fc2ba78cbb011b0",
+      "candidateCorpusSHA256": "96cc81f64f7711ec2f9b66efb52fa3eccb02dedf50ff7bc52f0f2bcd5bf19724",
+      "adjudicationSHA256": "bf4523379ace283149eecec8712ca5da591e455a627aa9c22078ba1416076170",
+      "coverage": {
+        "corrected": 5,
+        "new": 2,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 9
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "2f284f83c0177a1cd41151c92b3218664ba3257b290aafdae73e1b8a6ac6c29d",
+      "candidateCorpusSHA256": "96cc81f64f7711ec2f9b66efb52fa3eccb02dedf50ff7bc52f0f2bcd5bf19724",
+      "adjudicationSHA256": "ca9f5140991a7f69ad4f0e842e142e947054bbbf62d0120496fde41f563c4a69",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 5
+      }
+    },
+    {
+      "cycle": 6,
+      "closureManifestSHA256": "6a1096a80c7a042ed439a69dbc7588dccdca3c05f9cefbbec6d834fa9a7cc07b",
+      "candidateCorpusSHA256": "96cc81f64f7711ec2f9b66efb52fa3eccb02dedf50ff7bc52f0f2bcd5bf19724",
+      "adjudicationSHA256": "968cca2d91b067c7cf96fc78d735bf1d76902d5e93ed76c258e4c907241ddfd4",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 5
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The spoken five days since fainting differs from a straightforward count by the Day 5 heading. The translation keeps the explicit duration."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The original assigns this pre-introduction ellipsis to d, then switches back to anonymous nn."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source itself explicitly names Dax before the formal reveal in this branch. The candidate now resolves the grammatical actor of the erection without inventing an earlier name cue."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "The other branch repeats the same explicit early use of Dax. Both Turkish branches preserve the source's inconsistent reveal timing."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "The source changes to the named d speaker in this branch, even though the formal introduction comes later."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence is incomplete. The intended time qualifier remains uncertain, and reading it as no previous non-ration meals conflicts with the island scenes. The candidate keeps the contrast with Federation rations."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The source briefly returns to anonymous nn after Dax's introduction. An ellipsis cannot determine whether this speaker-label reversion is intentional."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "Las guías could mean the Federation's guidance or the institutional guides (day10.rpy:468:6–469:6). The cheating scene uses reglas separately. Retain the recorded ambiguity pending source clarification."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The story has already used language of losing one's mind. The candidate retains the gods keeping him sane without deciding whether the earlier description was figurative."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "Anonymous nnn says Eve gel. The Spanish canon leaves the voice behind this particular line unconfirmed."
+    },
+    "day21.rpy:377:6": {
+      "id": "day21.rpy:377:6",
+      "reason": "The relative clause may modify the stone or the necklace. The green stone on a cord establishes the object but leaves the scope of the gift open."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The line's m speaker and apparent first-person maté are preserved. Day22.rpy:203:5 shows Dax killing a lizard, and the file leaves the intended speaker or which kill the line recalls uncertain."
+    },
+    "day24.rpy:1603:6": {
+      "id": "day24.rpy:1603:6",
+      "reason": "Fuerzas del cielo carries both a heavenly and a skyward military reading in this speech. Göklerin gücü preserves the source's double reading."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The same sof label resumes after the gunshot. It does not identify the new surrendering voice, and the Turkish wording leaves it open."
+    },
+    "day26.rpy:115:5": {
+      "id": "day26.rpy:115:5",
+      "reason": "The two groups in the original announcement differ after Repito. The translation preserves both lists and the Hoparlör prefix."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "En la primera hora could qualify either the dispatch or the losses. The candidate chooses the time of the losses."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The comparison after como si fuese is missing in the original. The candidate preserves the break at sanki... without inventing an image."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The source speaker code is Angel, who is already Kırmızı 2 in this flashback, while the actual dialogue addresses Kırmızı 2. The speaker-code conflict remains open."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "No separaremos would negate the split. The immediate assignments explicitly form two groups and support reading the source as Nos separaremos."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "Speaker l ordinarily means Lydia, but the response to takeoff instructions and adjacent li dialogue identify the trainee as Li. The translated reply remains neutral."
+    },
+    "day27.rpy:1957:5": {
+      "id": "day27.rpy:1957:5",
+      "reason": "The narrator places Jakub's exit before the dialogue giving him permission to leave. Turkish follows the frozen order."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The source trails off after realizando movimientos. The edited line preserves the complete recoverable motion without the old speculative steps."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The script tags this d, but the scene shows Sam and immediately narrates Sam searching his own bookcase. The text itself need not choose an attribution."
+    },
+    "day29.rpy:1264:6": {
+      "id": "day29.rpy:1264:6",
+      "reason": "Day 28 already shows Dax practicing with broom handles. Day 29 has him ask for a practice stick again, with no source explanation."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The book calls the illustration a fetus immediately after the player compares it to a newborn. Both descriptions are preserved."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "Both Z3R0H here and Z3ROH at day30.rpy:1265:6 reproduce their exact source spellings. The credit list does not establish whether they name one supporter."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish abbreviation suggests advancing, but the bundled 00keymap.rpy binds Page Up to rollback and Page Down to roll-forward. Turkish implements the actual key pair."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "Puso tus en su cintura drops the object noun. The dance instructions and Dax holding the player's shoulders support 'your hands'; source wording is incomplete."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The original addresses Dan as teniente here and teniente segundo at day26.rpy:959:6. Turkish keeps the explicit Teğmen and Asteğmen variation."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The script tags this line d while showing Sam's expression, just before the book selection. This is the first of two likely misattributed lines."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The guard names the same father Kaelius at day30.rpy:59:12 and Kealius here. Both authored spellings are preserved."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "decision": "retain identical wording",
+      "reason": "Oyuncu is the exact approved replacement for the visible default. The frozen native output only maps Player in a string table, while renpy.input forwards its raw default to the widget. This is a blocking Turkish binding defect until the input-default call site receives the locale value. Keep the prompt, user-entered names, strip/capitalize sequence and branch order intact."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The source evaluates its empty-input fallback after script.rpy:2159:6 and script.rpy:2160:11 have already interpolated Myname. Blank input therefore leaves both introductions blank even with the fallback localized. Whether to change this chronology remains a source decision."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish common file repeats corta for watch long. The English runtime key and the separate long command describe a full representation. The candidate preserves the command literals and follows the actual behavior."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The unqualified next-day dialogue follows a branched prior night. The source does not explain the discrepancy with the explicit events on prior-night routes, and the candidate keeps the chronology."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Dax again needs a practice stick after using broom handles on Day 28. The source does not say whether those handles remain available."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The source explicitly removes Dax’s helmet both here and at day29.rpy:1725:5. It elides the transit between the two scenes, so retain both removals."
+    },
+    "day18.rpy:162:10": {
+      "id": "day18.rpy:162:10",
+      "reason": "The original if at line 115 and elif at line 148 both test sex3 == \"active\". The elif block containing day18.rpy:161:10, day18.rpy:162:10 and day18.rpy:163:10 is unreachable in the authored flow. The alternate intended predicate needs source adjudication. Both conditions are protected."
+    },
+    "day24.rpy:2000:8": {
+      "id": "day24.rpy:2000:8",
+      "reason": "This insult is spoken by the Ninth Squadron commander before the shot at day24.rpy:2003:5. The shared sof label continues at day24.rpy:2007:8, where the identity and gender of the person announcing surrender remain unresolved. The Turkish insult adds no attribution."
+    }
+  }
+}

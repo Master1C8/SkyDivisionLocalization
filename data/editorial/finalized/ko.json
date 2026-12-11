@@ -1,0 +1,342 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "ko",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "3ce97d250bf1a6c512f886b778bbd817876236387387e0046d871d673a742378",
+  "initialCorpusSHA256": "d7e45433d97eace2d735513c9170bd94aa0abc86f794b414ae64016c4a34da78",
+  "candidateCorpusSHA256": "f771880bd96448819169403a39b44f5bb86add2adad60a2f00d6927adfe8fb64",
+  "displayMappingsSHA256": "5ceeba3323d6a09ca87ecfd0f6331e8c14a7313de76ee4590e2f3e5888fe0731",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/ko.json",
+  "initialSemanticReportSHA256": "1a1f283d93d11b5d799ecf5c5c690a1108dae5c8f407f35ad204062aea11e764",
+  "nativeExportManifestSHA256": "9220bc59e8ec9269239a746e205bcd1096b58a39c5cb55e69f300f4fc0300e22",
+  "cycle": 5,
+  "closureManifestSHA256": "92867a991bab71070062302f05c18050da3938f67b6685afb81198c44144129e",
+  "reviewer": {
+    "threadId": "01a26725-b230-7d40-ad3f-1630e61c6e95",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "92867a991bab71070062302f05c18050da3938f67b6685afb81198c44144129e",
+      "corpusSHA256": "f771880bd96448819169403a39b44f5bb86add2adad60a2f00d6927adfe8fb64",
+      "reviewedRows": 3,
+      "outcome": "clean",
+      "regressions": [
+        "Sky Division 18.0, es-419 to ko, independent GPT-6.2 Sol medium review. Packet 001 has all three explicitly invalidated IDs in order. Corrected and new dependency sets are empty. Carried rows retain their prior evidence. Closure members, authored corpus and frozen native file digests matched.",
+        "Player input, script.rpy:2156:29, script.rpy:2156:44 and script.rpy:2162:20. The frozen player-input.patch matches the base hunk. Its ko branch uses renpy.translate_string for both input arguments and for the later fallback. The exact native keys resolve in tl/ko/zz_skydiv_strings.rpy:867–871 to ? and 플레이어. Both name values match, remain gender-neutral, and have no rank or identity implication. Other locales retain the original literal branches.",
+        "Blank name provenance, script.rpy:2157–2162. The source strips and capitalizes user input before both [Myname] lines at 2159–2160. The empty-string check at 2161 and the fallback at 2162 still follow both lines, so a trimmed empty value reaches the two substitutions before the fallback is assigned. The patch keeps those source positions and the Myname binding at script.rpy:39.",
+        "Gamepad, tl/None/common.rpym:1090:9 and tl/ko/zz_skydiv_strings.rpy:1716–1717. The full Korean template is '[control!s]' [kind]을 누르거나 움직이세요. Both interpolations match exactly. renpy/common/00gamepad.rpy:171–198, 207–212 passes raw control labels and button/axis kinds to the screen at line 60. These values are a residual runtime display dependency.",
+        "Hunt display callbacks, day3.rpy:61:21, day5.rpy:59:21, day6.rpy:52:21, day7.rpy:134:21, day8.rpy:61:21 and day13.rpy:244:21. Each native echo applies !t to the corresponding bala variable, and zz_skydiv_strings.rpy:2052–2056 maps the exact state keys to distinct outcomes 명중 and 빗나감. The source random choices and comparisons use acierto and fallo.",
+        "Patreon artwork wording. All three mapping keys retain the Christmas title, 닥스, the Christmas mini-game offer, Patreon branding, the subscriber restriction and source emphasis. Both planned original bitmaps match their pinned hashes. The consumers are gui.rpy:119 with screens.rpy:368,433 and script.rpy:2149. Artwork rendering and legibility remain unrun.",
+        "Rank and identity context. The new input bindings introduce no rank, title or hidden name. The prologue uses the call sign Rojo 2 at script.rpy:42,2240–2252,2277–2281, and the native label maps it to the glossary form 레드 2. The carried source observation at day26.rpy:2463:6 remains unresolved because Angel is bound as the speaker addressing Red 2. The source d label at script.rpy:38 may expose Dax in the day8.rpy:207 No parar branch (first d line at 213), before the Daxher introduction at day9.rpy:393. These are source-binding observations.",
+        "Name-and-rank artwork provenance. The carried line at day23.rpy:566:5 explicitly says name and rank, with scene use at day23.rpy:564 and definition at script.rpy:435. The pinned asset-samdoor plan reports unresolved keypad markings and no legible plaque. This row is outside the numbered delta, and art legibility remains unverified.",
+        "Runtime unrun. Visual unrun."
+      ],
+      "runtime": "unrun",
+      "visual": "unrun"
+    },
+    "receiptSHA256": "6cd4940f827a74650fb52a4d17b1d73fc54fd073712bea817bcfb27a93fb5ff7",
+    "reviewedIds": [
+      "script.rpy:2156:29",
+      "script.rpy:2156:44",
+      "script.rpy:2162:20"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "d11cc2b18f5109b060d6ed434575ccf02bbcae2940d63c4fcbd3924bda5f5539",
+        "reviewedRows": 3
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "3 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "b92f72ea1315267d68428f10dc1d9c5ec3b935091e7fcb25a9b9860196d3a77c",
+      "candidateCorpusSHA256": "71d4e070729e35ca1216e321cd22015fb1f12c51e61320a181bd2f115b4d3af7",
+      "adjudicationSHA256": "19077fe5113c2679559bf161ec5289020a8d8612d1e54703d74cf141d0a04040",
+      "coverage": {
+        "initialClosure": 4234
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "fe564907a70db23794e087579a37718b566dff0b5febe05b4be890bc0c493bb9",
+      "candidateCorpusSHA256": "0dc875d13b17967ca2fec04098a217d658c067fa1f0415b43c1fdf6a66ecffd0",
+      "adjudicationSHA256": "e941cc3553879e8af04d1e078a845d2f3314ba2caae59584abb2152daabe8be5",
+      "coverage": {
+        "corrected": 94,
+        "new": 150,
+        "removed": 0,
+        "explicitlyInvalidated": 10,
+        "review": 254
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "e976477f7f418d46f125a294e8af8bf6c1b7566b593bacad8d679c2a577421f9",
+      "candidateCorpusSHA256": "7fba2cfd7e854a99208513d7c7269702f8c62f65292db9582a8d7c79d728081c",
+      "adjudicationSHA256": "5005c88cba4bf19d9c102e3a0a6f1cf5a6ab52e8d6a7a1b1cf2ee217a2055fe6",
+      "coverage": {
+        "corrected": 8,
+        "new": 17,
+        "removed": 0,
+        "explicitlyInvalidated": 6,
+        "review": 31
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "dcdd5c27559a9c8124df281de3cb7fe69ec61f7bf9656b352de59ac41e7bd858",
+      "candidateCorpusSHA256": "f771880bd96448819169403a39b44f5bb86add2adad60a2f00d6927adfe8fb64",
+      "adjudicationSHA256": "a405d887d0cf69bf24bab04ea870a065c73480a22d88726bd57f618e98a655b8",
+      "coverage": {
+        "corrected": 1,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 6
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "92867a991bab71070062302f05c18050da3938f67b6685afb81198c44144129e",
+      "candidateCorpusSHA256": "f771880bd96448819169403a39b44f5bb86add2adad60a2f00d6927adfe8fb64",
+      "adjudicationSHA256": "323710d20c4f1b28608e3761a02d8b4b6d68a20e23c862f5239cd726143634ae",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 3,
+        "review": 3
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The line says five days ago even though the scene heading is Day 5. Day 24 repeats the interval. Inclusive counting is possible but unconfirmed, so preserve the explicit number."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "This ellipsis uses the original named d binding before the formal introduction at day9.rpy:392:7–393:6. Korean dialogue wording cannot resolve the early speaker label."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "Both original narrator lines at day8.rpy:204:21 and day8.rpy:251:13 name Dax before the introduction. The candidate consistently chooses 조종사, preserving the deliberate hidden identity in the narration."
+    },
+    "day9.rpy:133:5": {
+      "id": "day9.rpy:133:5",
+      "reason": "The original narrates reaching the cave here, calls for returning at day9.rpy:209:6, and narrates reaching it again at day9.rpy:243:5 after reconvergence. The candidate retains both arrival beats."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The Spanish second sentence lacks a governing action after Hace mucho. The candidate takes it as a long interval since non-Federation food, although the island meals in day3.rpy:132:17 and day7.rpy:630:9 complicate the timeline. The source intent remains unresolved."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The anonymous ellipsis supplies no speaker identity or verbal content. The Korean preserves the source silence and hidden attribution."
+    },
+    "day10.rpy:469:6": {
+      "id": "day10.rpy:469:6",
+      "reason": "Hermanas guía is an institutional title, with no explicit religious standing established here. 길잡이 자매 keeps the title without restoring the prior nun interpretation."
+    },
+    "day12.rpy:769:14": {
+      "id": "day12.rpy:769:14",
+      "reason": "The emperor is silent during the ceremony, and the silence of the room follows when he speaks. The original does not establish whether he spoke late in the ceremony or afterward. Keep the Korean timing unresolved."
+    },
+    "day14.rpy:1102:6": {
+      "id": "day14.rpy:1102:6",
+      "reason": "Shares the disciplinary-bureau role established at day10.rpy:469:6. Neither scene confirms a religious order. The candidate preserves this ambiguity through 길잡이 자매."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The adjoining account says Shexadu went mad and that the gods kept him sane to hear the sheera. The candidate retains both statements and leaves the mechanism and timing unresolved."
+    },
+    "day17.rpy:1217:6": {
+      "id": "day17.rpy:1217:6",
+      "reason": "The context identifies the disciplinary-bureau sisters who may find out about the forbidden books. No religious affiliation is established. 길잡이 자매님들 preserves the institutional address."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "Son muy ricos has no explicit plural referent in the preceding exchange. The Korean leaves the food implicit rather than deciding whether this refers to other prey or the eggs."
+    },
+    "day21.rpy:377:6": {
+      "id": "day21.rpy:377:6",
+      "reason": "The relative clause could go with the stone or the stone-bearing necklace. The Korean splits the description and leaves the gift's referent implicit. Later references to the complete amulet do not settle the scope."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The line is assigned to m and explicitly says I killed. Day22.rpy:203:5 narrates Dax killing the lizard. The Korean preserves the explicit first person and the source conflict remains unresolved."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The Day 24 recap states an explicit 24 days on the island, though Day 23 already depicts leaving the island and boarding. Preserve the stated 24 and leave the counting convention unresolved."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "Both the commander in the medical wing and the lieutenant being escorted are possible antecedents of traerlo. The edited Korean leaves the object of the return implicit."
+    },
+    "day24.rpy:1947:7": {
+      "id": "day24.rpy:1947:7",
+      "reason": "Interferir does not decide between interception, disruption, and both. The officer first reports obtained information and later establishes radio contact at day24.rpy:1965:7. The broad 개입 wording preserves this uncertainty."
+    },
+    "day24.rpy:2986:6": {
+      "id": "day24.rpy:2986:6",
+      "reason": "Dax repeats the explicit five-day interval from the earlier recovery. Preserve 닷새 despite the potential tension with the Day 5 heading and inclusive counting."
+    },
+    "day24.rpy:3602:6": {
+      "id": "day24.rpy:3602:6",
+      "reason": "The singular raza imperial is contrasted with Dax's own race, but neither the scene nor the pinned canon establishes a specific identity. The candidate leaves the designation generic."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "En la primera hora can time deployment or loss. The Korean times the loss, a plausible reading in spoken Spanish, but Manfred's adjacent lines cannot resolve the source attachment."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source sentence ends at como si fuese without completing the simile. Korean preserves the complete action and does not invent a comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The simulator line is bound to Angel but explicitly addresses Red 2, Angel's own call sign in the surrounding flashback. Preserve 레드 2 and leave the original binding unresolved."
+    },
+    "day26.rpy:5550:5": {
+      "id": "day26.rpy:5550:5",
+      "reason": "The source names manteca without identifying the type of baking fat. The neutral Korean here avoids the prior butter assumption, but the direct cookie callback day23.rpy:663:5 is absent from the packets and still specifies butter in the frozen context. Include that flavor line in the correction closure."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "Des assigns giving the green light to the addressee in the original wording, yet the instructor gives it at day27.rpy:1500:6. The Korean leaves the signal giver implicit and preserves the executed sequence."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original readiness line uses the l binding while the adjacent li statements, sprites and takeoff narration identify Li Wei. The Korean readiness wording stays neutral, and the script binding remains a source issue."
+    },
+    "day27.rpy:2215:9": {
+      "id": "day27.rpy:2215:9",
+      "reason": "Sin escuchar leaves open whether Dax did not hear or did not heed the preceding wait request. The candidate does not explicitly decide which occurred."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The original says they did not manage it the previous night. Day 27 has two branches where the act occurs, and Day 28's statement is unconditional. Preserve the statement and leave the branch continuity issue with the source."
+    },
+    "day28.rpy:194:7": {
+      "id": "day28.rpy:194:7",
+      "reason": "Jakub says señor after consecutive instructions from the lieutenant and the corporal. The Korean thanks a superior through register without choosing which person receives the thanks."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original uses Dax’s d binding for the offer, then narrates Sam getting the book. The Korean leaves the offerer implicit."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Day 28 already shows the broom handles being made and used in lessons. Day 29 again speaks about needing a staff. The candidate preserves the stated story continuity without trying to reconcile it."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The protagonist calls the image a newborn in 1435 and then reads 태아 from the caption in 1436. Keep both readings distinct. The source leaves whether this is a character mistake or a writing inconsistency unresolved."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard uses Kaelius at day30.rpy:59:12 and Kealius here. The pinned Spanish and Korean glossaries retain both variants, and the Korean preserves the two spellings."
+    },
+    "day19.rpy:766:6": {
+      "id": "day19.rpy:766:6",
+      "reason": "The frozen packets include the conditional protasis but omit its direct continuation at day19.rpy:769:6. The original binds the two lines across only sprite changes. Include the apodosis in the dependency review and check the scope of algo mejor, which the candidate continuation narrows to a better place. No packet coverage claimed for 769."
+    },
+    "day23.rpy:579:6": {
+      "id": "day23.rpy:579:6",
+      "reason": "The pinned samdoor plan references day23.rpy:566:5, which falls between packet rows 550 and 579 but is absent from the frozen closure. The original door narration and frozen candidate retain the written name-and-rank claim. Scope the dependency to 566, the scene-use and definition, and the existing asset plan; no packet coverage or visual status is asserted for 566."
+    },
+    "day26.rpy:71:6": {
+      "id": "day26.rpy:71:6",
+      "reason": "The next displayed line, day26.rpy:72:6, completes this split as 비밀로 해야 해. 알겠어? in the frozen candidate. It should accompany the correction, but it does not occur in the frozen packets."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The original explicitly switches from teniente Dan at day26.rpy:897:6 to teniente segundo Dan here. The Korean correctly retains 중위 and 소위 at their respective points. The source does not settle whether the first form was shorthand or an inconsistency."
+    },
+    "day26.rpy:5017:6": {
+      "id": "day26.rpy:5017:6",
+      "reason": "The frozen list covers the distress exchange but omits the three registered home callback anchors day26.rpy:4897:8, day26.rpy:5128:6, and day26.rpy:5139:8. Their original order is escort command, failure to bring Arthur home, then return-home command. Read-only context confirms the Korean uses 집으로 in all three; the missing IDs carry no packet coverage."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The original uses Dax’s d binding in the exchange with Sam. The hesitation preserves the source without identifying the speaker."
+    },
+    "day30.rpy:319:10": {
+      "id": "day30.rpy:319:10",
+      "reason": "The Dayra training scene has a familiar-address callback at day30.rpy:277:10 and day30.rpy:967:10, both absent from the frozen packets. Confirmed in read-only context that both use the pinned 꼬마 address. No packet coverage is claimed for those IDs."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "This is the entry of the No parar branch that uses the same named d binding before the reveal. The current delta adds the previously omitted lines 219, 220, 222, 223, 224, 235, 241 and 246. The existing Day 8 bindings remain a source issue."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish Av. pág. label suggests Page Down beside rollback, while Re. pág. is beside rollforward. The original Ren'Py keymap binds Page Up to rollback and Page Down to rollforward. The two Korean labels match those bindings and the displayed behaviors."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "reason": "The two reviewed Player rows agree as 플레이어 in the Korean strings table, but the original prompt and blank assignment at script.rpy:2156:44 and script.rpy:2162:20 use raw Python literals. The frozen Korean layer contains no activation bridge for these two consumers. The protected Myname binding, empty comparison and normalization remain as authored."
+    },
+    "tl/None/common.rpym:530:9": {
+      "id": "tl/None/common.rpym:530:9",
+      "reason": "The Spanish has salva, but the engine key is skip unseen text and this exact action toggles skip_unseen. The Korean correctly uses 건너뛰기 and preserves the control meaning."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "The legacy Spanish common table has the uppercase [Name] variant. The bundled controller screen calls the lowercase [name] format key and its matching Korean fallback is present in the frozen generated strings. Both formats keep their own placeholder spelling."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "decision": "runtime follow-up",
+      "reason": "The Korean template already retains both placeholders and approved wording. The original calibration screen interpolates the framework's raw button and axis kind values, requiring a separate display adapter if calibration is localized in the packaged application."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish descriptions for watch short and watch long both claim to shorten the display. The bundled console help distinguishes shortened versus full representation. Korean follows the actual console command meanings without altering the command names."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "Day 17 refers to what the pair did in the morning at line 883, while the Day 18 callback says anoche. The scenes do not establish an unambiguous referent for both time references. Keep 어젯밤 in this line and at day18.rpy:195:6."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The behemoth encounter explicitly says rifle, while day2.rpy:34:5 explicitly describes a small pistol. The checked passages do not establish that the two weapons are the same. Korean preserves each source weapon type."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The original and Korean narration both say the door bears a name and rank. The pinned samdoor asset plan reports unresolved keypad markings and no legible plaque. Keep the narration and leave asset legibility open."
+    },
+    "day23.rpy:663:5": {
+      "id": "day23.rpy:663:5",
+      "reason": "The Day 23 taste and Day 26 scent callback (day26.rpy:5550:5) both use manteca without determining the kind of baking fat. The generic Korean sensory wording preserves the shared cue."
+    },
+    "day29.rpy:2153:21": {
+      "id": "day29.rpy:2153:21",
+      "reason": "The source has the incomplete phrase los ecos de los lascivos. The immediately following vocalization and the shower scene support interpreting the echoes as lustful moans."
+    },
+    "script.rpy:2314:6": {
+      "id": "script.rpy:2314:6",
+      "reason": "The scene mentions both enemy craft and the protagonist’s squadron, and the engine-hit line gives los no conclusive antecedent. The revised Korean leaves the object implicit and preserves the refusal."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The original performs the empty-input fallback after the two welcome lines, so their name substitutions are empty on that path even with the display lookup fixed. The scene does not establish a different intended order. Preserve that behavior and keep the display binding issue at script.rpy:2156:44."
+    }
+  }
+}

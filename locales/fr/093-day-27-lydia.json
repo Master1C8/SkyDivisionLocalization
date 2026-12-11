@@ -17,7 +17,7 @@
   "day27.rpy:377:6": "Et toi, qu’est-ce que tu regardes ?",
   "day27.rpy:380:6": "M-moi ?",
   "day27.rpy:381:6": "C’est mon subordonné, commandante.",
-  "day27.rpy:384:6": "Je vous demanderai de vous adresser à moi.",
+  "day27.rpy:384:6": "Je vous demanderai de vous adresser à moi, et non à lui.",
   "day27.rpy:387:6": "Tu ne vas pas me dire à qui j’ai le droit de parler.",
   "day27.rpy:388:6": "Tu n’es plus dans la Fédération, « lieutenant ».",
   "day27.rpy:389:6": "Pour moi, tes anciens exploits ne valent rien.",
@@ -26,7 +26,7 @@
   "day27.rpy:398:6": "Alors… Où j’en étais ?",
   "day27.rpy:401:6": "Ahhh oui, je me souviens.",
   "day27.rpy:404:5": "Lydia lança à Dax un regard méprisant.",
-  "day27.rpy:407:6": "Soldat… Vous avez une drôle d’odeur.",
+  "day27.rpy:407:6": "Soldat… Tu as une drôle d’odeur.",
   "day27.rpy:408:6": "Ou plutôt…",
   "day27.rpy:411:6": "Ça me brûle le nez depuis que vous êtes entrés. Je croyais que c’était l’air d’ici ou la puanteur de la Fédération que traîne [Myname].",
   "day27.rpy:412:6": "Mais non…",
@@ -49,7 +49,7 @@
   "day27.rpy:471:6": "On m’a annoncé ton arrivée. Je t’ai attendue à mon bureau, mais tu n’es jamais venue.",
   "day27.rpy:477:6": "J’avais des comptes à régler avec ton… « subordonné »…",
   "day27.rpy:483:6": "Tu ne savais pas que c’est mal élevé d’entrer chez les gens sans saluer ton hôte ?",
-  "day27.rpy:489:6": "N’oublie pas qui t’a sauvé la vie, à toi et à tous ceux qui vivent dans ce dépotoir.",
+  "day27.rpy:489:6": "N’oublie pas qui t’a sauvé la vie, à toi et à tous les autres dans ce dépotoir.",
   "day27.rpy:495:6": "Je ne l’oublie pas et je t’en suis reconnaissant.",
   "day27.rpy:498:6": "C’est pour ça que j’espérais qu’on pourrait parler tranquillement dans mon bureau.",
   "day27.rpy:501:6": "Si tu tenais tant à rencontrer [Myname], j’aurais pu organiser moi-même une rencontre un peu plus… intéressante.",
@@ -92,7 +92,7 @@
   "day27.rpy:615:6": "O-oui, m-mais ce n’est pas le moment d’en parler…",
   "day27.rpy:616:6": "Ha ha ha, d’accord.",
   "day27.rpy:619:6": "Je te laisse donc l’entraînement physique des recrues.",
-  "day27.rpy:620:6": "Allons voir comment ça va.",
+  "day27.rpy:620:6": "Allons voir comment ils vont.",
   "day27.rpy:623:6": "Oui.",
   "day27.rpy:627:5": "Tout l’escadron des élèves pilotes attendait déjà dans la salle de classe, impatient de connaître les nouvelles tâches et les exercices.",
   "day27.rpy:628:6": "Bonjour, recrues.",
@@ -103,5 +103,5 @@
   "day27.rpy:637:6": "Caporal Dan, ils sont à vous.",
   "day27.rpy:642:6": "...",
   "day27.rpy:648:6": "Bien, les bleus, voilà comment ça va se passer…",
-  "day27.rpy:656:6": "Je ne tolérerai aucune faiblesse. Aujourd’hui, vous allez me montrer de quoi vos pitoyables carcasses d’humains sont capables."
+  "day27.rpy:656:6": "Je ne tolérerai aucune faiblesse. Aujourd’hui, vous allez me montrer de quoi vos pitoyables culs d’humains sont capables."
 }

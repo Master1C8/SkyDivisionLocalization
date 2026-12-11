@@ -33,11 +33,11 @@
   "script.rpy:2232:10": "¡Ahí vienen!",
   "script.rpy:2236:5": "Ráfagas de metralla y proyectiles explosivos surcaban el cielo entre las nubes negras.",
   "script.rpy:2238:10": "¡Os tengo, cabrones! ¡Uno menos!",
-  "script.rpy:2240:6": "Rojo 2, tienes uno a la cola.",
+  "script.rpy:2240:6": "Rojo 2, tienes uno detrás.",
   "script.rpy:2242:10": "Inicio maniobras evasivas.",
   "script.rpy:2244:6": "Necesito que te apartes.",
   "script.rpy:2245:10": "¡Ayuda! ¡No consigo quitármelo de encima!",
-  "script.rpy:2247:10": "Me ha fijado como blanco.",
+  "script.rpy:2247:10": "Me está fijando como blanco.",
   "script.rpy:2249:10": "¡Lanzo bengalas!",
   "script.rpy:2250:6": "Lo tengo en el punto de mira.",
   "script.rpy:2251:6": "¡Gira a la derecha!",
@@ -53,7 +53,7 @@
   "script.rpy:2273:10": "Mierda... ¡Me han dado! ¡Estoy sangrando!",
   "script.rpy:2275:10": "Rojo 3, cubre a Rojo 4.",
   "script.rpy:2277:10": "¡Mierda, vuelven a tenerme como blanco!",
-  "script.rpy:2279:10": "No me quedan beng...",
+  "script.rpy:2279:10": "No me quedan beng-.",
   "script.rpy:2281:10": "Rojo 2 ha caído...",
   "script.rpy:2283:10": "Señor, estamos perdiendo a demasiados. Tenemos que retirarnos.",
   "script.rpy:2285:6": "Mientras quede uno de nosotros en el aire, esto no se acaba.",
@@ -64,5 +64,5 @@
   "script.rpy:2290:6": "No voy a dejar que escapes... kergha...",
   "script.rpy:2296:5": "Saltaron las alarmas cuando una nave enemiga te fijó como blanco y lanzó un misil guiado.",
   "script.rpy:2297:6": "...",
-  "script.rpy:2298:5": "Activaste las contramedidas del caza y el misil se desvió."
+  "script.rpy:2298:5": "Activaste las contramedidas de tu caza y el misil enemigo se apartó de tu trayectoria."
 }

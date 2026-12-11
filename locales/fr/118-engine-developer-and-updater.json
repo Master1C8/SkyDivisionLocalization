@@ -37,7 +37,7 @@
   "tl/None/common.rpym:786:9": "Cache d’images : [cache_pct:.1f]% ([cache_size_mb:.1f] Mo)",
   "tl/None/common.rpym:790:9": "✔ ",
   "tl/None/common.rpym:794:9": "✘ ",
-  "tl/None/common.rpym:798:9": "\n{color=#cfc}✔ image préchargée (réussi){/color}\n{color=#fcc}✘ image non préchargée (échec){/color}\n{color=#fff}Faites glisser pour déplacer.{/color}",
+  "tl/None/common.rpym:798:9": "\n{color=#cfc}✔ image anticipée (bon résultat){/color}\n{color=#fcc}✘ image non anticipée (mauvais résultat){/color}\n{color=#fff}Faites glisser pour déplacer.{/color}",
   "tl/None/common.rpym:802:9": "Inspecteur des éléments affichables",
   "tl/None/common.rpym:806:9": "Taille",
   "tl/None/common.rpym:810:9": "Style",

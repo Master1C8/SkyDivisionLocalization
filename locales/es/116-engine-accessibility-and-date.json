@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "Lectura automática desactivada.",
-  "tl/None/common.rpym:10:9": "Lectura del portapapeles activada. ",
+  "tl/None/common.rpym:10:9": "Copia de texto al portapapeles activada. ",
   "tl/None/common.rpym:14:9": "Lectura automática activada. ",
   "tl/None/common.rpym:18:9": "barra",
   "tl/None/common.rpym:22:9": "seleccionado",
@@ -14,7 +14,7 @@
   "tl/None/common.rpym:54:9": "Sustituir la fuente",
   "tl/None/common.rpym:58:9": "Predeterminada",
   "tl/None/common.rpym:62:9": "DejaVu Sans",
-  "tl/None/common.rpym:66:9": "Opendyslexic",
+  "tl/None/common.rpym:66:9": "OpenDyslexic",
   "tl/None/common.rpym:70:9": "Tamaño del texto",
   "tl/None/common.rpym:74:9": "Restablecer",
   "tl/None/common.rpym:78:9": "Interlineado",

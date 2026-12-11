@@ -1,0 +1,420 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "fr",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "777bb0464f6083971e6c32c2ea0471830d081f3d1a997198f53cc4c058e5392d",
+  "initialCorpusSHA256": "7ab854dc8d7a52492f9d230f08a68163ac2c5e0265aab66e889224b96b749197",
+  "candidateCorpusSHA256": "ba52c68d35d5c61e0f251a5023d1bda0d55082b47b771c78511a9ea7806f50b3",
+  "displayMappingsSHA256": "ac76a8d493d34452e5684d28cedf15045984e462bf7b547e835897411aa62084",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/fr.json",
+  "initialSemanticReportSHA256": "2c9f14fd7502dad8beb288b84a93ed64866fe44a64b913db101d260a03f424d5",
+  "nativeExportManifestSHA256": "4a8501f4b73eeb43102ab0216fc39a7c6804ad02f7dd58c14c3404cdae2e5726",
+  "cycle": 6,
+  "closureManifestSHA256": "067d6cd760f09b647c4e2cb144e87f3802eb59f664a8a53e12f38f50d4008d14",
+  "reviewer": {
+    "threadId": "01a26729-751a-7901-9309-8a9456ea59f6",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "067d6cd760f09b647c4e2cb144e87f3802eb59f664a8a53e12f38f50d4008d14",
+      "corpusSHA256": "ba52c68d35d5c61e0f251a5023d1bda0d55082b47b771c78511a9ea7806f50b3",
+      "reviewedRows": 12,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": {
+        "coverage": "Sky Division 18.0, es-419 to fr, cycle 06. Verified gpt-6.2-sol at medium effort before reading localization data. Packet 001 covers all 12 explicitly invalidated rows in order. Zero corrected rows and zero new dependencies. Checked the closure and authored corpus hashes, the pinned glossary and scene evidence, the 12 corresponding native dialogue blocks, and all five display mappings. Carried rows were consulted only for targeted regression context and are excluded from the coverage count.",
+        "day8Anonymity": {
+          "status": "source-observation",
+          "anchors": [
+            "script.rpy:38",
+            "script.rpy:46",
+            "day8.rpy:157:6",
+            "day8.rpy:213:22",
+            "day8.rpy:219:22",
+            "day8.rpy:220:22",
+            "day8.rpy:222:22",
+            "day8.rpy:223:22",
+            "day8.rpy:224:22",
+            "day8.rpy:228:22",
+            "day8.rpy:232:22",
+            "day8.rpy:235:22",
+            "day8.rpy:241:22",
+            "day8.rpy:246:22"
+          ],
+          "detail": "Each listed Day 8 block has the source d binding, which carries the visible name Dax, amid anonymous nn (?????) dialogue. Line 157 is before the branch, and the other 11 uses are on Continuar → No parar. Both French narration alternatives at day8.rpy:204:21 and day8.rpy:251:13 keep the reference unnamed, and the 12 French utterances contain no name. The static source binding can still disclose Dax ahead of the Day 9 sequence at day9.rpy:392:7, day9.rpy:393:6 and day9.rpy:398:6. The original audience reveal intent remains unresolved. Changing French dialogue wording would leave the speaker binding in place."
+        },
+        "playerInput": {
+          "status": "verified-statically-with-source-observation",
+          "anchors": [
+            "script.rpy:2156:29",
+            "script.rpy:2156:44",
+            "script.rpy:2159:6",
+            "script.rpy:2160:11",
+            "script.rpy:2162:20"
+          ],
+          "detail": "Compared the verified closure patch hunk against the base script. For fr, the prompt and default at 2156 look up the exact native keys ? and Player and the fallback at 2162 reuses Player. The pinned French table resolves them to ? and Joueur. The patch preserves the original order and the other-language branches. After stripping and capitalization, an empty or whitespace-only submission still reaches both [Myname] dialogues at 2159 and 2160 before the fallback at 2162. This is source-authored ordering. The French placeholders and the value Joueur are retained."
+        },
+        "gamepad": {
+          "status": "verified-statically-with-engine-observation",
+          "anchors": [
+            "tl/None/common.rpym:1090:9",
+            "renpy/common/00gamepad.rpy:60",
+            "renpy/common/00gamepad.rpy:171–198",
+            "renpy/common/00gamepad.rpy:207–212"
+          ],
+          "detail": "The full native template is `Appuyez sur la commande « [control!s] » ou actionnez-la ([kind]).` It preserves exactly one [control!s] and one [kind] in source order. The screen receives raw identifiers such as leftshoulder and righttrigger and raw kind values button and axis. Their display comes from the engine's interpolation arguments. The French template is complete."
+        },
+        "ranksAndRed2": {
+          "status": "verified-statically",
+          "detail": "Confirmed explicit lieutenant at day24.rpy:1281:6 and day26.rpy:897:6, commandante at day24.rpy:1635:6, sous-lieutenant at day26.rpy:959:6 and caporal Dan at day27.rpy:565:6. The generic señor at day26.rpy:917:5 stays « chef ». The native Rojo 2 key from script.rpy:42:28 maps to « Rouge 2 », and the anonymous prologue radio uses retain their call sign without identifying the pilot. The explicitly pinned « Suis-moi, Red 2. » at day26.rpy:2463:6 retains both the literal and the inherited Ange speaker despite the source assigning her Rouge 2 at day26.rpy:1952:8."
+        },
+        "callbacks": {
+          "status": "verified-statically",
+          "detail": "The Day 8 repeated pauses, stammers, interrupted threat and resumed syllable remain in the source order. The targeted carried reference at day26.rpy:1266:7 and its callback at day26.rpy:1875:7 both use « forts et fiers au service de l’humanité » while the exact nuance of regios remains open."
+        },
+        "display": {
+          "status": "verified-statically",
+          "detail": "The unique native string entries give Réussite and Échec. All six native hunt echoes translate only at interpolation with !t, and their protected source contexts retain all 24 acierto/fallo assignment and comparison literals. The three Patreon mappings preserve Dax, the Christmas mini-game, Patreon and exclusivity, with matching planned copy for gui/main_menu.png and images/add.png. The pinned samdoor asset plan at day23.rpy:566:5 records unresolved tiny keypad markings and supports retaining the narration without asserting legible text on the artwork. Artwork and visual display remain unrun."
+        }
+      }
+    },
+    "receiptSHA256": "82805b5351f85bedcac3f0d70b952883f09e6043e9c91bece3cca113fc0bac4a",
+    "reviewedIds": [
+      "day8.rpy:157:6",
+      "day8.rpy:213:22",
+      "day8.rpy:219:22",
+      "day8.rpy:220:22",
+      "day8.rpy:222:22",
+      "day8.rpy:223:22",
+      "day8.rpy:224:22",
+      "day8.rpy:228:22",
+      "day8.rpy:232:22",
+      "day8.rpy:235:22",
+      "day8.rpy:241:22",
+      "day8.rpy:246:22"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "6ea2b6c82dc7b078c53d2894c8680734f2ad0c6358478c075c65fe9db586f1d0",
+        "reviewedRows": 12
+      }
+    },
+    "displayReceiptSHA256": "3a7edb09b1ff6dac3b7a9c040003d9dfd504ea0dcf590fde8c4bbddce5ea3f88",
+    "checks": "12 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [
+    {
+      "id": "day8.rpy:157:6",
+      "reason": "The original switches from the anonymous nn label to named d here, and again on the Continue → Do not stop branch. It is unclear whether the original intended the audience to see Dax’s name before the player hears Daxher at day9.rpy:393:6. All twelve frozen French native dialogue blocks inherit the original d binding. The localized utterances contain no name and preserve the source delivery and branch. See the receipt for the residual source binding."
+    }
+  ],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "17bb4167643b1e7cce3bdcf8b775f363f1406eefc3a8aaf6d247ab26a3b06015",
+      "candidateCorpusSHA256": "3ee49c7abc06e1c24ca686543c3cb4f36f779aec0ffe5b1ec0cd30d36facff8f",
+      "adjudicationSHA256": "95278efc100af8a13a68c2577f6bb2a014677616db985551c272e6d9845fe72b",
+      "coverage": {
+        "initialClosure": 4494
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "314a9a361e4c36e22f0813bc5776513a82a597e024936750aaf5215fe25643a4",
+      "candidateCorpusSHA256": "e3450fdc49758d2ba0a70c501c8a294922462cf0fe99ebe7fabffc150a065001",
+      "adjudicationSHA256": "47cc80fb1d2e3f7aeb41295ecec16f7a64cea4619d6c5fcae566fa4a225f8898",
+      "coverage": {
+        "corrected": 162,
+        "new": 258,
+        "removed": 0,
+        "explicitlyInvalidated": 10,
+        "review": 430
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "0206fddf922c6b0c77531b1715b4604e45c63af17672ce0fa41b4620f00d2222",
+      "candidateCorpusSHA256": "35ecae8295977fa0b5a50e9cfcde7c78df30feeb00d924d49191265af94a7e12",
+      "adjudicationSHA256": "4393e831f5cd456e83ab0557724cc17a99f5c044d1e79ce3be0ed9301e8a4ecf",
+      "coverage": {
+        "corrected": 14,
+        "new": 12,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 28
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "55e13b52fca322d92ab8bb636eff92b8ee4ee68463e439290198a6dad7333b5a",
+      "candidateCorpusSHA256": "ba52c68d35d5c61e0f251a5023d1bda0d55082b47b771c78511a9ea7806f50b3",
+      "adjudicationSHA256": "5ec2953ab4b6cbbff77e60dedfb7070f70293ad5a6fa0ce96c0c813cb55f73a2",
+      "coverage": {
+        "corrected": 2,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 12,
+        "review": 14
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "1bcb7824512d3c047adb1adb320d7d4aaa76e231c4d1f28976721fa74c083f6d",
+      "candidateCorpusSHA256": "ba52c68d35d5c61e0f251a5023d1bda0d55082b47b771c78511a9ea7806f50b3",
+      "adjudicationSHA256": "13ed94a298524e3b6eb08a5aaed7c4c7f51f78ead33c58bcd95a236f7ee33c89",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 12,
+        "review": 12
+      }
+    },
+    {
+      "cycle": 6,
+      "closureManifestSHA256": "067d6cd760f09b647c4e2cb144e87f3802eb59f664a8a53e12f38f50d4008d14",
+      "candidateCorpusSHA256": "ba52c68d35d5c61e0f251a5023d1bda0d55082b47b771c78511a9ea7806f50b3",
+      "adjudicationSHA256": "77e2e284b04e4c336aaedab93db121ce50ef9c387aa523ac5ab15264e76df608",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 12,
+        "review": 12
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "« Su » does not explicitly identify the account owner. The candidate uses unpossessed platform names and keeps the main-menu destination."
+    },
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The choice says five days even though the fainting precedes the Day 2 heading and this scene is headed Day 5. The source does not specify the counting convention, and the French keeps the stated five."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "Spanish explicitly names Dax in the two Day 8 narration alternatives and uses the named speaker before the Day 9 self-introduction. The reason for the early naming is unresolved in the source. French deliberately delays the name in both narration alternatives."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The Spanish is elliptical or malformed (« Hace mucho que no fueran… ») and its time reference is unclear after earlier island meals. Preserve the established contrast with Federation rations."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The source uses the shared anonymous speaker label for this silence. The ellipsis and label do not identify who is silent."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "Spanish is syntactically defective (« No pudiste evitar tu miembro hasta que se hunda »). The surrounding references to the buttock and soft fur support contact with the buttock, and the candidate retains that reading."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The source calls this a rifle here and a pistol at day2.rpy:34:5. No exchange establishes whether this is the same weapon. The French keeps the rifle in this line."
+    },
+    "day12.rpy:932:6": {
+      "id": "day12.rpy:932:6",
+      "reason": "The interrupted « Ya debería- » leaves the subject and the rest of the clause unstated. The French keeps the abrupt cutoff and avoids selecting a subject."
+    },
+    "day14.rpy:882:6": {
+      "id": "day14.rpy:882:6",
+      "reason": "Astratarus is identified as the unit commander, but the scene does not establish whether that designation is a name or a title. The French keeps the designation and role."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "« Las guías » may mean guidelines or the women called « hermanas guía ». The nearby explicit rules support « consignes », without ruling out the other reading."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "« Sus camaradas » leaves the possessor unclear and occurs alongside informal « ti ». The demonstrative avoids restoring the unsupported « tes camarades »."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "This line says Shexadu ran until he lost his reason. The next line, day16.rpy:1259:14, says the gods kept him lucid. The source does not say whether the madness was reversed or the contrast is figurative.",
+      "decision": {
+        "decision": "keep",
+        "reason": "The song and explanation retain both lost reason and the gods keeping Shexadu lucid. The source leaves that contradiction unresolved and the present line preserves its side of it.",
+        "linkedIds": [
+          "day16.rpy:1259:14"
+        ]
+      }
+    },
+    "day16.rpy:1432:6": {
+      "id": "day16.rpy:1432:6",
+      "reason": "« En la tierra » does not settle whether the Osgoks live on the land or in the ground. The French avoids the previous definite subterranean reading. The lore does not settle the habitat."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The source says « anoche » here and in the neighboring references, while day17.rpy:883:5 puts the encounter in the morning. The French keeps the times each speaker or narrator gives."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The source uses a plural without an explicit antecedent. Later dialogue mentions nests and edible animals. The French leaves the plural unnamed."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "« No puede que sea » is malformed. The conditional about paths crossing makes the candidate’s ‘perhaps it was no accident’ reading plausible, while the force of negation remains uncertain."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The anonymous voice says « Ven a casa » in the transition into sleep. The exact home, speaker and whether this is an invitation or a return remain unstated. « Rentre » takes the homecoming reading without naming the voice."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The original game assigns this first-person line to m, but Dax delivers the fatal blow at day22.rpy:203:5. The French preserves the explicit first person and speaker assignment."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The recap counts 24 days, while the evacuation and arrival aboard the Jagger begin under Day 23. The French retains the explicit duration."
+    },
+    "day24.rpy:30:15": {
+      "id": "day24.rpy:30:15",
+      "reason": "The source switches to « tus » immediately after the soldier uses formal address. The French keeps the formal register of the exchange."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The same speaker code is used after the gunshot. The French makes the ninth squadron the subject without naming the person who announces its surrender."
+    },
+    "day26.rpy:917:5": {
+      "id": "day26.rpy:917:5",
+      "reason": "The reply gives only « señor ». The French uses generic « chef » while preserving the explicit lieutenant, second lieutenant and corporal grades where they occur in the source."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "« Unidad carmesí » occurs only here. In the same recollection Manfred explicitly names the Escadron écarlate at day26.rpy:1180:8. The established French unit name is appropriate, and the source color variation remains unexplained."
+    },
+    "day26.rpy:1266:7": {
+      "id": "day26.rpy:1266:7",
+      "reason": "The exact force of « regios » is open. « Forts et fiers » preserves the boast and matches the later repetition at day26.rpy:1875:7."
+    },
+    "day26.rpy:1875:7": {
+      "id": "day26.rpy:1875:7",
+      "reason": "This reprises the Arche 5 slogan at day26.rpy:1266:7. Both French lines use « Forts et fiers au service de l’humanité » while the exact force of « regios » remains open."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish breaks off at « como si fuese » without providing the comparison. The French preserves the last complete image."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The source gives this line to Ange even though she is assigned Rouge 2 at day26.rpy:1952:8. The candidate retains the explicitly required « Red 2 » literal and leaves the original speaker assignment unresolved."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The player’s « más de cientos » is malformed and immediately followed by Manfred correcting the claim to 191. The French keeps the loose overestimate instead of replacing it with Manfred’s exact figure."
+    },
+    "day26.rpy:5848:5": {
+      "id": "day26.rpy:5848:5",
+      "reason": "The surrounding contraceptive policy supports a rule, but « pueden » does not resolve whether this is policy or a physical limitation. The French keeps the modal ambiguity."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original tags this as Lydia (l), even though Li is at the controls and takes off in the following narration. The feminine wording fits both."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The source ends with the dangling « realizando movimientos », without specifying further movement. The French preserves the described coordination."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The source tag is Dax, but the exchange takes place in Sam’s office and Sam handles the book. The words do not identify the speaker. The underlying attribution needs source clarification."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Dax says he still needs a stick although he already used a broom handle on Day 28. The French preserves the request as spoken."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The source first describes humans just after birth and then calls the pictured subject a healthy fetus at day29.rpy:1436:6. The candidate preserves both statements."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The source has Dax remove the helmet again after day29.rpy:1725:5 without showing it go back on. The candidate preserves both removals."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard says « Kaelius » at day30.rpy:59:12 and « Kealius » here. The Spanish canon leaves both spellings open, and the French preserves their exact occurrences."
+    },
+    "day30.rpy:1250:6": {
+      "id": "day30.rpy:1250:6",
+      "reason": "John is also credited at day30.rpy:1214:6. Both occurrences are preserved. The credits do not establish whether they identify the same supporter."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "This handle uses a zero, while day30.rpy:1265:6 uses the letter O. Both forms are preserved exactly."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish key captions at screens.rpy:1046:17 and screens.rpy:1050:17 are apparently swapped. The French follows the rollback and roll-forward actions and the bundled Page Up/Page Down bindings."
+    },
+    "plantitas/plantitas8.rpy:15:17": {
+      "id": "plantitas/plantitas8.rpy:15:17",
+      "reason": "On a first taste, the gathering line inside the conditional can be followed by the identical unconditional line at plantitas/plantitas8.rpy:17:13. Both French rows match, and the repetition is in the source."
+    },
+    "plantitas/plantitas8.rpy:67:22": {
+      "id": "plantitas/plantitas8.rpy:67:22",
+      "reason": "The red-fruit refusal tests adveneno1 and the reconsideration menu tests probarfruto2. The later warning at plantitas/plantitas8.rpy:82:18 tests adveneno2, and the repeat outcome tests probarfruto3. The French preserves the printed warnings."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish help repeats « corta » for both watch short and watch long. The candidate preserves the command names and documents the actual short/full distinction of the console."
+    },
+    "day10.rpy:427:6": {
+      "id": "day10.rpy:427:6",
+      "reason": "The Spanish appears to have « no » for « nos ». The first-person indoctrination reading follows the surrounding account."
+    },
+    "day16.rpy:755:29": {
+      "id": "day16.rpy:755:29",
+      "reason": "« Engullo entre su lengua » leaves the precise motion unclear. The preceding breath and following tongue movement support the current oral-contact reading."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The scene says he ran until losing his reason, then says the gods kept him sane to punish him. The candidate preserves both statements."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "The Spanish omits the noun after « tus ». The dance posture and the action at the shoulders support the candidate’s reading of the missing word as « manos »."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source makes the tongue the subject of « hace cosquillas » without naming the experiencer. The candidate follows the surface reading that contact tickles the player, while Dax’s reported enjoyment leaves the physical sensation open."
+    },
+    "script.rpy:2156:29": {
+      "id": "script.rpy:2156:29",
+      "reason": "With an empty or whitespace-only name, the original script strips input and interpolates the empty string at script.rpy:2159:6 and script.rpy:2160:11 before applying its fallback at script.rpy:2162:20. Both French default fields say « Joueur ». The pre-fallback greeting order is a source issue."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "reason": "The French native artifact has a Player → Joueur string-table entry but no input activation binding. The original renpy.input takes the raw Player default, and the bundled Input assigns that default to the editable content. The activation recipe available in this checkout translates the default only for ruso. The French default needs a locale-aware consumer binding at this exact call."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The blank-input branch assigns the raw Player string. The French string table does not translate a Python assignment, and no French activation binding is present in the frozen native artifact. Verify the fallback producer and the order of both earlier [Myname] messages in a subsequent correction cycle. Runtime remains unrun."
+    },
+    "day17.rpy:452:13": {
+      "id": "day17.rpy:452:13",
+      "reason": "The original briefly shifts to present tense inside past narration. The surrounding movements in day17.rpy:445–454 establish the physical referent of « aceptarte » and support the rendering."
+    },
+    "script.rpy:2159:6": {
+      "id": "script.rpy:2159:6",
+      "reason": "The original strips and capitalizes input, then interpolates an empty name in both greetings at script.rpy:2159:6 and script.rpy:2160:11 when blank input is submitted. The fallback assignment follows at script.rpy:2162:20. The order is source-authored and the proposed localization binding preserves it."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The Spanish source itself exposes the label before the self-introduction and names Dax in both Day 8 narration alternatives (day8.rpy:204:21 and day8.rpy:251:13). Whether the early audience reveal was intentional is unresolved. The French narration and pinned anonymity policy support keeping the label concealed on this bounded surface."
+    }
+  }
+}

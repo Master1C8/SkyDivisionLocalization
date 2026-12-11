@@ -1,0 +1,347 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "it",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "736251709c8cdf768f971bd02536eb5b48296b6cbc31f92cbd663a8c940192a6",
+  "initialCorpusSHA256": "32c4b0340220584d36a261c6aad45a95db63350fc4dd8b489640fd28e6670158",
+  "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+  "displayMappingsSHA256": "2635d9db25c3bae3c70936de4c75c1786d61f5317b718e63075de43feb717ccf",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/it.json",
+  "initialSemanticReportSHA256": "692f30cbbf6608a486eb3a54cb25219e2cdfe525c7747a0681c5e624b5d804a8",
+  "nativeExportManifestSHA256": "0cfec5760bac80089049313c08831e33952c826c18f59759709d46142bb12942",
+  "cycle": 8,
+  "closureManifestSHA256": "f5b33e7b114af704b098e65cee1681d1849961eabdab8170da429a91ec0f55bc",
+  "reviewer": {
+    "threadId": "01a26724-483e-7a73-87c8-24268ad2d64b",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "f5b33e7b114af704b098e65cee1681d1849961eabdab8170da429a91ec0f55bc",
+      "corpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "reviewedRows": 2,
+      "outcome": "clean",
+      "regressions": {
+        "scope": "Metadata and fingerprints matched the frozen candidate, the numbered packet and the two explicitly invalidated IDs. The corrected and new-dependency sets are empty. The rank, prologue Red 2, anonymity and callback regression selectors and dependency coverage were checked against the frozen closure; their carried text is outside this cycle's packet coverage. No selected dependency edge was missing.",
+        "playerInput": {
+          "anchors": [
+            "script.rpy:2156:29",
+            "script.rpy:2156:44",
+            "script.rpy:2162:20"
+          ],
+          "staticBinding": "The patch preimage matches the installed base script. For Italian, the prompt and default at line 2156 resolve through renpy.translate_string with the exact keys '?' and 'Player'; the fallback at line 2162 resolves through the same 'Player' key. The pinned translate it strings table has one entry per key, mapping '?' to '?' and 'Player' to 'Giocatore'. The non-Italian branches retain the original literals. A submitted nonblank name follows the original strip/capitalize path and both [Myname] interpolations. The patch preserves the empty-string condition.",
+          "sourceProvenance": "After an empty or whitespace-only submission, the echoes at script.rpy:2159:6 and script.rpy:2160:11 interpolate the empty name before the branch at script.rpy:2161:18 sets the fallback at script.rpy:2162:20. Giocatore is assigned for subsequent references. The patch retains the pinned source order. The bare-literal concern at script.rpy:2156:44 in source-uncertainties.json applies to the base script before the companion patch."
+        },
+        "huntResult": "Inspected the six native !t echo consumers in days 3, 5, 6, 7, 8 and 13, the two distinct native values A segno and Mancato, and the original selection and comparisons using exact raw keys acierto and fallo.",
+        "patreonPromo": "All three reviewed mappings retain Dax, the Christmas minigame and Patreon exclusivity. The pinned asset registry lists the same promotional wording for gui/main_menu.png and images/add.png. Review covers authored copy.",
+        "samdoor": "The referenced asset plan and original images/vehicles/interior/samdoor.png match their pinned hashes. The source at day23.rpy:566:5 asserts that Sam's name and rank are on the door. This plan's tiny markings remain visually unresolved, and that narrative row is carried evidence.",
+        "runtime": "unrun",
+        "visual": "unrun"
+      }
+    },
+    "receiptSHA256": "a367346c84ceebc8db8d40ff1d2f71a2a2638df14dc89b6fe4f2832258dc3ebb",
+    "reviewedIds": [
+      "script.rpy:2156:44",
+      "script.rpy:2162:20"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "251a523e00fd01a44d4186ffafb6f8b330c20d8254469f049744a82a4d2143e1",
+        "reviewedRows": 2
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "2 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "14ad711bb003d067a2548ee911733ef4c93a20c950a095933b54275b41f16ac5",
+      "candidateCorpusSHA256": "39bdeb4bf42f25ce1bf7a62bea940b7561a7a1d7c6cef4af8e738dd38a79cc74",
+      "adjudicationSHA256": "e3bd9720dbbe693bcfe5cd7647766932cf5a9aca7550aade89a15a20105cc566",
+      "coverage": {
+        "initialClosure": 3438
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "780a262400034b928b4ac2987b6e438d162707991ccd36cce3ed1cb0b94522f5",
+      "candidateCorpusSHA256": "6b28128686da041d125901d309b89ac37918328b66ddfb641f9be4d6a7cad1cd",
+      "adjudicationSHA256": "68c26032ce75eaf01aa8e727802352279a66a6c5c325a42d2ae1a1643a6645c7",
+      "coverage": {
+        "corrected": 52,
+        "new": 147,
+        "removed": 0,
+        "explicitlyInvalidated": 4,
+        "review": 203
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "d74878655139f87268c34b9c870ab7d36dda51f270e025c09359ddc03765b8b9",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "b4b57f77c711f149883c2a0f18d1df550619f8f68e21961046c85a894f4bd1f9",
+      "coverage": {
+        "corrected": 6,
+        "new": 10,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 18
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "123d8f33467ab70201422aa4d277d0eb6c56c65b3ab3ae02c5512c1c0dc5acb6",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "a19dce3ec2a573ca3939de938900bce1be47978d195004e5d31105cbeb1de359",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "eeb01452264af3c173ced4f5275010145f81bc24cc55e4d181494c1b4b3227b9",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "55f3a50fadb08b77574380e5d8596696908de58ccd383439157d04b8b5765c8e",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 6,
+      "closureManifestSHA256": "2525349ce7ab6e25103c06706c14fa5ffb2d5010fd014ad3b5e354d10842d699",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "7e8f8dfbe01bf07c26ab091062b9c3a2b1c3c833ec77b777f2678dc2fa5499e3",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 7,
+      "closureManifestSHA256": "9b52591fe5f3b668fd330f373a555faadd8853cc8d86e9ec482e29c6a2d8893a",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "7bab0327ceda19d496dfd8ee4fcae966d95a01a393dca85b6fc2bf1ec6fa6767",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 8,
+      "closureManifestSHA256": "f5b33e7b114af704b098e65cee1681d1849961eabdab8170da429a91ec0f55bc",
+      "candidateCorpusSHA256": "15df2337ef2dc4251fabdcd6b579d5468b6a98b859429fdea70481a137309002",
+      "adjudicationSHA256": "e39a3d6ab02fc726c349d061f85baeacc197b45c6882355c2bc3c5dfe29891d2",
+      "coverage": {
+        "corrected": 0,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 2
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The antecedent of su for the Twitter and Fiverr links is unclear. The Italian preserves ownership as implicit."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "Warning lights are said to sound, but the scene plays an alarm. The generic alarm preserves the event without resolving the source discrepancy."
+    },
+    "script.rpy:2442:21": {
+      "id": "script.rpy:2442:21",
+      "reason": "Lo has no secure antecedent, since the knife has already been dropped in this branch. Both kits remain correctly named."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The last Spanish clause is malformed. Earlier island meals preclude a general claim that the protagonist has recently eaten only Federation rations. The Italian preserves the contrast without inventing a timeframe."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "Spanish lacks the verb after evitar. The contact and endpoint are supported, but the precise omitted action remains unresolved."
+    },
+    "day12.rpy:769:14": {
+      "id": "day12.rpy:769:14",
+      "reason": "The emperor's silence during the ceremony and his subsequent speech are both explicit. The source does not establish when he spoke."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "Guías may refer to people (compare sorelle guida at day10.rpy:469:6) or to rules. The adjacent ban on copying supports the frozen interpretation, but the referent remains unresolved."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The account explicitly says Shexadu went mad, then says the gods kept him sane. Preserve both assertions; the source gives no reconciliation."
+    },
+    "day16.rpy:1432:6": {
+      "id": "day16.rpy:1432:6",
+      "reason": "The ground/earth reference does not establish a subterranean habitat. The frozen Italian avoids inventing one."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "Malformed Spanish conflates a categorical denial and a possibility. The tentative frozen wording preserves the supported doubt."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source does not name who feels the tickling. The Italian leaves the recipient implicit."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The pinned canon leaves this specific voice unidentified. The imperative preserves that timing."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The source assigns the first-person remark to m even though action at day22.rpy:203:5 shows Dax killing the lizard. Retain the source attribution and first person pending source adjudication."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "Day 24's recap explicitly gives 24 island days despite the Day 23 embarkation. The candidate preserves the number."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "Spanish traerlo can refer to either the lieutenant being escorted or the commander to be rescued. The frozen order preserves the return goal without choosing the returnee."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "Carmesí here differs from Escarlata in Manfred's introduction. The two designations remain separate in Italian as attested."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish breaks off at como si fuese. The action is clear and the missing comparison cannot be supplied."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Angelo explicitly calls Red 2 even though the earlier assignment made the protagonist Rosso 3. The exact required Red 2 and source inconsistency are preserved."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The simulator points to Li as the trainee, whereas the source uses Lydia's usual code l. Pronta fits both; source attribution remains unresolved."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The original stops after realizando movimientos; the frozen fragment leaves the characterization incomplete."
+    },
+    "day29.rpy:80:6": {
+      "id": "day29.rpy:80:6",
+      "reason": "Lydia says she will count to five and then counts down from five. Both source choices are retained."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The book is Sam's and Sam goes to retrieve it, yet the source assigns this and the preceding hesitation to d. Preserve the first person and source attribution."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "Dax repeats the teaching idea already proposed and practiced on Day 28. The source gives no explanation and the Italian leaves the sequence intact."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The adjacent description reads the image as a fetus after this line calls it a newborn. Both are explicit and retained."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard uses Kaelius and Kealius in the original; both variants are in canon. The candidate follows each line's own spelling."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "Spanish Page Up and Page Down labels are swapped against the actions. The pinned source concern cites the shipped bindings and the candidate follows the actual actions."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish gloss repeats the short description for watch long. The bundled console distinguishes short from full output. The candidate keeps both commands and the actual modes."
+    },
+    "day23.rpy:563:7": {
+      "id": "day23.rpy:563:7",
+      "reason": "The adjacent samdoor narration at day23.rpy:566:5 is an explicit asset-plan anchor absent from the indexed closure. Its full source/candidate pair would be needed for editorial coverage of the claim about Sam's door. Existing asset evidence leaves the tiny marking unresolved."
+    },
+    "day24.rpy:758:6": {
+      "id": "day24.rpy:758:6",
+      "reason": "The selector's mining-purpose set is absent: day24.rpy:747:6 and its Day 29 callback at day29.rpy:1558:6 and day29.rpy:1561:6. The original scene explicitly connects the mining arks to taking resources. Review the two scenes together for the ark function and resource-taking wording."
+    },
+    "day24.rpy:1622:7": {
+      "id": "day24.rpy:1622:7",
+      "reason": "The original officer gives Lydia's name at day24.rpy:1626:7, and the call opens under the anonymous speaker code at day24.rpy:1632:7. These intervening rows are absent between the operator's introduction and the reviewed radio exchange. Their pair coverage is needed to verify the exact reveal timing and call label together."
+    },
+    "day26.rpy:5189:8": {
+      "id": "day26.rpy:5189:8",
+      "reason": "The declared Arthur escort/home callback anchors day26.rpy:4897:8, day26.rpy:5128:6 and day26.rpy:5139:8 are absent from the indexed closure between the sortie and debrief. The rescue, final exchange and repeated casa wording require their own packet coverage."
+    },
+    "day26.rpy:5303:6": {
+      "id": "day26.rpy:5303:6",
+      "reason": "The first explicit Angela self-introduction at day26.rpy:5336:6, its preceding nickname cue day26.rpy:5332:6, and the responding question day26.rpy:5340:6 are outside the indexed closure. The surrounding rows distinguish Angelo from later Angela, but that intervening exchange is needed to verify the transition."
+    },
+    "day26.rpy:6134:6": {
+      "id": "day26.rpy:6134:6",
+      "reason": "The declared Federation slogan anchor day26.rpy:1266:7 is absent. Review that first slogan use with the supplied callback at day26.rpy:1875:7 and the hero designation."
+    },
+    "day27.rpy:1880:6": {
+      "id": "day27.rpy:1880:6",
+      "reason": "The advice callback is missing both declared anchors, day26.rpy:699:6 and day27.rpy:1913:6, and the selector's linked Keya row at day26.rpy:708:6. The original scenes show the earlier maxim about the weak staying united and Dax quoting it to Jakub. Review the whole three-row set together."
+    },
+    "day29.rpy:1573:6": {
+      "id": "day29.rpy:1573:6",
+      "reason": "The declared Day 29 mining-ark callback day29.rpy:1558:6 is absent along with day24.rpy:747:6. Review the two mining-purpose statements and their contextual relationship in the next closure."
+    },
+    "day30.rpy:322:10": {
+      "id": "day30.rpy:322:10",
+      "reason": "Both defined Dayra address anchors, day30.rpy:277:10 and day30.rpy:967:10, are missing, as are the other nine selector hits: day30.rpy:308:10, day30.rpy:337:10, day30.rpy:362:14, day30.rpy:516:22, day30.rpy:655:10, day30.rpy:788:18, day30.rpy:807:18, day30.rpy:829:10 and day30.rpy:881:10. Review all eleven cachorro/cucciolo uses for familiar address and register."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "reason": "Both frozen placeholder rows map Player to Giocatore. The supplied Italian native export provides the lookup, but the original input and blank fallback at script.rpy:2156:44 and script.rpy:2162:20 use raw literals. The frozen Italian bundle has no activation edits for those two consumers. A packaged activation binding is needed to verify the actual displayed default and fallback."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The narration correctly retains the name-and-rank claim. The pinned samdoor asset plan records unreadable keypad markings and no legible name or rank; the artwork remains unresolved."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The scene says rifle, whereas the earlier recovered weapon at day2.rpy:34:5 is a small pistol. The identity of the rifle is unconfirmed; both source weapon labels are retained."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The gods keep Shexadu in his right mind here even though day16.rpy:1254:14 says he went mad. The translation preserves both claims without supplying a reconciliation."
+    },
+    "day24.rpy:2004:8": {
+      "id": "day24.rpy:2004:8",
+      "reason": "The shared sof label identifies neither the person who fires nor who gives up the Ninth Squadron's weapons at day24.rpy:2007:8. The silence after the shot preserves this uncertainty."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The route says it was not possible the previous night and separately mentions the morning. The original Day 27 scenes at day27.rpy:2091:9 and day27.rpy:2200:9 depict intimacy in other branches; preserve the route-specific statement without forcing a reconciliation."
+    },
+    "day29.rpy:598:5": {
+      "id": "day29.rpy:598:5",
+      "reason": "Sam searches his library here, although the preceding first-person line at day29.rpy:596:6 uses Dax's speaker code. The candidate preserves the explicit action and inherited attribution."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The original repeats the entered name in two introductory lines before checking for blank input, so those interpolations are blank on that branch. Whether the source intended to move the fallback earlier remains unresolved."
+    }
+  }
+}

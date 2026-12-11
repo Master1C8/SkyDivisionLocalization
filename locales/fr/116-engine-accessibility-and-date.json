@@ -69,7 +69,7 @@
   "tl/None/common.rpym:274:9": "déc.",
   "tl/None/common.rpym:278:9": "%d %b à %H:%M",
   "tl/None/common.rpym:282:9": "Enregistrer la partie dans l’emplacement %s : [text]",
-  "tl/None/common.rpym:286:9": "Charger l’emplacement %s : [text]",
+  "tl/None/common.rpym:286:9": "Charger la partie depuis l’emplacement %s : [text]",
   "tl/None/common.rpym:290:9": "Supprimer la sauvegarde [text]",
   "tl/None/common.rpym:294:9": "Page des sauvegardes automatiques",
   "tl/None/common.rpym:298:9": "Page des sauvegardes rapides",
