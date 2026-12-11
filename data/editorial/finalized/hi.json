@@ -1,0 +1,302 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "hi",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "c326ac16ced7ba096cfdbdf50c32968861af5b76efbc877929dc73eeebc62fae",
+  "initialCorpusSHA256": "63e2e356f70d3ce40c4344ce4542d4afe4716438d28a352e145f4d22fc04a95a",
+  "candidateCorpusSHA256": "3d5d6e5ec2d4c354acab66794aa477841f807abd952719abf8a39be996980f9b",
+  "displayMappingsSHA256": "50699189d7fc7f5b7ecabb4bdfd9e9eddae1c16c00ba4bb4118bff24a08bef3e",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/hi.json",
+  "initialSemanticReportSHA256": "d3fb9bbf327f630a65ccc2017647d92400d2ecc25128370b5a3cf72bfd9b2201",
+  "nativeExportManifestSHA256": "8720dc561163d4998ba4af551997b88fa2da6742d8830d39bb00d473bdb3d0ef",
+  "cycle": 4,
+  "closureManifestSHA256": "49e89dc82a77922695d2af001693f3f386026f01c18cf5720885889a4d86fe10",
+  "reviewer": {
+    "threadId": "01a26749-1e80-7273-8cb9-ffd5abcb837a",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "49e89dc82a77922695d2af001693f3f386026f01c18cf5720885889a4d86fe10",
+      "corpusSHA256": "3d5d6e5ec2d4c354acab66794aa477841f807abd952719abf8a39be996980f9b",
+      "reviewedRows": 3,
+      "outcome": "clean",
+      "regressions": [
+        "Day 26: Checked the changed agreement against the Spanish protein-bar exchange. The omitted object is clear, and the dependent question remains a natural response. Neither line discloses identity or introduces person-gender agreement.",
+        "Day 29: The Hindi idiom preserves the speaker's agency, the resolve to silence everyone, and gender neutrality.",
+        "The three rows preserve order, IDs, kinds and speaker fields. No placeholders or markup occur in the listed dialogue.",
+        "The five display mappings carry prior evidence. The current display-mappings.json SHA-256 matches output/display.json.",
+        "Name-input patch evidence carries forward. Cycle 03 and cycle 04 player-input.patch have the same SHA-256 (141eded1bdb8df2e831ef455b25a9b33376de37cfb82818f6b248e8ddba9bbce). Base-engine name-input behavior remains a separate regression observation. Runtime and visual checks were unrun."
+      ]
+    },
+    "receiptSHA256": "9bbb6fdc3c6205caad144285503e0b6a783ab2b5d76431a44c54ad115d85d80f",
+    "reviewedIds": [
+      "day26.rpy:1047:6",
+      "day26.rpy:1050:6",
+      "day29.rpy:957:7"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "da0873d9ec590b441d2bdf80a7064542c1d16d9c4ddc4ffb928bc72dc0ff5756",
+        "reviewedRows": 3
+      }
+    },
+    "displayReceiptSHA256": "4d7a6aaa5721e74ab4f5a6050998db22dc4342e309818663b26c0926e0046e35",
+    "checks": "3 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "8b96c2d9f6eb88d5f2e5bc166e3ae26e9c2cccf88a0386ee953f92242992f019",
+      "candidateCorpusSHA256": "fc6d28d71513c8c8b298597429fd235342c6679c7e0f5fbe33918e3a9cdfc3c3",
+      "adjudicationSHA256": "fb50ddef773b1746da9ee9445799a4407011fa5e0ac293ada69a0a0d1e3ee1ee",
+      "coverage": {
+        "initialClosure": 3444
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "de903123f09175d685d963e42b24f455c8eaa418c2c25ef01f99a970eb71f24e",
+      "candidateCorpusSHA256": "b3514a1baf2afdb010cba2b37a608e1986b011f7a396512aab57d8c5bbef137d",
+      "adjudicationSHA256": "0d76c1d3edeabd15d37ef56edd997c518c73cb2d22ec07badb56caae4331d4cc",
+      "coverage": {
+        "corrected": 271,
+        "new": 240,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 513
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "06473209858347149d6fd1f120f558ea0e342e65968675d7b61e5bfb496ff300",
+      "candidateCorpusSHA256": "cfdbaa643be683c63b1e264706f5b9982ba2aa75bf54c22319bbbdc9db16b24c",
+      "adjudicationSHA256": "a160f7ee4e861ad31eb3b9d5ca896f8904eeadc094db760d6be6deea701e8014",
+      "coverage": {
+        "corrected": 25,
+        "new": 14,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 39
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "49e89dc82a77922695d2af001693f3f386026f01c18cf5720885889a4d86fe10",
+      "candidateCorpusSHA256": "3d5d6e5ec2d4c354acab66794aa477841f807abd952719abf8a39be996980f9b",
+      "adjudicationSHA256": "fff7b08437065b1d880a324c0cbaa69b57e5ced2f8fd7bdc69cd85365103681f",
+      "coverage": {
+        "corrected": 2,
+        "new": 1,
+        "removed": 2,
+        "explicitlyInvalidated": 0,
+        "review": 3
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The possessive su does not unambiguously identify the owner of the links. The target keeps both platforms and their menu location without supplying ownership."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The prose says warning lights began to sound. Three play audio alarm statements before the line support the audible warning. The candidate does not invent what any lights did."
+    },
+    "script.rpy:2595:5": {
+      "id": "script.rpy:2595:5",
+      "reason": "The source removes the helmet outdoors at script.rpy:2534:5 and again in the cave here, with no refitting stated between them. The candidate preserves the repeated event."
+    },
+    "day5.rpy:509:6": {
+      "id": "day5.rpy:509:6",
+      "reason": "Son is plural with a singular predicate. The tracker and rescue lines suggest self-reference, but the source leaves Soy versus self-address Sos unresolved. The Hindi fragment leaves the grammatical person open."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The narrator explicitly says Dax before the formal Daxher introduction at day9.rpy:393:6. Preserve this early source use in both branches without moving the reveal elsewhere."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "This branch repeats the early name from day8.rpy:204:21. It conflicts with the timing of the formal introduction at day9.rpy:393:6. The source does not explain the early usage."
+    },
+    "day9.rpy:66:5": {
+      "id": "day9.rpy:66:5",
+      "reason": "The narration identifies the enemy pilot before the player asks who fired at day9.rpy:78:6 and turns to find out at day9.rpy:81:5. The Hindi preserves the source timing."
+    },
+    "day9.rpy:133:5": {
+      "id": "day9.rpy:133:5",
+      "reason": "The player is said to have reached the cave here, yet day9.rpy:209:6–214:5 later describes the return. Keep the conflicting source chronology."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second source sentence is malformed. Several routes already include local food, such as day7.rpy:368:9. Keep the broken temporal comparison without supplying a claim that only Federation rations were eaten."
+    },
+    "day10.rpy:245:5": {
+      "id": "day10.rpy:245:5",
+      "reason": "The source combines sitting with floating and specifies no support. Preserve both without adding a bank, a seat, or a separate swim."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "The source stops at the possessive tu. The scene makes the likely object inferable but provides no noun in this utterance. The candidate correctly leaves it unfinished."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The previous line day16.rpy:1254:14 says he went mad, while this line says the gods kept him sane. Preserve the tension in Dax's account without inventing an explanation or a way to escape."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player says he killed the lizard. The fight at day22.rpy:203:5 gives the finishing blow to Dax. The candidate preserves the source speaker and attribution."
+    },
+    "day24.rpy:269:6": {
+      "id": "day24.rpy:269:6",
+      "reason": "The source switches from one teacher to plural recipients without identifying the others. Keep the unspecified recipients in the plea, threat and fear, including day24.rpy:272:6 and day24.rpy:275:6."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "Traerlo can refer to the recently mentioned lieutenant or to the commander who is the object of the mission. The command and later action leave the source referent grammatically unsettled. Keep the pronoun and retain both titles."
+    },
+    "day26.rpy:115:5": {
+      "id": "day26.rpy:115:5",
+      "reason": "The loudspeaker says it repeats the call but switches from pilots and flight staff to flight instructors and support staff. Keep the mismatch, the same hangar destination and the neutral speaker."
+    },
+    "day26.rpy:810:6": {
+      "id": "day26.rpy:810:6",
+      "reason": "Narration at day26.rpy:797:5 gives a couple of minutes, while Dax says almost four here. Preserve both estimates without normalizing the discrepancy."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The introductory narration names Unidad Carmesí, while Manfred at day26.rpy:1180:8 introduces Escuadrón Escarlata. The candidate appropriately keeps the labels distinct. The source does not say whether these are aliases or an inconsistency."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "Primera hora can describe when the fighters were sent or when the losses occurred. The candidate uses the dispatch reading. The scene gives no independent timing for either event."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The simulator narration stops at como si fuese, without supplying the comparison. The candidate retains the shaking and leaves the image unspecified."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The a speaker is Angel, established as Red 2 at day26.rpy:1218:8 and day26.rpy:1952:8, yet the source addresses Red 2 here. Keep the same speaker and the owner's exact Red 2 literal. The scene leaves the self-address unresolved."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The frozen line uses Lydia's l speaker code although Li is on screen and conducts the takeoff at day27.rpy:1492:7 and day27.rpy:1501:5. Keep the stammer and avoid adding a name. The source attribution remains unresolved."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The line says they could not do it last night, despite the events at day27.rpy:2119:9 and day27.rpy:2239:9 on the two branches leading here. Keep the source chronology as written."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The frozen d code belongs to Dax, but Sam is shown in his library while Dax is with the recruits. The hum supplies no evidence to settle the attribution."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The frozen d code conflicts with Sam immediately searching his library at day29.rpy:598:5. Keep the unnamed first-person claim without changing its speaker code."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Day28.rpy:535:6 and day28.rpy:596:5 show the permission and preparation of broom handles. Dax asks for a stick here anyway. The candidate preserves the repeated setup."
+    },
+    "day29.rpy:1282:6": {
+      "id": "day29.rpy:1282:6",
+      "reason": "Dax offers to teach the player despite the practice already depicted at day28.rpy:702:6 and day28.rpy:708:5. Preserve the offer without making it a different lesson."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "Day29.rpy:1435:6 first likens the figure to a newborn. The book line identifies it as a healthy fetus. The candidate preserves both descriptions."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The guard names Kealius here and Kaelius at day30.rpy:59:12. Both references are to Dax's father in the same sequence. Keep the distinct transliterations because the source supplies no preferred spelling."
+    },
+    "day30.rpy:1250:6": {
+      "id": "day30.rpy:1250:6",
+      "reason": "John also appears with the same Terran Pilot credit at day30.rpy:1214:6. Both credits are retained with the spelling and occurrence count intact. The source does not distinguish the patrons."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "Z3R0H uses numeral zero here. Day30.rpy:1265:6 uses the letter O in Z3ROH. Both source handles are reproduced exactly, and the source supplies no evidence that they are the same patron."
+    },
+    "day12.rpy:669:14": {
+      "id": "day12.rpy:669:14",
+      "reason": "The source says both armies focused on the Terran Federation without describing their alignment. The candidate preserves this wording."
+    },
+    "day12.rpy:819:6": {
+      "id": "day12.rpy:819:6",
+      "reason": "The following source protein-bar occurrences are outside the numbered closure and should accompany this terminology correction: day12.rpy:820:6, day26.rpy:999:6, day26.rpy:1477:7, day26.rpy:1562:7, day27.rpy:1299:5, day3.rpy:119:17. This is the food-bar term and its pronoun or trade context, distinct from protein jelly and the emergency ration cubes."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The static samdoor plan reports no legible plaque. Keep the source narration claiming a name and rank. The direct lead-in day23.rpy:563:7 (guard names Commander Lehmann) and day23.rpy:565:5 (narration identifies Sam at the door) are absent from the numbered closure and should travel with this anchor for rank, identity timing and plaque review."
+    },
+    "day24.rpy:654:6": {
+      "id": "day24.rpy:654:6",
+      "reason": "The fragment depends on day24.rpy:653:6, where Sam says he had never heard of a captive of Dax's class. That setup is outside the numbered closure and should be included when reviewing the assembled qualifier and rank or caste reference."
+    },
+    "day24.rpy:1492:7": {
+      "id": "day24.rpy:1492:7",
+      "reason": "The immediate command question day24.rpy:1491:6 and the corporal address day24.rpy:1501:6 are absent from the numbered closure. Include them and the sergeant exchange at day24.rpy:1488:7–1490:7 when reviewing acting command versus substantive rank."
+    },
+    "day24.rpy:1639:6": {
+      "id": "day24.rpy:1639:6",
+      "reason": "Day24.rpy:1632:7–1638:6 is absent from the numbered closure. This is the intervening radio introduction that establishes the FTB Katyusha commander's title, Sam's Commander Lehmann address, and the distinction between a communications officer and the lieutenant."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "This line calls Dan teniente. Day26.rpy:959:6 explicitly calls him teniente segundo. Keep both rank labels local to their source occurrences and do not flatten the discrepancy."
+    },
+    "day26.rpy:3656:5": {
+      "id": "day26.rpy:3656:5",
+      "reason": "Casa is written where the airborne viewpoint expects caza. The surrounding pilot narration supports the cockpit reading. Preserve this as a source typo rather than introducing a house into the scene."
+    },
+    "day27.rpy:129:6": {
+      "id": "day27.rpy:129:6",
+      "reason": "The source uses Cabo here, while day26.rpy:897:6 says teniente and day26.rpy:959:6 says teniente segundo. Keep कॉर्पोरल in this line and retain the distinct ranks locally."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The narration stops after realizando movimientos. It supplies no description of the missing movements. The Hindi preserves the complete portion without invention."
+    },
+    "day28.rpy:666:6": {
+      "id": "day28.rpy:666:6",
+      "reason": "Day28.rpy:663:6 directly establishes the dance between fighter and weapon. It is absent from the numbered closure and should accompany this line in any metaphor and repetition recheck."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish abbreviation visibly says Page Down beside rollback. The static engine keymap at renpy/common/00keymap.rpy:39 maps Page Up to rollback, as displayed in Hindi."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The Spanish abbreviation visibly says Page Up beside roll-forward. The static engine keymap at renpy/common/00keymap.rpy:66 maps Page Down to roll-forward, as displayed in Hindi."
+    },
+    "script.rpy:2166:5": {
+      "id": "script.rpy:2166:5",
+      "reason": "The immediately preceding day-setting narration at script.rpy:2165:5 establishes humanity as the subject and its earlier wars. That dependency is outside the numbered closure and should accompany the tense and possessive transition."
+    },
+    "tl/None/common.rpym:530:9": {
+      "id": "tl/None/common.rpym:530:9",
+      "reason": "The Spanish source says salva, but the frozen native key is skip unseen text and the consumer toggles skip_unseen. The Hindi follows the actual control."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "The protected [kind] field is populated with the raw English values button and axis in renpy/common/00gamepad.rpy. These are outside the numbered closure and the Hindi sentence cannot localize them by editing this placeholder. Scope any follow-up to the two gamepad calibration values."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish help duplicates the short description on watch long. The installed native console at renpy/common/00console.rpy:929 explicitly distinguishes shortened output from output as is. Preserve the command tokens and the candidate's correction."
+    }
+  }
+}
