@@ -1,0 +1,245 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "zh-TW",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "097fc4c50a4622047fe6defac057384470c60ae5557c895b17175f6bc1a7f0eb",
+  "initialCorpusSHA256": "b44aedf951035f215a666a22a09cfe9ad85b3f99f40bba2495498c88d100b4d1",
+  "candidateCorpusSHA256": "e62ad074327381f592bd075c7b6bbe0fd61d928aee9b91473d1e6717785d01a9",
+  "displayMappingsSHA256": "673980352624e5eee84d2f3c223e3db1dcc38df3a2f2d9cbd7ef2d55bf30415e",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/zh-TW.json",
+  "initialSemanticReportSHA256": "192630423b5ff61f13ada62d49b9f3cd7d26720973db1d9c3f43ebe4a0aad16b",
+  "nativeExportManifestSHA256": "294454ca4e225e7c8c2c6dde702fd8454bd2d3bb102a5fb6e7d7af092f6eeef4",
+  "cycle": 5,
+  "closureManifestSHA256": "35e25f8b70125337df2630b8e730b8b0ea25e5ca80e6e1699243ca6bf5a6db1e",
+  "reviewer": {
+    "threadId": "01a2673c-da38-7131-ad12-28b79f5f87b6",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "35e25f8b70125337df2630b8e730b8b0ea25e5ca80e6e1699243ca6bf5a6db1e",
+      "corpusSHA256": "e62ad074327381f592bd075c7b6bbe0fd61d928aee9b91473d1e6717785d01a9",
+      "reviewedRows": 2,
+      "outcome": "clean",
+      "regressions": [
+        "Reviewed both complete day27 dialogue rows against Latin American Spanish. 葡萄酒 preserves the specific beverage across the exchange, and 嚐嚐 preserves the tasting action. The contrast with genuinely important business remains intact.",
+        "Checked both stable IDs, dialogue kind, speaker key m, address and identity implications, and the absence of placeholders or markup in both rows. Neither edit changes how the participants are identified or addressed.",
+        "Confirmed the display input SHA-256 matches display.json. The five display mappings retain their prior review evidence. The unchanged name-input patch and other unchanged rows and resources retain their prior evidence.",
+        "Base-engine behavior was not retested. Runtime and visual checks were not run in this text-only review."
+      ]
+    },
+    "receiptSHA256": "07cbc305c01f8e827d5df3e8a43e2b0cc821f37910af6ac76128c4c04d095902",
+    "reviewedIds": [
+      "day27.rpy:1693:6",
+      "day27.rpy:1789:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "a90dcdefe38bbf3783bf3aece3d58422e9141fbc8a8ed7c08c58f439bc67534d",
+        "reviewedRows": 2
+      }
+    },
+    "displayReceiptSHA256": "7d788466eae4c324454a7b49943a71001313b39233da0937442bb68bdfd68a97",
+    "checks": "2 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "b392223fcc50df222c5b73b525e6ebcb94e711b13bfecfb7d1016961c8724439",
+      "candidateCorpusSHA256": "91346c8f42b9bdc0bb4747040ee9be3c841bdb5edd826e49c8b1d3bed7751075",
+      "adjudicationSHA256": "ea8d489994adc919f9842d012715eadd6391b6b2fbf82841bb9f75f1b4d01865",
+      "coverage": {
+        "initialClosure": 3030
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "b2bc74386bebaf566992d7ef1a75664c711536035739767f31b1fbfffd29d1f5",
+      "candidateCorpusSHA256": "728b6425308c38c4c9f40bd4191ef4f8b6b6b2d54feb4e2e10c4307c0ede8b60",
+      "adjudicationSHA256": "589ad6b8110b70c801397b4dfd59fbe3c05e6376afacdf104e2174d9807f3408",
+      "coverage": {
+        "corrected": 80,
+        "new": 59,
+        "removed": 172,
+        "explicitlyInvalidated": 1,
+        "review": 140
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "9ee88114eef695fa112a520fc6b690cda06963f27c0e06c9d49f7fcdf16a0c1f",
+      "candidateCorpusSHA256": "5c51fa25e98755f1026003b78e3e6113cae932ab11d3e35c578dcfed0a98a799",
+      "adjudicationSHA256": "43d2dcd6429159dc3a1f72e70d7bbd57ab3bf3ceadf2a296d99b8034f13f3537",
+      "coverage": {
+        "corrected": 12,
+        "new": 37,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 50
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "13e02ea84fb49ab37c610006dcf6ccd1e34f6a6ff34048cddb5665a51cc48fac",
+      "candidateCorpusSHA256": "df0ec9a4846693fb4df0d3352552008e85c00d073914e716ff491821dad83811",
+      "adjudicationSHA256": "dbb436e57a1db6038de1ba879e9534e8f7e369a4c119156bf66b40d4dc002412",
+      "coverage": {
+        "corrected": 3,
+        "new": 11,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 15
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "35e25f8b70125337df2630b8e730b8b0ea25e5ca80e6e1699243ca6bf5a6db1e",
+      "candidateCorpusSHA256": "e62ad074327381f592bd075c7b6bbe0fd61d928aee9b91473d1e6717785d01a9",
+      "adjudicationSHA256": "0f0707f9973015a92b3c1d29f12dc2286868a6f9a41f03dedd4048b4c80127c4",
+      "coverage": {
+        "corrected": 2,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 2
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The source briefly changes the silent speaker to d before the formal introduction and returns to nn at day8.rpy:159:7."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The narration explicitly uses Dax and the surrounding native speaker bindings change before the formal introduction."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second source sentence lacks a coherent main clause. The edited line preserves the contrast with Federation rations without asserting how long it has been since the protagonist ate anything else."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source omits the action after evitar. The previous line establishes contact, but the exact motion is unresolved. Preserve the pressure into the buttock without inventing a lean."
+    },
+    "day14.rpy:882:6": {
+      "id": "day14.rpy:882:6",
+      "reason": "Astratarus may be a title or a name. Transliteration with the attested unit-command role keeps both readings."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "Guías could be rules or the guide sisters. The exam discussion favors the rules reading, which the edited locale follows, while the lexical ambiguity remains in the source."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The story says he ran until he went mad, then says the gods kept him sane in day16.rpy:1259:14. Both statements retain their source meaning."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "The irregular no puede que sea leaves the speaker’s certainty open. 或許 maintains the tentative reading supported by the conversation."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "Hacer cosquillas leaves the tickle’s recipient implicit. The edited feeling construction leaves that role open."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The voice using nnn here remains unidentified. 回家吧 and the anonymous binding preserve that timing."
+    },
+    "day21.rpy:377:6": {
+      "id": "day21.rpy:377:6",
+      "reason": "The gift can be either the stone or the full necklace. The compact modifier retains both readings; the green stone on a cord at day21.rpy:483 does not settle the scope."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The protagonist says maté, whereas day22.rpy:203:5 assigns the fatal stroke to Dax. The edited line preserves the first person and leaves the source discrepancy unresolved."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "Traerlo can refer to the commander or the lieutenant. The rescue objective stated at day24.rpy:1738 supports the commander in context, though the source pronoun remains grammatically open."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "Spanish says teniente Dan here despite the cover rank cabo elsewhere. 丹中尉 preserves the explicit line-level source rank."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The simile ends at como si fuese, with no comparison object. 東搖西晃 expresses the explicitly stated shaking without inventing the missing comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Angel says rojo dos here despite normally holding that call sign herself in the flashback. Preserve the spoken call sign."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The native source uses l even though Li Wei is taking off and the narrator names Li in the next line. Keep the spoken words and treat speaker binding as a source issue."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The native d speaker label is at odds with Sam turning to find the book and continuing the explanation. Keep the text independent of that source binding."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "The request for a stick or staff comes after the broom handles were obtained and used in the earlier lesson. Keep the repeated request without reconciling the apparent chronology."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish labels at screens.rpy:1046:17 and :1050:17 are swapped relative to the documented static rollback and rollforward bindings. Preserve Page Up for rollback and Page Down for rollforward. Keypress behavior is unrun."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish repeats the short representation description for watch long. The bundled 00console.rpy distinguishes short from long, so the edited help correctly shows different behaviors."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "Day23.rpy:147:5 explicitly says rifle and day13.rpy:426:6 explicitly says rifle when Dax describes the gun in the protagonist’s hands. Day2.rpy:34:5 names a small pistol, while day9.rpy:109–110 uses only arma at the handback. The pinned reference to day10.rpy:336:5 does not resolve this: the actual line 336 is unrelated. The continuity question belongs to the source; 步槍 is faithful here."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The pinned samdoor plan confirms the script/asset binding and records unresolved keypad markings. Preserve the source’s generic name-and-rank statement; visible art remains unverified."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The first Ninth Squadron commander is female in source grammar. The shared sof label after the gunshot does not identify the voice making the surrender statement. The Chinese statement stays neutral."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "This line explicitly says second lieutenant, unlike teniente at day26.rpy:897:6 and later cabo lines. Preserve 丹少尉."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The source stops at realizando movimientos without completing the phrase. The following spoken dance explanation is a separate Ren’Py statement. The translation adds no specific move."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The script first calls the image a just-born human and then reads the label as a fetus. Preserve the two source statements at day29.rpy:1435:6 and day29.rpy:1436:6."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "Kealius here and Kaelius at day30.rpy:59:12 are distinct source forms for the same father. The two glossary-pinned transliterations preserve the spelling discrepancy."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "Both branches retain the explicit early source naming, including this repetition."
+    },
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "The unpunctuated infierno humano can be read as human hell or as an address with a missing comma. The frozen wording follows the surface attachment, in both lethal branches."
+    },
+    "script.rpy:2489:23": {
+      "id": "script.rpy:2489:23",
+      "reason": "The same unpunctuated line repeats at script.rpy:2402:15. Keep this repeat aligned and the preceding Kergha utterance opaque."
+    }
+  }
+}

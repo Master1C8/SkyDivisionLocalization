@@ -11,7 +11,7 @@
   "renpy/common/00director.rpy:1753:16": "按左鍵切換屬性，按右鍵切換排除屬性。",
   "renpy/common/00director.rpy:1776:16": "按左鍵套用變形，按右鍵將它加入變形清單。",
   "renpy/common/00director.rpy:1777:16": "可自訂 director.transforms 以新增更多變形。",
-  "renpy/common/00director.rpy:1800:16": "按左鍵設定，按右鍵加入後方圖層清單。",
+  "renpy/common/00director.rpy:1800:16": "按左鍵設定，按右鍵加入「顯示在這些項目後方」清單。",
   "renpy/common/00director.rpy:1822:16": "按左鍵設定。",
   "renpy/common/00director.rpy:1823:16": "可自訂 director.transitions 以新增更多轉場。",
   "renpy/common/00director.rpy:1846:16": "可自訂 director.audio_channels 以新增更多音訊聲道。",

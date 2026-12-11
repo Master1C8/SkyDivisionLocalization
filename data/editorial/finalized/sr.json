@@ -1,0 +1,249 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "sr",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "b4b00766c8b64c9834e171b9fea833f4c687234f90e68b6cabf34852a2295641",
+  "initialCorpusSHA256": "704e9b618aafd81de1006bf1917f68d55fd9fbcff02edc3be3141275a9ac804c",
+  "candidateCorpusSHA256": "c84a275f6c00de13abbbb5500a273c78501a1fd60b2effc001c09ee9c954d451",
+  "displayMappingsSHA256": "9dcd9c555d11a616c5bd0176e8c092a3fc549bab3842ba89d95484b31d8d1aa9",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/sr.json",
+  "initialSemanticReportSHA256": "2baca0e6bd41e57f3388ccc4409d03f22e88c9c0e71a00be212f4d01f5d26098",
+  "nativeExportManifestSHA256": "751affff39678880dd5faaec24c970f0f01ade3f436e21628b371406155e7272",
+  "cycle": 4,
+  "closureManifestSHA256": "e65786dbb98611e4efb90f981d6356a6623f4c95493f859374ed912b79c5b113",
+  "reviewer": {
+    "threadId": "01a2673d-ad47-7d42-b664-177c620a2401",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "e65786dbb98611e4efb90f981d6356a6623f4c95493f859374ed912b79c5b113",
+      "corpusSHA256": "c84a275f6c00de13abbbb5500a273c78501a1fd60b2effc001c09ee9c954d451",
+      "reviewedRows": 13,
+      "outcome": "clean",
+      "regressions": {
+        "rankAndIdentity": "Reviewed four changed title uses and nine listed context rows. „Команданткиња“ preserves the feminine title signaled by the Spanish source. The radio self-identification gives only rank and ship, preserving the name reveal. The warning and formal vocative „команданте“ use defensible military forms. The hangar summons, echoed question and feminine pronoun still refer to the same commander.",
+        "glossary": "Checked the pinned Lydia and Katyusha entries. The full „FTB Каћуша“ and inflected short „Каћуше“ fit their respective uses. The glossary digest matches the prior closure.",
+        "protectedText": "Packet IDs, row kinds and speaker keys were read with the complete text. The four edits change ordinary rank wording only. No placeholder, control tag or markup was added, removed or changed.",
+        "displayMappings": "Five prior mappings carried forward. The current and previous frozen mapping files match the digest recorded in display.json. No fresh semantic or visual review of the mappings was performed.",
+        "nameInput": "Prior name-input evidence carried forward. The frozen player-input.patch matches the previous closure byte for byte by SHA-256.",
+        "baseEngine": "The packet contains no base-engine text or behavior change. Runtime and visual checks were unrun."
+      }
+    },
+    "receiptSHA256": "cafb7e685b8ccbf6d85132671eaa4f882d05ef8350e5a2c867fcc0526af88cd8",
+    "reviewedIds": [
+      "day24.rpy:1626:7",
+      "day24.rpy:1631:5",
+      "day24.rpy:1632:7",
+      "day24.rpy:1635:6",
+      "day24.rpy:1636:7",
+      "day24.rpy:1923:6",
+      "day24.rpy:1924:10",
+      "day24.rpy:1925:6",
+      "day27.rpy:205:6",
+      "day27.rpy:206:7",
+      "day27.rpy:207:6",
+      "day27.rpy:208:6",
+      "day27.rpy:209:7"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "2f03a6d1c9fe1a1a5ddfc5ca1cd0563b7d820e6f058c5c87c74bffcbd41c4bc1",
+        "reviewedRows": 13
+      }
+    },
+    "displayReceiptSHA256": "51f6cf41dd304cf0d3fb7c3bd3359407fe3a5dc37d5aa358b6aaa7c485ac3c92",
+    "checks": "13 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "f5b28dbaff38e56a502710fb8cf0bcca149fb77efc16efb7931b029891d574ad",
+      "candidateCorpusSHA256": "e6a9f91a6232370a5dfb1f51a1d91697d839fc1f39af9254ba4fde4306b99d38",
+      "adjudicationSHA256": "cfbfd5ad5a65e43c91aaea402a556187d933da545c6a6760ff484648b4fcff27",
+      "coverage": {
+        "initialClosure": 3625
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "53af2b197328292f0c938c55721137b54c2ac7f24d8fa9234717c1e11796aed3",
+      "candidateCorpusSHA256": "77235750e99cd95f581219836bdc67589dd5b9ff3637dd0ee27614245ba9d6a1",
+      "adjudicationSHA256": "32d1c079d3db938d6fc30938cb34821d802be3046ac2e8797f5dd22b6ee7df36",
+      "coverage": {
+        "corrected": 86,
+        "new": 117,
+        "removed": 0,
+        "explicitlyInvalidated": 3,
+        "review": 206
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "62621b90827044fa498a7b7f961de0bcd0b51974973e0cfeca195f2d8e8a1769",
+      "candidateCorpusSHA256": "bec03c894380d3ee268e8762cd461b5cbe7a649c4d406dfa50d562b5ee4419c6",
+      "adjudicationSHA256": "377392e41836494a483a35eab9af9f1ea41b1e5e49b5cc76a8792f3e4fb3ea4d",
+      "coverage": {
+        "corrected": 16,
+        "new": 17,
+        "removed": 2,
+        "explicitlyInvalidated": 0,
+        "review": 33
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "e65786dbb98611e4efb90f981d6356a6623f4c95493f859374ed912b79c5b113",
+      "candidateCorpusSHA256": "c84a275f6c00de13abbbb5500a273c78501a1fd60b2effc001c09ee9c954d451",
+      "adjudicationSHA256": "406f6c10e0c8700f4dd3777e09d41088e0d0f3229b0ed2367d3d4fc18df42af3",
+      "coverage": {
+        "corrected": 4,
+        "new": 7,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 13
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "Keep the explicit 5. The Day 5 heading and the later account of five days elapsed at day24.rpy:2986:6 do not establish whether the crash day is included in the count."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The original ellipsis uses d, which has Dax’s name, amid anonymous nn lines. An ellipsis translation cannot resolve an attribution written into the source binding."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The original narrator explicitly uses Dax here and at day8.rpy:251:13 before the self-introduction. The dialogue labels in both branches stay anonymous. This discrepancy is already in the source."
+    },
+    "day9.rpy:133:5": {
+      "id": "day9.rpy:133:5",
+      "reason": "The original says the player reached the cave, then has the player propose returning and walk toward it at day9.rpy:209:6 and :211:5. Preserve the source chronology."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second sentence is syntactically incomplete. The candidate preserves the contrast with Federation rations without contradicting optional island meals at day3.rpy:132:17 and day5.rpy:315:9."
+    },
+    "day16.rpy:22:5": {
+      "id": "day16.rpy:22:5",
+      "reason": "The original scene permits two directions of movement. The candidate follows the attested transitive acercaste (pulling Dax closer); a missing te (moving closer to Dax) is possible but unconfirmed."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The scene says Shexadu ran until he went mad here and that the gods kept him sane at day16.rpy:1259:14. Preserve both statements; chronology of any loss or restoration of sanity is unspecified."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "Son muy ricos is plural but the proposal at day18.rpy:302:6 only names algo más, and the next nest reference at day18.rpy:319 does not identify the food. The locale preserves the unspecific food reference and does not supply eggs or game."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "Keep the protagonist’s source first person. Dax kills the animal at day22.rpy:203:5 and later takes responsibility at day23.rpy:228:6. The source does not settle which attribution or species referent the author meant here."
+    },
+    "day26.rpy:772:5": {
+      "id": "day26.rpy:772:5",
+      "reason": "After almost 15 minutes the narration says the trainees had returned, then the scene stages three arrivals followed by two more at day26.rpy:781:5, :797:5 and :829:5. The edit correctly preserves both the 15 and the source tension."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The original breaks off after como si fuese. Retain the unfinished comparison without supplying a missing image."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The scene’s a speaker is Angel, already assigned Red 2, while the protagonist is Red 3. The original line literally addresses Red 2. Keep the source call sign without assigning a replacement addressee."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The malformed más de cientos gives no precise tally. Keep the protagonist’s rough стотине and the separate correction to 191 at day26.rpy:5417:8."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "The instruction uses second-person des for giving the green light, while the instructor gives the actual go cue at day27.rpy:1500:6. Keep the source assignment until the author clarifies the simulator cue."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original uses the speaker key l while showing liface2 in a lesson addressed to Li. The feminine reply fits either attribution. Preserve the speaker key and leave the attribution open."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The day28 line says the two could not do it the previous night. Day 27 depicts the encounter under both sex3 conditions (day27.rpy:2073 and :2143) before the transition to morning. Keep the line and leave this source continuity conflict unresolved."
+    },
+    "day29.rpy:352:6": {
+      "id": "day29.rpy:352:6",
+      "reason": "The scene unequivocally addresses Lydia, but the written formula is señor. Keep the masculine address from the source while its use as a general military convention remains unresolved."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The source keys this interjection and day29.rpy:596:6 to d while the sface directions and book retrieval on day29.rpy:598:5 identify Sam in the scene. Both Serbian lines leave the speaker open."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Day 28 already shows the acquisition and use of broom handles for Dax’s training. Day 29 speaks prospectively about getting a stick and training again. Preserve the mismatch and the distinction between мотка and штап."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The player describes the figure as newborn and immediately reads the caption describing an early-stage fetus at day29.rpy:1436:6. Preserve both descriptions. The source does not establish a deliberate self-correction."
+    },
+    "day29.rpy:2354:5": {
+      "id": "day29.rpy:2354:5",
+      "reason": "Frutos secos may refer to nuts or dried fruit. The sweet scent and anonymous voice do not establish an ingredient. Суво воће remains plausible; do not silently resolve the source."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The guard refers to Dax’s father as Kaelius at day30.rpy:59:12 and Kealius here. Retain Каелијус and Кеалијус as distinct source spellings for the same person."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish Page Up and Page Down abbreviations are inverted relative to the action descriptions. The actual 00keymap.rpy defaults bind rollback to Page Up and rollforward to Page Down, supporting the Serbian labels here and at screens.rpy:1050:17. This is a static source check."
+    },
+    "day18.rpy:1228:6": {
+      "id": "day18.rpy:1228:6",
+      "reason": "Immediate antecedent day18.rpy:1218:6 is outside the packet closure. The source script and frozen locale agree on the local fault exchange (No fue tu culpa / Ниси ти крив), so Јесам is a supported reply. Include that antecedent in the reply’s dependency scope."
+    },
+    "day19.rpy:837:6": {
+      "id": "day19.rpy:837:6",
+      "reason": "The feminine agreement is grounded in лепота (la belleza) at day19.rpy:831:6 and its conditional echo at day19.rpy:834:6. The two antecedent statements are outside the packet closure and belong in the scope of this contrast."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "The text omits the noun after tus. Facing each other and the ensuing dance instructions support the supplied hands, but the exact placement in the defective source is only en su cintura."
+    },
+    "day24.rpy:2008:5": {
+      "id": "day24.rpy:2008:5",
+      "reason": "The first commander’s explicitly feminine self-introduction at day24.rpy:1989:8 and Yamada’s separate neutral introduction at day24.rpy:1996:8 are outside the packet closure. Include both in the surrender attribution dependency. The original scene supports feminine agreement for the shot commander and neutral agreement for the voice after the shot."
+    },
+    "day24.rpy:2050:6": {
+      "id": "day24.rpy:2050:6",
+      "reason": "The setup at day24.rpy:2048:7 explicitly identifies a woman commanding the Каћуша and gives јој its antecedent. The earlier day24.rpy:1626:7 makes the first named identification of Lydia in this exchange. Both are outside the packet closure and belong in the attribution and radio callback dependency."
+    },
+    "day26.rpy:52:5": {
+      "id": "day26.rpy:52:5",
+      "reason": "The source switches to masculine lo after mentioning feminine verga. The candidate retains an unnamed object. Include the immediately preceding erection sentence at day26.rpy:51:5 in the dependency scope before trying to resolve the referent."
+    },
+    "day27.rpy:2076:10": {
+      "id": "day27.rpy:2076:10",
+      "reason": "The immediate follow-up at day27.rpy:2077:10 is outside the packet closure. It repeats lo at the start of the active branch and makes clear that Dax wants the unnamed object inside him. Include the follow-up when validating the task’s paired choice wording."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "This legacy uppercase [Name] key is unused by the shipped 00gamepad.rpy screen, which requests [name]. The frozen native strings contain both keys; preserve their distinct case and assess the live lowercase binding separately."
+    },
+    "day29.rpy:2270:21": {
+      "id": "day29.rpy:2270:21",
+      "reason": "The original switches from second-person dentro de ti to masculine third-person llenándolo. Within this branch Dax is the actor and the player is the one receiving, as established at 2269 and in the first clause of 2270. The locale follows that antecedent."
+    }
+  }
+}

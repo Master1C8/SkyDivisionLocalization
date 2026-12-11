@@ -1,6 +1,6 @@
 {
   "tl/None/common.rpym:6:9": "Аутоматско читање је искључено.",
-  "tl/None/common.rpym:10:9": "Читање из међумеморије је укључено. ",
+  "tl/None/common.rpym:10:9": "Копирање текста у међумеморију ради читања је укључено. ",
   "tl/None/common.rpym:14:9": "Аутоматско читање је укључено. ",
   "tl/None/common.rpym:18:9": "клизач",
   "tl/None/common.rpym:22:9": "изабрано",
@@ -68,8 +68,8 @@
   "tl/None/common.rpym:270:9": "нов.",
   "tl/None/common.rpym:274:9": "дец.",
   "tl/None/common.rpym:278:9": "%d. %b, %H:%M",
-  "tl/None/common.rpym:282:9": "Сачувај игру на месту %s: [text]",
-  "tl/None/common.rpym:286:9": "Учитај позицију с места %s: [text]",
+  "tl/None/common.rpym:282:9": "Сачувај игру у пољу %s: [text]",
+  "tl/None/common.rpym:286:9": "Учитај позицију из поља %s: [text]",
   "tl/None/common.rpym:290:9": "Обриши сачувану позицију [text]",
   "tl/None/common.rpym:294:9": "Страна за аутоматско чување",
   "tl/None/common.rpym:298:9": "Страна за брзо чување",
