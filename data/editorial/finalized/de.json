@@ -1,0 +1,422 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "de",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "5a6b90f2ee0f6eaa92eca3255a2515093e448b7c427796e57ea2131f25cdd1d3",
+  "initialCorpusSHA256": "86e3a08c5a6738ad5a7167735f93dd7723d5fee1d01d85dd088a954569289b4c",
+  "candidateCorpusSHA256": "551ea9a1ca34c8552c63da8a278d40a75c58c541e2f1c25d53d8ccaddc2f5dc4",
+  "displayMappingsSHA256": "9b2e23e88747573d4bcc9ef9ce91c9778eadeed6da733cbd6322ad6036a99c28",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/de.json",
+  "initialSemanticReportSHA256": "af5b455bc7757eba108c8ba8f66314dd505481c98e8dff537c1142b693f0f2c6",
+  "nativeExportManifestSHA256": "a71a8d017893701a53e76ce86dc314139a88818c85590897d349c0e25526c227",
+  "cycle": 5,
+  "closureManifestSHA256": "f7a851589aebc349136c1b20a64d20eeded27676abf6b089dd0ac5641072b70b",
+  "reviewer": {
+    "threadId": "01a26721-bf4b-7961-8ea6-deaf48e8e7a9",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "f7a851589aebc349136c1b20a64d20eeded27676abf6b089dd0ac5641072b70b",
+      "corpusSHA256": "551ea9a1ca34c8552c63da8a278d40a75c58c541e2f1c25d53d8ccaddc2f5dc4",
+      "reviewedRows": 1,
+      "outcome": "clean",
+      "regressions": {
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "runtime": "unrun",
+        "visual": "unrun",
+        "delta": "Read packet 001 in full. It contains the one corrected ID, day19.rpy:1839:9. There are zero new dependencies and zero explicitly invalidated IDs. Verified the simple-past form 'riebst', the action and its participants in the active branch, and the exact agreement between the authored and native German narration. This narration has no split, interpolation or markup.",
+        "display": "Reviewed all five frozen pairs. The hunt labels distinguish hit from miss. The native table supplies Treffer and Daneben to the six !t echoes while the base random values and branch comparisons use acierto and fallo. The three promotion strings retain Dax, Christmas, the minigame, the Patreon brand and the exclusive offer. Review of the promotion wording covers the shared plan for both source bitmap locations.",
+        "playerInput": {
+          "callSites": [
+            "script.rpy:2156:29",
+            "script.rpy:2156:44",
+            "script.rpy:2162:20"
+          ],
+          "staticCheck": "Matched the patch hunk byte-for-byte against the base context. At line 2156 the de branch looks up the prompt and default; at line 2162 it looks up the fallback. The pinned native table has a unique '?' → '?' and 'Player' → 'Spieler', so the German initial default and later fallback resolve to the same wording. The base operands remain in the other-language branch. Strip, capitalize, the empty-string guard and the [Myname] interpolations retain their original order and roles.",
+          "sourceProvenance": "For empty or whitespace-only input, script.rpy:2157–2158 normalize to an empty string. The name declaration and greeting at script.rpy:2159:6 and script.rpy:2160:11 interpolate that value before the check at script.rpy:2161:18 and fallback at script.rpy:2162:20. The two lines can therefore display a blank name by source order. The later introduction at script.rpy:2168:5 follows the fallback."
+        },
+        "rankIdentityAndCallbacks": "Static controls confirmed Kommandant Lehmann at day23.rpy:563:7 and the explicit rank claim at day23.rpy:566:5. The prologue uses Rot 2 at script.rpy:2240:6 and keeps the callsign-only speaker cues in the linked turns. The exact Red 2 wording and Engel cue at day26.rpy:2463:6 preserve the source's apparent self-address. The frozen dependency lists include the Rot 5 callback at script.rpy:2223:6 and the distinct Rot 2 report at script.rpy:2281:10, where the original gives no explicit death confirmation. Checked the frozen selector edges for missing IDs. These controls add zero rows to packet coverage.",
+        "carriedSourceProvenance": [
+          {
+            "id": "day23.rpy:566:5",
+            "reason": "The original links the inscription claim to samdoor at day23.rpy:564 and script.rpy:435. The pinned asset plan records no legible plaque and unresolved keypad markings. The claim remains in the narration, and the artwork remains visually unverified."
+          },
+          {
+            "id": "day27.rpy:308:6",
+            "reason": "The frozen provenance records the shared Lydia label on 21 turns at day27.rpy:308:6–401:6 before the scene names her at day27.rpy:404:5. A scene-local cue decision would cover that span while preserving the earlier named Day 24 appearance and later named speech."
+          },
+          {
+            "id": "day20.rpy:757:8",
+            "reason": "The frozen callback evidence leaves the identity behind 'Komm nach Hause …' open. This is carried provenance outside the packet delta."
+          }
+        ]
+      }
+    },
+    "receiptSHA256": "d328c963053a42875e0561d3bead7e30d342f69fb13933edf20720366c9285a0",
+    "reviewedIds": [
+      "day19.rpy:1839:9"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "d1441c1e998af9e71a5696e230153bbf8c11d3a756f327b53f30afa9adddb0d1",
+        "reviewedRows": 1
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "1 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "fb1ac994cdc01b5c4732b2c435d75611d70fcdda0359139f720584059f691cd2",
+      "candidateCorpusSHA256": "a95dd3fc72fe4225e8ed7426f7df696855f9d4020c60853c9f259934c60fb605",
+      "adjudicationSHA256": "059097cf533d930b049f9f03404f9bbd6c1af76c2664234cc3a1ed4157c9b274",
+      "coverage": {
+        "initialClosure": 3261
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "eef34ebaf56920c53dc22b3c05f5cc9bc65783cb093b387237f299d0e3ac1fdd",
+      "candidateCorpusSHA256": "ba40625e96f9efcbb759e28f3ed1bcd6a4653c15369d17b9cddb17a930e602f8",
+      "adjudicationSHA256": "8174b8c8f3253f79d490a228f485b3389b4897d23cf1a3885b6cff7e72c35977",
+      "coverage": {
+        "corrected": 93,
+        "new": 1010,
+        "removed": 0,
+        "explicitlyInvalidated": 3,
+        "review": 1106
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "592cc49cd612895367b8c5c14f8c3266cb3282c9362fa30fe1a3b970b4ffe4f8",
+      "candidateCorpusSHA256": "d1110cb20936c614aa32796ce54bdc2606be5a29581c5fd35e84b821a809d5dc",
+      "adjudicationSHA256": "d2869dc31938da640f3ce9ea188a128e331f593ec36f2d8dd6e893101200766b",
+      "coverage": {
+        "corrected": 26,
+        "new": 77,
+        "removed": 6,
+        "explicitlyInvalidated": 4,
+        "review": 107
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "880780b54e76c204f96b39f5a47ef8fe501eac82b48b8bcce73c4af096cef84d",
+      "candidateCorpusSHA256": "b040e47877d634ba1cf2df26cedf8e81a7ebf7140b09db363d82598e25c8101a",
+      "adjudicationSHA256": "31ec1aa93a98f7b441b0f27a3ddd188812eaa57ba7f0f3653ee3a0b4a709eced",
+      "coverage": {
+        "corrected": 6,
+        "new": 14,
+        "removed": 0,
+        "explicitlyInvalidated": 22,
+        "review": 42
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "f7a851589aebc349136c1b20a64d20eeded27676abf6b089dd0ac5641072b70b",
+      "candidateCorpusSHA256": "551ea9a1ca34c8552c63da8a278d40a75c58c541e2f1c25d53d8ccaddc2f5dc4",
+      "adjudicationSHA256": "385e9a648247b66e5912fe2175293b97dfcb5d55e0da2ce64d1cf80d4862f438",
+      "coverage": {
+        "corrected": 1,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 1
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The original has warning lights begin to sound. The general „Alarm“ leaves the physical source open and keeps the warning simultaneous with the lock-on."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The original `d` cue can expose Dax's speaker name inside the otherwise anonymous sequence before his day9.rpy:393:6 introduction. Related `d` cues at day8.rpy:213:22 and :246:22 and explicit narration at :204:21 and :251:13 also bear on the timing. Speaker bindings and source disclosure need source adjudication."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The narration explicitly names Dax before his introduction. This branch and the alternate branch at day8.rpy:251:13 contain the same early naming in Spanish."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "Source `d` cue in the anonymous exchange. Review together with day8.rpy:157:6, :204:21, :246:22, and :251:13."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The source sentence after the taste judgment is grammatically incomplete. The current text preserves the contrast and avoids asserting that no island food was eaten before this."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The Spanish construction is malformed. The scene supports pressure against a buttock, but does not settle the exact motion or degree. The edited wording avoids committing to penetration."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "The third-person possessive in the Spanish can refer to the mount or the group. The candidate deliberately leaves possession open. The nearby lines do not disambiguate it."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "Paired with day16.rpy:1259:14. The original says Shexadu lost his mind and then that the gods kept him sane. Preserve the unresolved relationship between those statements."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player cue m and first person maté say that the player killed the Echse, while day22.rpy:203:5 explicitly shows Dax killing it. Preserve the first-person source claim pending a source decision."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "The source singular object traerlo can refer to the lieutenant or commander. The immediate object of acompañar is the lieutenant, while subsequent recovery of Sam supports the commander reading. The neutralized order preserves the gap."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish comparison is unfinished after „como si fuese“. The edited full statement does not invent a missing comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Verified „Folge mir, Red 2.“ against the pinned adjudication and original a cue. The scene shows Engel’s cue while she apparently addresses her own call sign. Leave the exact Red 2 wording and attribution as frozen."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The malformed Spanish „más de cientos“ is an imprecise exaggeration. „Hunderte“ leaves that estimate imprecise before Manfred gives the exact 191 at day26.rpy:5417:8."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "The disappearing referent is unstated. The final „weg“ leaves the referent open before the scene reveals Angela’s loss."
+    },
+    "day27.rpy:969:6": {
+      "id": "day27.rpy:969:6",
+      "reason": "The subject of „Es muy interesante“ is implicit. German „Das“ retains the possibility that Sam means the encounter or the topic, without explicitly attributing the interest to Dax."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "Source uses l here although the scene graphic, adjacent li replies, and action identify Li at the simulator. Preserve the protected cue and flag source binding at day27.rpy:1499:6, with :1496:6–1513:7 as context."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The original sentence in the script ends after „realizando movimientos“ without describing the movements further. The German keeps the coordinated motion without inventing a second clause."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The cue is d even though the conversation is with Sam and Dax is training recruits. The same source issue occurs in the next book line at day29.rpy:596:6."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "Both this line and the preceding hesitation use d, but the narration at :598:5 and the next line’s s identify Sam as the apparent person finding the book. Keep the existing protected attribution pending a source decision for day29.rpy:593:6 and :596:6."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Dax says he still needs a staff, although the main pair already practiced with broomsticks in day28.rpy:595:5–707:5. Preserve both events without inventing why he needs another."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The previous remark day29.rpy:1435:6 calls the image a newborn, while this line calls it an early-stage fetus. Both descriptions remain."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "Dax removes his helmet again after day29.rpy:1725:5. The intervening scene does not show it being put back on. Preserve both source actions."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "Source Spanish Page Down label conflicts with the described rollback action. Bundled renpy/common/00keymap.rpy binds rollback to PAGEUP, confirming the German Bild auf."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "Source Spanish Page Up label conflicts with the described rollforward action. Bundled renpy/common/00keymap.rpy binds rollforward to PAGEDOWN, confirming the German Bild ab."
+    },
+    "day10.rpy:615:6": {
+      "id": "day10.rpy:615:6",
+      "reason": "Esperaban que can express either expectation or hope. The edited wording preserves a plausible expectation reading, while the hostile context also permits the prior reading."
+    },
+    "day13.rpy:1019:10": {
+      "id": "day13.rpy:1019:10",
+      "reason": "The syntactic lead-in day13.rpy:1018:10 is outside the frozen packet set. The source script and candidate context confirm the pair yields the intended paused sentence. Include the lead-in as a split dependency for any revision at this anchor."
+    },
+    "day16.rpy:1171:6": {
+      "id": "day16.rpy:1171:6",
+      "reason": "The adjacent verses imply hearing the companion cry, but the possessive can stay open as in the Spanish."
+    },
+    "day16.rpy:1225:6": {
+      "id": "day16.rpy:1225:6",
+      "reason": "The Spanish possessive su leaves the recipient of the plea unstated in the Shexadu story. The German objectless flehst du um Vergebung preserves that ambiguity. The original passage establishes no explicit recipient for this line."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "Dax first says Shexadu lost his mind and then says the gods kept him sane. This tension is in the source and remains intact."
+    },
+    "day19.rpy:1680:5": {
+      "id": "day19.rpy:1680:5",
+      "reason": "The source describes a lighter feeling in the head after consuming a drink. Dizziness is plausible here, but the exact sensation is unstated."
+    },
+    "day21.rpy:75:6": {
+      "id": "day21.rpy:75:6",
+      "reason": "The original explicitly says „ese piloto“ at day21.rpy:69 (outside the frozen packet immediately preceding this thought in the scene). Whether the implicit subject at :75 is that pilot or the downed wingmate is less clear. The German pronoun also leaves that choice open."
+    },
+    "day21.rpy:844:6": {
+      "id": "day21.rpy:844:6",
+      "reason": "The lyric withholds the departing subject until the next line. The deliberate „es“ keeps it open but sounds unanchored. Preserve the delayed reveal if revising, and check the continuation through day21.rpy:853:6."
+    },
+    "day22.rpy:146:6": {
+      "id": "day22.rpy:146:6",
+      "reason": "The antecedent die Echse appears in the original/candidate preceding narration at day22.rpy:143:5, outside the review packet. The feminine pronoun is grammatical and consistent with the antecedent."
+    },
+    "day23.rpy:565:5": {
+      "id": "day23.rpy:565:5",
+      "reason": "The manifest pins the samdoor asset plan at anchor day23.rpy:566:5, but that narration is outside the closure. Source line 566 says the door bears Sam’s name and rank. Check the narration with day23.rpy:563:7–567:5 and the image definition at script.rpy:435 in a targeted follow-up. The pinned asset plan records unresolved keypad markings. Actual image text remains unverified."
+    },
+    "day24.rpy:138:6": {
+      "id": "day24.rpy:138:6",
+      "reason": "The immediately preceding lead-in day24.rpy:137:6 supplies „eine Stimme“. It is outside the frozen packet. The pronoun „sie“ is grammatical agreement with Stimme and the complete exchange can retain an unnamed voice."
+    },
+    "day24.rpy:1989:8": {
+      "id": "day24.rpy:1989:8",
+      "reason": "Post-shot reprise is outside the frozen packet set at day24.rpy:2007:8–2008:5. Static source and candidate context confirm the surrender line uses no gendered attribution. Include this span with the initial speaker at :1989:8 for a future change to this callback."
+    },
+    "day26.rpy:115:5": {
+      "id": "day26.rpy:115:5",
+      "reason": "The announced audience shifts from pilots and flight personnel to instructors and support staff after Repito. This inconsistency is in the source and the German preserves both sets."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The source says teniente alone at day26.rpy:897:6, then explicitly teniente segundo here. „Leutnant Dan“ and „Unterleutnant Dan“ retain that difference, alongside the separate cover rank Korporal Dan where the source uses cabo."
+    },
+    "day26.rpy:1952:8": {
+      "id": "day26.rpy:1952:8",
+      "reason": "The flashback explicitly has a female leader, established by „Staffelführerin“ at day26.rpy:1965:8. The local verb „führt“ keeps the call sign independent of a permanent identity and the neighboring title retains the explicit gender in this branch."
+    },
+    "day26.rpy:2547:5": {
+      "id": "day26.rpy:2547:5",
+      "reason": "The source says the mission went without incident while Arthur was shot down again. The German retains the deliberate or unresolved tension."
+    },
+    "day26.rpy:3140:7": {
+      "id": "day26.rpy:3140:7",
+      "reason": "The feminine Spanish object can refer to the pistol or last option. The German preserves both via Pistole/Möglichkeit in the nearby context, though the immediately preceding callback uses the masculine Ausweg. Include day26.rpy:3116:6–3126:5 if changing the callback."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "The source has „No separaremos“, apparently missing the s of „Nos“. The immediate two assignments confirm the group divides as in the German."
+    },
+    "day26.rpy:5417:8": {
+      "id": "day26.rpy:5417:8",
+      "reason": "Manfred’s stated count 191 corrects the protagonist’s malformed exaggerated estimate „más de cientos“ at day26.rpy:5411:6. Preserve both."
+    },
+    "day26.rpy:5423:8": {
+      "id": "day26.rpy:5423:8",
+      "reason": "The self-introduction at day26.rpy:5336:6 is outside the frozen packet. It precedes this first reviewed Angela reference and is the timing dependency for Angela usage. The speaker code remains a."
+    },
+    "day26.rpy:6020:5": {
+      "id": "day26.rpy:6020:5",
+      "reason": "„Cabina de tu casa“ appears to be a caza typo. The aircraft scene warrants Cockpit without an invented house."
+    },
+    "day27.rpy:338:6": {
+      "id": "day27.rpy:338:6",
+      "reason": "The formal introduction is the source's distinct comandante general and single-n Lehman occurrence. The local „Oberkommandant Lehman“ preserves both, while Lydia and others say Lehmann (including day27.rpy:465:6)."
+    },
+    "day27.rpy:434:5": {
+      "id": "day27.rpy:434:5",
+      "reason": "The original starts this exchange with an unnamed woman at day27.rpy:305:5–310:6 and narrates „Lydia“ by day27.rpy:404:5. This narration follows that first naming. The earlier contextual span lies outside this packet."
+    },
+    "day27.rpy:1501:5": {
+      "id": "day27.rpy:1501:5",
+      "reason": "The narration lists the yoke movement before full acceleration, while the immediately preceding instruction explicitly says to accelerate first. The candidate follows that instruction. This source discrepancy concerns day27.rpy:1496:6–1501:5."
+    },
+    "day28.rpy:346:6": {
+      "id": "day28.rpy:346:6",
+      "reason": "The source has Sam start saying Dax and immediately correct to Dan while Lydia is present. The explicit interruption and cover name in :350:6 preserve the source near-slip."
+    },
+    "day29.rpy:734:6": {
+      "id": "day29.rpy:734:6",
+      "reason": "The German vocative preserves Antoine's anonymity regarding gender, but drops the explicit trainee title. The original is a clipped, formal rebuke after an interruption. No natural, unmarked German title retaining that exact status is established. The introduction at day26.rpy:381:6 is carried closure context outside the numbered delta. Recheck it with this vocative and the following formal reminder at day29.rpy:735:6 if a shared neutral rank formulation is approved."
+    },
+    "day29.rpy:2383:8": {
+      "id": "day29.rpy:2383:8",
+      "reason": "„La más fuerte / la más ágil“ explicitly marks the anonymous speaker as female. German keeps this cue in Stärkste/Flinkste without naming her before the `dom` cue."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The guard says Kaelius at :59:12 and Kealius here. The pinned father entry and original script support both spellings as a source inconsistency. Preserve each occurrence."
+    },
+    "day8.rpy:246:22": {
+      "id": "day8.rpy:246:22",
+      "reason": "Source `d` cue in the anonymous exchange, linked to day8.rpy:157:6 and :213:22."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "Second branch with the early explicit Dax naming also present at day8.rpy:204:21."
+    },
+    "script.rpy:49:24": {
+      "id": "script.rpy:49:24",
+      "reason": "The original defines `l` twice, both times with the displayed name Lydia. The day27.rpy:305:5–310:6 entrance narrates an unnamed woman but already uses `l`. The source naming conflict requires a role/binding decision and cannot be repaired by changing the shared label across all later Lydia scenes."
+    },
+    "script.rpy:55:24": {
+      "id": "script.rpy:55:24",
+      "reason": "Second original `l` definition with the same name and a different color. Preserve the label while the early attribution issue at day27.rpy:308:6 and :310:6 remains a source concern."
+    },
+    "script.rpy:2159:6": {
+      "id": "script.rpy:2159:6",
+      "reason": "The original strips and capitalizes input, displays the name in two lines, and only then replaces empty input with the localized default. The empty guard at script.rpy:2161:18 remains exact. Existing source order can display a blank name before the fallback takes effect."
+    },
+    "tl/None/common.rpym:530:9": {
+      "id": "tl/None/common.rpym:530:9",
+      "reason": "Spanish „salva“ is inconsistent with the native old key „skip unseen text“. The edit correctly follows the bound skip preference."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "The Spanish resource binds legacy uppercase [Name], while bundled 00gamepad.rpy supplies lowercase [name]. The native locale includes a second distinct lowercase lookup, which is the actual current screen dependency. Preserve capitalization per key."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "The bound German prompt leaves both interpolation fields exact. In the shipped 00gamepad.rpy, the button and axis categories are raw discriminator values at line 198, passed to the calibration screen and interpolated at line 60. A caller/screen display mapping for both values is a missing source-side dependency. Preserve the raw discriminator in calibration logic. Controller identifiers remain data."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "Spanish repeats „corta“ for both watch short and watch long. The native command help distinguishes truncated and as-is representation. The German correctly follows that distinction."
+    },
+    "day13.rpy:948:14": {
+      "id": "day13.rpy:948:14",
+      "reason": "The source stops after que estas. The German leaves the interrupted question open without guessing its verb."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The active branch calls the first encounter anoche despite the morning staging in the preceding chapter. The candidate preserves that recollection and the parallel last-night references at day18.rpy:109:6 and day18.rpy:195:6. The source chronology remains unresolved."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "The source omits the noun after tus. Hands are inferred from the dance hold at his waist."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The voice behind the repeated invitation is unresolved in canon. The German repeats the invitation without marking identity or gender."
+    },
+    "day2.rpy:34:5": {
+      "id": "day2.rpy:34:5",
+      "reason": "The source explicitly calls this weapon a small pistol. The carried later anchor day23.rpy:147:5 explicitly says rifle. The scene evidence leaves open whether these are the same weapon. Preserve both terms pending source clarification."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The line correctly preserves the door inscription claim. The pinned samdoor plan records unreadable keypad markings and no legible plaque. The anchor and adjacent escort/door lines are present in packet 018 despite the earlier source concern."
+    },
+    "day27.rpy:310:6": {
+      "id": "day27.rpy:310:6",
+      "reason": "Inherited reveal-order conflict, anchored at the first l turn (308:6). The entrance narration at 305:5 describes an unnamed woman and the scene first names her in narration at 404:5. Both shared l definitions (script.rpy:49 and :55) already display Lydia on the earlier turns 308:6–401:6, and the German native string preserves that label. The prior chapter explicitly names her at day24.rpy:1626:7 and uses l at 2054:6. Preserving the shared binding retains that earlier disclosure. Any local concealment repair would need a scoped source/consumer decision covering all 21 pre-404 l turns, with the earlier chapter and later named speech preserved."
+    },
+    "script.rpy:2212:10": {
+      "id": "script.rpy:2212:10",
+      "reason": "The radio repetition at script.rpy:2223:6 is outside the frozen closure. Recheck it with this line before changing the rendering of cayó. The related Rot 2 casualty report at script.rpy:2281:10 is also outside the closure and lacks the separate explicit death confirmation given for Rot 5."
+    }
+  }
+}
