@@ -22,7 +22,7 @@
   "day2.rpy:34:5": "Kau mengambil senjatanya. Pistol itu kecil, tetapi berat dan kokoh.",
   "day2.rpy:35:6": "Bagaimana sih cara pakai benda ini?",
   "day2.rpy:36:5": "Begitu keluar gua, kau disambut gelombang hawa panas.",
-  "day2.rpy:41:6": "Senjata ini tak mirip apa pun yang pernah kulihat.",
+  "day2.rpy:41:6": "Senjata ini tak mirip senjata mana pun yang pernah kulihat.",
   "day2.rpy:42:5": "Kau membidik pohon di dekatmu dan mencoba menembak.",
   "day2.rpy:43:5": "Kau mencoba menarik pelatuk, tetapi tak terjadi apa-apa.",
   "day2.rpy:44:5": "Kau menekan beberapa tombol sembarangan sampai lampu merah menyala dan terdengar bunyi.",
@@ -79,7 +79,7 @@
   "day2.rpy:130:14": "Sepertinya belum terinfeksi, tapi perbannya harus dilepas agar bisa diperiksa lebih teliti.",
   "day2.rpy:131:14": "Aku tak mau menghabiskan semua perbanku untuk kergha kotor ini.",
   "day2.rpy:132:14": "Kutunggu sebentar lagi.",
-  "day2.rpy:134:9": "Tolak",
+  "day2.rpy:134:9": "Jangan lakukan",
   "day2.rpy:135:14": "Dia akan bertahan.",
   "day2.rpy:139:6": "Sekarang aku tak akan mati kehausan. Saatnya mencari makan.",
   "day2.rpy:140:6": "Tapi tenagaku habis.",
@@ -93,6 +93,6 @@
   "day2.rpy:152:6": "...",
   "day2.rpy:153:6": "Kenapa mereka belum mengirim orang untuk mencariku?",
   "day2.rpy:154:6": "Sial... Aku perlu istirahat sebentar...",
-  "day2.rpy:155:6": "Mataku sudah tak bisa kubuka...",
+  "day2.rpy:155:6": "Aku tak sanggup lagi menjaga mataku tetap terbuka...",
   "day2.rpy:158:6": "Aku perlu... Zzz..."
 }

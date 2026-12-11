@@ -1,0 +1,303 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "id",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "4b616f2114728e4cf01014409c60ce390b27c94f3030ad52fb6ee72f8c909069",
+  "initialCorpusSHA256": "1dad445bb14d0571b3bb9362f676db8b8c822018c821089304d8cc505bb515fa",
+  "candidateCorpusSHA256": "34da9406d6c9e2d58ec14e074d6f2b97c0f9abeb80aa629dc0b7706335f88dfa",
+  "displayMappingsSHA256": "2d5edbd8b38b7263895bfdaf9d538c84eb2edf7a28c939cb72b378a0a66f65bb",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/id.json",
+  "initialSemanticReportSHA256": "4b7fd36882e543b61489dc961c9c1e53d1f22c7de4458d702a7dcdc2c168dd9a",
+  "nativeExportManifestSHA256": "3893b9301e4f382522b6a36ba14d3975bbb22757a214784b43a781b436ac5b25",
+  "cycle": 4,
+  "closureManifestSHA256": "01e84c4dcb0ad0188547a1e2e784b427fb116cf0984be8afccf52733d957f56f",
+  "reviewer": {
+    "threadId": "01a2670e-de76-7222-8239-0c545707bdbc",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "01e84c4dcb0ad0188547a1e2e784b427fb116cf0984be8afccf52733d957f56f",
+      "corpusSHA256": "34da9406d6c9e2d58ec14e074d6f2b97c0f9abeb80aa629dc0b7706335f88dfa",
+      "reviewedRows": 6,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": [
+        "Verified GPT-6.2 Sol at medium effort before reading the localization inputs. Independently read the five corrected rows and one new dependency in packet 001. There were zero explicitly invalidated rows. The packet, prior and current corpus, closure, pinned glossary and native binding hashes matched. All six edited or retained strings matched their frozen authored fields and native lines.",
+        "Day 24 escape: the new urgency cue at day24.rpy:879:6 has the right inclusive Kita and precedes the cell release. The embrace at day24.rpy:885:5 preserves Dax as the actor, the strength of the embrace, and contact with the protagonist's chest. The missing accent in source abrazo resolves from the narration's past tense.",
+        "Day 26 and 29: day26.rpy:1686:5 keeps Malaikat before the Angela reveal, the emphasis that she does not even turn to listen, and the antecedent for the next narration. day29.rpy:1003:7 and its unchanged native dependency day29.rpy:1004:7 use juru meriam for the repeated role and preserve the physical-training setup and speed callback.",
+        "Flight split: day26.rpy:4502:8 and day26.rpy:4503:8 keep escort fighters distinct from bomber aircraft and retain the interception and destruction assignments. Kami excludes Merah 3 and 4 and refers to Manfred with Merah 2. The before-penetration condition applies to the bombers. Source day26.rpy:4501:8 reads No separaremos, with the positive split strongly supported by the complementary orders.",
+        "Carried rank and identity regression checks used source and frozen native bindings. Day26.rpy:897:6 and day26.rpy:959:6 retain Letnan Dan and Letnan Dua Dan. Day27.rpy:565:6, day27.rpy:632:6 and day27.rpy:637:6 retain Kopral Dan without harmonizing the explicit source ranks. Day26.rpy:2463:6 retains 'Ikuti aku, Red 2.' and the source's unresolved callsign attribution. The retained question-mark label and native cues preserve Sam's introduction at day23.rpy:298:8 and named cue at day23.rpy:301:6, Lydia's anonymous radio cue at day24.rpy:1633:8, the unidentified surrender voice at day24.rpy:2007:8 and the unattributed voice at day20.rpy:757:8. The shared a cue at day26.rpy:381:6 and day26.rpy:5336:6 remains a source binding issue.",
+        "All 125 selector edge endpoints were accounted for in the closure. The carried native dialogue and narration bindings in the selector and mandatory regression sets matched the preceding cycle. This includes the mentor advice, Federation slogan, Arthur home motif, and Manfred and Angela callbacks. The six-row editorial coverage is limited to packet 001.",
+        "Read all five display mappings. Hunt outcomes kena and meleset are distinct and idiomatic. Verified both lookup values and the six native !t echo bindings against the source variables and shipped substitution handler. Checked all 41 frozen protected literals at the original positions, including the raw hunt assignments and comparisons. The three promo lines retain Dax, the Christmas theme, Patreon branding and the exclusivity claim for both referenced art placements.",
+        "Residual source and delivery evidence: day23.rpy:566:5 retains the name-and-rank claim. The hash-matched samdoor plan documents no legible plaque and unresolved keypad markings. The pinned native export contains the Player-to-Pemain lookup but supplies no activation artifact for the source input default and blank-input assignment at script.rpy:2156:44 and script.rpy:2162:20. Prefill, fallback, artwork, visual rendering, and all runtime behavior remain unrun."
+      ]
+    },
+    "receiptSHA256": "4124f5c761eb8adf5c9f5a3b3cb2cae6524caa5abd7601433dc6c03786617231",
+    "reviewedIds": [
+      "day24.rpy:879:6",
+      "day24.rpy:885:5",
+      "day26.rpy:1686:5",
+      "day26.rpy:4502:8",
+      "day26.rpy:4503:8",
+      "day29.rpy:1003:7"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "8e916cde62bb87c5860dbde8f130dfd518a34edc3e9f1c09434cb5b76cef2c47",
+        "reviewedRows": 6
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "6 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [
+    {
+      "id": "day26.rpy:4503:8",
+      "reason": "The preceding source at day26.rpy:4501:8 reads 'No separaremos'. The complementary assignments in the same radio exchange support reading it as 'Nos separaremos'. The Indonesian preserves that reading, with Manfred and Merah 2 attacking the bombers and Merah 3 and 4 intercepting their escorts."
+    }
+  ],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "c239a77472f925ce1921bb3aa2a75f4b10feae587862fb8c012d32b338df526c",
+      "candidateCorpusSHA256": "b7deb764aec6ba057b30b4ef0a47a3ee672281ec5c745d1b4f41a50495ee4f26",
+      "adjudicationSHA256": "f01f348c326e1de7f5622f3b8d020c2187c4f0493f04969629aacbc99d9837f4",
+      "coverage": {
+        "initialClosure": 2393
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "8965d0dc64613db5ea87dd28f5069e5d2d80bb03a19029a2407233cb4853cc0e",
+      "candidateCorpusSHA256": "4886b0e615c475f4a4a821ffff1889109ac86d7d46159092665a41ce0b0b5e83",
+      "adjudicationSHA256": "c86477cbc4869016ce1dc833c8af07521734bb1686a7ebedc66e8b436d4b797f",
+      "coverage": {
+        "corrected": 49,
+        "new": 248,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 298
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "fe1473d720a1d70150192de502a4ae2a2fd4912bf84e7070283225e131ee572d",
+      "candidateCorpusSHA256": "20d0d765165bac3d2b0250fd453644885ef097e2f34b68a05cb398310e66e551",
+      "adjudicationSHA256": "36225ad81aa31ea0265fb6b6c1da56106877f7e1815530a09bd7967a3bf62c32",
+      "coverage": {
+        "corrected": 18,
+        "new": 27,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 45
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "01e84c4dcb0ad0188547a1e2e784b427fb116cf0984be8afccf52733d957f56f",
+      "candidateCorpusSHA256": "34da9406d6c9e2d58ec14e074d6f2b97c0f9abeb80aa629dc0b7706335f88dfa",
+      "adjudicationSHA256": "310c21847228473bf2b40c40450504547bf3224c7bbd9f5b1046dfdfdeda4a3c",
+      "coverage": {
+        "corrected": 5,
+        "new": 1,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 6
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "Llenador de proteína is malformed. The neighboring preparations name both bars and jelly, so jatah protein keeps the food form open."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The optional branch explicitly names Dax while the surrounding nn label hides the identity. The source also switches to d at day8.rpy:213:22. The Indonesian follows these disclosures."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "This alternate branch separately names Dax before the formal introduction. The candidate retains the explicit name rather than moving the timing."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The lagoon scene explicitly says rifle, while day2.rpy:34:5 describes a small pistol. The source does not establish whether these are the same weapon. Senapan preserves the local wording."
+    },
+    "day12.rpy:932:6": {
+      "id": "day12.rpy:932:6",
+      "reason": "The interrupted source does not identify who should have acted or what should have happened. The candidate leaves both open."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "The source stops after en tu. The next action suggests a completion, but the written line never supplies it. The candidate preserves the interruption."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The song explanation says he runs until mad, then says the gods keep him sane at day16.rpy:1259:14. The candidate preserves both claims."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "Anoche conflicts with the explicit morning at day17.rpy:883:5. Semalam keeps the local source chronology."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "Who feels the tickling sensation remains open in the source. Rasanya geli leaves the experiencer unstated."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player says kubunuh here, as in the assigned first-person source. Day22.rpy:203:5 attributes the kill to Dax. The source conflict remains."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source ends after como si fuese, with no object for the comparison. The Indonesian leaves the simile unfinished."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The Angela-coded speaker addresses the callsign assigned to the same pilot at day26.rpy:1952:8 and day26.rpy:2226:6. Ikuti aku, Red 2. retains the exact occurrence-specific callsign and leaves the attribution unresolved."
+    },
+    "day27.rpy:565:6": {
+      "id": "day27.rpy:565:6",
+      "reason": "The source here and at day27.rpy:632:6 and day27.rpy:637:6 explicitly says cabo. Day 26 uses teniente and teniente segundo. The candidate preserves the progression without explaining it."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The speaker code is l, while Li is addressed immediately before at day27.rpy:1451:6 and by her own li code at day27.rpy:1507:7. S-saya siap preserves the first person without resolving the source attribution."
+    },
+    "day27.rpy:2215:9": {
+      "id": "day27.rpy:2215:9",
+      "reason": "Sin escuchar does not settle whether Dax failed to hear the request or failed to heed it. The candidate keeps the lack of response without assigning intent."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "Day 27 can show the encounter before the pair falls asleep at day27.rpy:2260:6 and day27.rpy:2261:6. Day 28's no pudimos hacerlo does not settle the route or moment it refers to. Nggak bisa preserves that scope."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "Both day29.rpy:593:6 and this line use speaker code d, but Sam searches his library immediately after the reply. The first-person text preserves the source without reassigning the speaker."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "The earlier practice already uses broom handles at day28.rpy:595:5–631:5. The source repeats the need for a stick here without explaining the continuity."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The preceding answer describes a newborn while the book identifies an early-stage fetus at day29.rpy:1436:6. The candidate preserves both descriptions."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard says Kaelius at day30.rpy:59:12 and Kealius here. Both pinned glossaries document the unreconciled variation. The candidate keeps the source spelling at each occurrence."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish Page Up and Page Down abbreviations are reversed against their described actions. Shipped 00keymap.rpy statically binds Page Up to rollback and Page Down to rollforward. The candidate matches those actions here and at screens.rpy:1050:17."
+    },
+    "day10.rpy:427:6": {
+      "id": "day10.rpy:427:6",
+      "reason": "The source reads no adoctrinan where context strongly supports nos adoctrinan. The candidate follows the affirmative indoctrination reading."
+    },
+    "day17.rpy:883:5": {
+      "id": "day17.rpy:883:5",
+      "reason": "Pagi tadi preserves the explicit Day 17 morning reference. Day 18 refers back to the encounter as last night, including day18.rpy:129:10."
+    },
+    "day22.rpy:203:5": {
+      "id": "day22.rpy:203:5",
+      "reason": "The narration explicitly credits Dax with the killing. The player-coded first person at day22.rpy:331:6 remains contradictory in the source."
+    },
+    "day23.rpy:579:6": {
+      "id": "day23.rpy:579:6",
+      "reason": "The required samdoor sidecar anchors day23.rpy:566:5, but that narration is absent from the closure packets immediately before this office dialogue. The source at day23.rpy:563–567 ties the stated name and rank to the door scene. Packet coverage cannot establish the localized line or legibility of the artwork."
+    },
+    "day24.rpy:1989:8": {
+      "id": "day24.rpy:1989:8",
+      "reason": "The first commander identifies herself with la líder. The same sof label is reused after a shot, with no confirmed identity for the surrendering voice. Day24.rpy:2002:8, day24.rpy:2003:5, day24.rpy:2007:8 and day24.rpy:2008:5 are absent from the frozen packets, leaving the interruption, shot, surrender and attribution in Indonesian outside this review."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The script explicitly calls Dan teniente here and teniente segundo at day26.rpy:959:6. Subsequent dialogue uses cabo. The Indonesian keeps the explicit local rank."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The source explicitly has teniente segundo here, alongside teniente at day26.rpy:897:6 and cabo in Day 27. Letnan Dua preserves this occurrence."
+    },
+    "day26.rpy:1714:7": {
+      "id": "day26.rpy:1714:7",
+      "reason": "Arthur responds in self-defense, but the source reads está pensando. The subjectless Cuma terpikir preserves the source irregularity without assigning the thought to another character."
+    },
+    "day26.rpy:5045:6": {
+      "id": "day26.rpy:5045:6",
+      "reason": "The named Arthur home callback is missing its three selector anchors from the packets: day26.rpy:4897:8 (escort back home), day26.rpy:5128:6 (could not take him home), and day26.rpy:5139:8 (order to return home). The source establishes the repetition but its Indonesian callback could not be covered."
+    },
+    "day26.rpy:5348:6": {
+      "id": "day26.rpy:5348:6",
+      "reason": "The source self-introduction day26.rpy:5336:6 and reply day26.rpy:5340:6 are missing from the packets, leaving the first localized Angela reveal between earlier Malaikat labels and subsequent Angela usage outside coverage."
+    },
+    "day26.rpy:6144:6": {
+      "id": "day26.rpy:6144:6",
+      "reason": "The paired hero claim about Manfred at day26.rpy:6134:6 and the earlier Federation slogan occurrence at day26.rpy:1266:7 are named selector anchors missing from the packets. The available day26.rpy:1875:7 slogan and this leadership claim cannot establish those localized callbacks."
+    },
+    "day27.rpy:338:6": {
+      "id": "day27.rpy:338:6",
+      "reason": "This source introduction spells the surname Lehman, while other scenes use Lehmann. The Indonesian retains the local source spelling."
+    },
+    "day27.rpy:1943:6": {
+      "id": "day27.rpy:1943:6",
+      "reason": "The mentor callback leading into this offer to train is missing from the packets. The selector anchors day26.rpy:699:6 and day27.rpy:1913:6 are absent, as is Keya's named line day26.rpy:708:6. The source shows Dax repeating his friend's advice about the weak uniting. The localized advice and attribution cannot be compared across the two scenes."
+    },
+    "day29.rpy:1658:7": {
+      "id": "day29.rpy:1658:7",
+      "reason": "Ese intento appears to be a typo for Eso intento in Antoine's response to the instruction. The current wording preserves the visibly ongoing attempt."
+    },
+    "day29.rpy:2383:8": {
+      "id": "day29.rpy:2383:8",
+      "reason": "Camada can mean litter or cohort. This is its only occurrence in the source scripts. The frozen decision reads it as littermates, and the scene does not independently establish how literal the kinship is. The first-person wording preserves the delayed reveal."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "Hace mucho que no fueran is grammatically incomplete. The exchange about the food cube supports reading it as a contrast with the player's usual Federation rations; the candidate preserves that reading."
+    },
+    "script.rpy:57:25": {
+      "id": "script.rpy:57:25",
+      "reason": "The proper Antoine label is bound to an. Antoine's introduction at day26.rpy:381:6 instead uses a, the Angel/Malaikat character also used for Angela. This source speaker-code inconsistency remains in the frozen native script and needs a source or binding decision."
+    },
+    "script.rpy:72:24": {
+      "id": "script.rpy:72:24",
+      "reason": "The source binds Angel/Malaikat to a. The same a code labels the separate Antoine introduction at day26.rpy:381:6, which carries through to the delivered native block. This is a source speaker-code issue, not a reason to rename Angela's label."
+    },
+    "script.rpy:2156:44": {
+      "id": "script.rpy:2156:44",
+      "reason": "Pemain is correctly authored and present in the native Player lookup. The original input call supplies literal Player and the shipped input consumer passes its default through. The frozen native layer supplies no activation hook for this literal, so the actual prefill is unverified for a packaged locale."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The original blank-input branch assigns literal Player directly. The frozen native string table alone cannot change Myname at this point. A locale-aware consumer or a pinned activation artifact is missing from this review's evidence."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish description for watch long repeats the short representation. The paired command names, the next long entry, and the original console help distinguish full from short. The candidate preserves that functional distinction."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The source explicitly says the name and rank are written on the door. The pinned samdoor plan documents unresolved tiny keypad markings and no legible plaque. Keep the narration; artwork legibility remains unresolved."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The script uses the same sof label for multiple units. After the shot it never establishes the identity of the new speaker; Satuan ke-9 and pemimpin mereka preserve that ambiguity."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "No separaremos is most plausibly a typo for Nos separaremos. The immediate assignment of Red 2 to Manfred and Red 3 and 4 to the fighters supports the positive split retained in Indonesian."
+    }
+  }
+}

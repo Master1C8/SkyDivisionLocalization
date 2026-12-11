@@ -29,7 +29,7 @@
   "tl/None/common.rpym:1074:9": "Ubah pengaturan perenderan",
   "tl/None/common.rpym:1078:9": "Pilih kontroler untuk dikalibrasi",
   "tl/None/common.rpym:1082:9": "Tidak ada kontroler yang tersedia",
-  "tl/None/common.rpym:1086:9": "Mengkalibrasi [Name] ([i]/[total])",
+  "tl/None/common.rpym:1086:9": "Kalibrasi [Name] sedang berlangsung ([i]/[total])",
   "tl/None/common.rpym:1090:9": "Tekan atau gerakkan '[control!s]' [kind].",
   "tl/None/common.rpym:1094:9": "Lewati (A)",
   "tl/None/common.rpym:1098:9": "Kembali (B)",
