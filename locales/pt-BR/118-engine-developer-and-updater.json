@@ -4,7 +4,7 @@
   "tl/None/common.rpym:654:9": "silenciar efeitos",
   "tl/None/common.rpym:658:9": "silenciar vozes",
   "tl/None/common.rpym:662:9": "silenciar tudo",
-  "tl/None/common.rpym:666:9": "Leitura da área de transferência ativada. Pressione 'Shift+C' para desativar.",
+  "tl/None/common.rpym:666:9": "Cópia de texto para a área de transferência ativada. Pressione 'Shift+C' para desativar.",
   "tl/None/common.rpym:670:9": "A leitura em voz alta vai dizer \"[renpy.display.tts.last]\". Pressione 'alt+shift+V' para desativar.",
   "tl/None/common.rpym:674:9": "Leitura em voz alta ativada. Pressione 'v' para desativar.",
   "tl/None/common.rpym:678:9": "Vazio.",

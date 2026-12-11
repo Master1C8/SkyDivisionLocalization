@@ -36,9 +36,9 @@
   "script.rpy:2240:6": "Vermelho 2, tem um na sua cola.",
   "script.rpy:2242:10": "Iniciando manobras evasivas.",
   "script.rpy:2244:6": "Preciso que você saia da frente.",
-  "script.rpy:2245:10": "Socorro, não consigo despistar!",
+  "script.rpy:2245:10": "Socorro, não consigo despistar quem tá na minha cola!",
   "script.rpy:2247:10": "Tá travando a mira em mim.",
-  "script.rpy:2249:10": "Lançando sinalizadores!",
+  "script.rpy:2249:10": "Lançando iscas térmicas!",
   "script.rpy:2250:6": "Está na minha mira.",
   "script.rpy:2251:6": "Vire à direita!",
   "script.rpy:2252:5": "Vermelho 2 virou bruscamente à direita, liberando sua linha de tiro.",
@@ -53,7 +53,7 @@
   "script.rpy:2273:10": "Merda... Me acertaram! Tô sangrando!",
   "script.rpy:2275:10": "Vermelho 3, dê cobertura ao Vermelho 4.",
   "script.rpy:2277:10": "Merda, travaram a mira em mim de novo!",
-  "script.rpy:2279:10": "Tô sem sinali-.",
+  "script.rpy:2279:10": "Tô sem is-.",
   "script.rpy:2281:10": "Vermelho 2 caiu...",
   "script.rpy:2283:10": "Senhor, estamos sofrendo muitas baixas. Precisamos recuar.",
   "script.rpy:2285:6": "Enquanto um de nós estiver no ar, isso ainda não acabou.",
@@ -64,5 +64,5 @@
   "script.rpy:2290:6": "Não vou deixar você escapar... kergha...",
   "script.rpy:2296:5": "Os alarmes começaram a soar quando uma nave inimiga travou a mira em você e lançou um míssil guiado.",
   "script.rpy:2297:6": "...",
-  "script.rpy:2298:5": "Você acionou as contramedidas do caça e o míssil inimigo saiu da sua trajetória."
+  "script.rpy:2298:5": "Você acionou as contramedidas do caça, e o míssil inimigo se desviou da trajetória da sua aeronave."
 }
