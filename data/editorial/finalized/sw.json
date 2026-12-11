@@ -1,0 +1,198 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "sw",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "850e93496e589fbc3fd820bda2f1bc0d0515bfc7f1b7e6f1e1001e877e73325b",
+  "initialCorpusSHA256": "b647851f49a44d1c6570e6797f7398b684903fa40083d93edbb69f4e7ba09bc2",
+  "candidateCorpusSHA256": "23be28318be68b9607cb8e01f74ac8106921b40d59e070e217a9db9fc2077690",
+  "displayMappingsSHA256": "2ebb741528af8f0a5000df4f2722c291c5a7331def058bac8d3a196dc8853c9c",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/sw.json",
+  "initialSemanticReportSHA256": "bf2f9cce5a25f96de46afa4096823e505e53bf02fc0606a1291d77eb6a4d0f37",
+  "nativeExportManifestSHA256": "31772f12210eb9ab44b32a8cd852b0000ebdcf0ff646a5e77cef66a3807fe4ee",
+  "cycle": 4,
+  "closureManifestSHA256": "d0c92515b3e43ed4b1c583f8aeabe1de05265d437ec55c04d76d2fda88c403d8",
+  "reviewer": {
+    "threadId": "01a26745-5bb8-7f72-9d84-945078992320",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "d0c92515b3e43ed4b1c583f8aeabe1de05265d437ec55c04d76d2fda88c403d8",
+      "corpusSHA256": "23be28318be68b9607cb8e01f74ac8106921b40d59e070e217a9db9fc2077690",
+      "reviewedRows": 4,
+      "outcome": "clean",
+      "regressions": [
+        "Fresh static check of all four complete rows against Latin American Spanish: lake-bottom visibility, destination just beyond the lagoon, repeated profanity, and the addressee's agency in taking the speaker to the other humans and torturing them to make them speak.",
+        "The four rows contain no placeholders or markup. The listed changes introduce no explicit gender or identity for any unnamed participant.",
+        "Five display mappings carry forward through output/display.json. The referenced display-mappings.json SHA-256 matches the carried receipt. Prior evidence applies to unchanged rows and resources.",
+        "Base-engine regression observation: the unchanged name-input patch carries forward its prior evidence. No fresh engine, runtime, build, or visual checks were run."
+      ]
+    },
+    "receiptSHA256": "52ffa695120a50ca962071d5336876e63742cb87bc4b0c26fa1e14d93c6b8eb4",
+    "reviewedIds": [
+      "day10.rpy:106:5",
+      "day18.rpy:380:6",
+      "day26.rpy:2480:6",
+      "day6.rpy:596:7"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "30afa1101e0aefb674e7afa2111d372aad8f3b75a3fbde84f3cff31e34253158",
+        "reviewedRows": 4
+      }
+    },
+    "displayReceiptSHA256": "1bef1f47bb3d92f3eec03854d7d16c0fc159634b277c365a4f1fdb98ade0aae9",
+    "checks": "4 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "d0664d6385911a6da30586748850eb4f2793e1f6dca27a44b1ce93bb73983770",
+      "candidateCorpusSHA256": "25dca116fc2188b25de6ee1911303afc7d501469b5ceff0abd71428469ba2631",
+      "adjudicationSHA256": "16720c3eba1b34d17d7c700edfae53b23ceaf386219f4f6324a8a5e35510c3b1",
+      "coverage": {
+        "initialClosure": 3549
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "a23b5ad3c7cdc1c0b7e1c7f0a9d4d642cead4e2eb87fb4bed5935fde4008f510",
+      "candidateCorpusSHA256": "56382036109a8a8d039b6449b6dc0b1654c09ce44152a770e1d063a8cd0b872a",
+      "adjudicationSHA256": "e3ab656f313405c4b17c592b91f059b019ec12705ae8bab36e3da5b01b367a3e",
+      "coverage": {
+        "corrected": 277,
+        "new": 264,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 543
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "20bd58c6b4555cd001d16126569953d8fae19a95c392af65004e55ce4e350d61",
+      "candidateCorpusSHA256": "e3b2bc4e2fe2185d4d256da34a1afe836eeb57e0bd606363c45649b0e078a079",
+      "adjudicationSHA256": "1779f7ebca159816f51223064428f15bedaebdea0179859e5afb634d5230e8b6",
+      "coverage": {
+        "corrected": 35,
+        "new": 12,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 47
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "d0c92515b3e43ed4b1c583f8aeabe1de05265d437ec55c04d76d2fda88c403d8",
+      "candidateCorpusSHA256": "23be28318be68b9607cb8e01f74ac8106921b40d59e070e217a9db9fc2077690",
+      "adjudicationSHA256": "d404d1e68372c0d5937788d29175cee9ef6ccb3e6977c6b93239fcf6b436f6af",
+      "coverage": {
+        "corrected": 4,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 4
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "Spanish su has no secure possessor in the standalone line. The candidate keeps both destinations and their main-menu location while leaving ownership implicit."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The script makes the warning lights sound and uses alarm audio. Keep the sensory inconsistency without naming bells or changing the lights to an invented alarm device."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "The protein-ration phrase is malformed. The candidate keeps the disparaged protein ration without selecting a physical form from the later soup-branch description."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second Spanish sentence lacks the missing argument comparing elapsed time and Federation rations. The candidate preserves the fragment and retains the explicitly stated enjoyment of the meal."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The Spanish construction after No pudiste evitar is malformed. The candidate preserves the explicitly stated movement at the buttock without assigning an intentional push."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The candidate retains the gods keeping Shexadu sane even though the preceding answer at day16.rpy:1254:14 says he went mad. Both source statements remain intact."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player claims the kill here, while day22.rpy:203:5 gives Dax the final blow. The candidate retains the first person and original speaker."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish stops after como si fuese with no comparison object. The candidate retains the cutoff and leaves the object unresolved."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The speaker code a is also assigned the Red 2 callsign in the flashback, yet the line addresses Red 2. Nifuate, Red 2. preserves the mandated exact form and avoids guessing a different speaker or addressee."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The source gives this line to Dax’s speaker code, but Sam immediately searches his own library and presents the book. The candidate preserves the first person and the supplied attribution."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The preceding dialogue identifies newborn humans, while this line reads the illustration as a healthy fetus and refers to prenatal nutrition. Both source stages are preserved."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard gives Kealius here and Kaelius at day30.rpy:59:12. The pinned Baba entry explicitly records both, so preserve both source spellings pending an authoritative decision."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish abbreviations are reversed relative to their descriptions. The bundled 00keymap.rpy statically binds Page Up to rollback and Page Down to rollforward, agreeing with the candidate labels. Runtime verification remains unrun."
+    },
+    "day13.rpy:262:13": {
+      "id": "day13.rpy:262:13",
+      "reason": "The original emits a standalone infinitive as narration immediately before the foraging call. The candidate preserves the fragment and its action."
+    },
+    "day14.rpy:882:6": {
+      "id": "day14.rpy:882:6",
+      "reason": "The source apposes Astratarus with the unit's commander, without establishing whether Astratarus is a name or title. Preserve the term and command role."
+    },
+    "day16.rpy:755:29": {
+      "id": "day16.rpy:755:29",
+      "reason": "The source locates the action ‘between his tongue,’ an incomplete anatomical construction. The candidate preserves the oral action and urgency without inventing a second surface."
+    },
+    "day26.rpy:1910:8": {
+      "id": "day26.rpy:1910:8",
+      "reason": "En la primera hora most directly modifies the fighters sent, as in the candidate. The wording can also be read as timing the losses. The surrounding account gives no separate dates for deployment and loss."
+    },
+    "day26.rpy:5036:7": {
+      "id": "day26.rpy:5036:7",
+      "reason": "Arthur breaks off after ‘I no longer...’ with no completion. Preserve the unfinished negative and the original speaker."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The source uses the Lydia speaker code l while Li’s sprite is present and Li continues the takeoff exercise. The candidate retains the spoken text and does not add a name. Attribution remains a source-script discrepancy."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The source has Dax remove the same helmet at day29.rpy:1725:5 and here with no re-donning between them. Keep both actions as written."
+    },
+    "day29.rpy:2354:5": {
+      "id": "day29.rpy:2354:5",
+      "reason": "Frutos secos can denote nuts as well as dried fruit. The dream gives no identification, and matunda makavu leaves the item unnamed."
+    },
+    "day5.rpy:509:6": {
+      "id": "day5.rpy:509:6",
+      "reason": "Son un piloto is malformed. The speaker code, reference to the player’s coordinates, and subsequent expectation of rescue support the first-person reading used here."
+    }
+  }
+}

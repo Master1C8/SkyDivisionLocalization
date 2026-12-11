@@ -1,0 +1,321 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "fa",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "fc6855124057b30b5fb287f0145c68e99461206de63eb5d8e9bb3c2245a82d57",
+  "initialCorpusSHA256": "fc13616f3d62b78b9f0b9004196237864e8d1c7f5ba0a49d5d092c8bf75f9f2e",
+  "candidateCorpusSHA256": "da255c948bf425c1582f9a35801c3384cc6dae94a7d2d2bf4ffbabc9f84b4e67",
+  "displayMappingsSHA256": "ac3ab6b21ed21ea819e4df3415a2342b23a7af328c8915d4b6438fc3f2e13ab5",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/fa.json",
+  "initialSemanticReportSHA256": "a2a89b36faae56b4b9e3a8c9448a18a38c0c202fc96d19aa80871d024b3bc6e1",
+  "nativeExportManifestSHA256": "9e488b03abc3fcb6159653f31308d14caf5967c5029241430151dbb84c4618e5",
+  "cycle": 4,
+  "closureManifestSHA256": "9170fb5328d0e4388f03a3601a23dbb081f45297b92f2307f13591aafe4ceb39",
+  "reviewer": {
+    "threadId": "01a26744-7bb3-7a82-a8b4-03576161aaaf",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "9170fb5328d0e4388f03a3601a23dbb081f45297b92f2307f13591aafe4ceb39",
+      "corpusSHA256": "da255c948bf425c1582f9a35801c3384cc6dae94a7d2d2bf4ffbabc9f84b4e67",
+      "reviewedRows": 4,
+      "outcome": "clean",
+      "regressions": [
+        "Reviewed all four listed rows against Latin American Spanish, including the regrouping destination and dependent room exit, the flatness question, and both sentences of the final narration. Speaker attribution and neutral references are preserved. No placeholder or markup changes occur in the packet.",
+        "Five display mappings carry forward from display.json. The recorded display SHA-256 matches the pinned mappings file.",
+        "Prior name-input patch evidence carries forward for the unchanged patch. Base-engine behavior was not retested. Runtime and visual checks were not run."
+      ]
+    },
+    "receiptSHA256": "c6d5c96d13b6fe04b9a821ccb139db049ab921cb4fa587465a653eafca8a9efa",
+    "reviewedIds": [
+      "day24.rpy:1794:6",
+      "day24.rpy:1797:5",
+      "day29.rpy:1361:6",
+      "day29.rpy:2036:13"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "3ed3faa37d7ceaaa815dea36f290c2caf5fef4a722eae0f6b81afdd53bb8a450",
+        "reviewedRows": 4
+      }
+    },
+    "displayReceiptSHA256": "ec0726ec9db9493a97514e642f335f7d86a403161d4d33d05081415d670b73b1",
+    "checks": "4 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "6cf1caf4e22302b22fd1aea6e255d5162914e8c8b95a63e8f6dfc062a352b7d4",
+      "candidateCorpusSHA256": "e93abcadbfd393277638294988c338664acd46f370a881307267d689292c85b4",
+      "adjudicationSHA256": "bcd9e59f72b7e3e723bbade0bc44aa17cba9c41550e1d42253427e4c4fda0697",
+      "coverage": {
+        "initialClosure": 5321
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "c96d7cb49f9faa07262c227d6b89226627fd86c953b3598eeb4df0858077fffd",
+      "candidateCorpusSHA256": "a595d39d3540d05458e80c0eebdb88967dc22df97fe4a3b780d1f9fe829b0c06",
+      "adjudicationSHA256": "f54a62d9d1981c607cce66115e95b8e721bf28886258274ade5f71b8ea313aaf",
+      "coverage": {
+        "corrected": 199,
+        "new": 233,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 433
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "e45037d50364dd2dee4e4610f4bf06c0b6fac4c4fbafd21d12d13dbf3bc2b011",
+      "candidateCorpusSHA256": "16a110c155f2e0f852549d5a885ace543da3fee19c110a3df05c7f66deabcf2a",
+      "adjudicationSHA256": "5d2b3a83612b0661d307c745ee5f16dd33f3321ae6ff41a4383aada02cb1492f",
+      "coverage": {
+        "corrected": 47,
+        "new": 33,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 80
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "9170fb5328d0e4388f03a3601a23dbb081f45297b92f2307f13591aafe4ceb39",
+      "candidateCorpusSHA256": "da255c948bf425c1582f9a35801c3384cc6dae94a7d2d2bf4ffbabc9f84b4e67",
+      "adjudicationSHA256": "c2f4516aa102dc5f6ec5d6a332dcacbf5f42941257b8fca37ad1a6e54caad74a",
+      "coverage": {
+        "corrected": 3,
+        "new": 1,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 4
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2150:11": {
+      "id": "script.rpy:2150:11",
+      "reason": "The printed «Solo para en patreon» mixes two prepositions. The linked promo copy supports platform exclusivity while leaving paid patron eligibility unsettled."
+    },
+    "script.rpy:2489:23": {
+      "id": "script.rpy:2489:23",
+      "reason": "«Humano» can attach to «infierno» or address the protagonist. The repeated Persian preserves the same supported vocative reading as script.rpy:2402:15."
+    },
+    "day3.rpy:126:17": {
+      "id": "day3.rpy:126:17",
+      "reason": "The source appears to make a fire here and lights it in the next row. Arranging the wood before explicitly lighting it fits the sequence."
+    },
+    "day9.rpy:66:5": {
+      "id": "day9.rpy:66:5",
+      "reason": "The narration names the shooter as the enemy pilot before the protagonist asks who fired at day9.rpy:78:6 and turns at day9.rpy:81:5. Preserve this source discrepancy in what the narrator and protagonist know."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second source sentence lacks its main event and only points to a long interval and a contrast with Federation rations. The scene has prior island meals, so an explicit claim of eating nothing but rations is unwarranted. Preserve the fragment."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "«Guías» can be guidelines or the Federation's guide sisters. The immediately preceding objection cites rules and supports guidelines, while the scene does not settle the alternate referent."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "The source ends in the dangling possessive «en tu». The next action supplies the implied destination, but it should remain unspoken here. The edited line leaves that slot open."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "In the Shexadu verse the voice alternates direct address and third-person narration. The source switches from sus camaradas to para ti. The neutral اون همرزم‌ها safely leaves the possessor open."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The source says the rider went mad here and that the gods kept him sane at day16.rpy:1259:14. Both claims remain visible and their sequence is unresolved."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The plural «son» is explicit, but the exchange has no explicit plural antecedent. Preserve the plural without mentioning eggs before the later nest."
+    },
+    "day18.rpy:626:6": {
+      "id": "day18.rpy:626:6",
+      "reason": "Both original occurrences spell the mineral Mythirl, including day21.rpy:633:6. The intended spelling or pronunciation is unconfirmed, so retaining the attested order is appropriate."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "The malformed modal «no puede que sea» leaves certainty unresolved. The earlier admission that he does not understand dreams supports the tentative reading."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player’s speaker code claims the kill in first person, although the narration at day22.rpy:203:5 attributes it to Dax. The source does not reconcile these accounts. Retain the speaker and first person."
+    },
+    "day26.rpy:797:5": {
+      "id": "day26.rpy:797:5",
+      "reason": "The source narrator gives an approximate couple of minutes, while Dax says almost four minutes at day26.rpy:810:6. Preserve the approximate narration and the explicit estimate."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The assignment says «unidad carmesí», distinct in wording from «Escuadrón Escarlata». The candidate uses a separate unit label rather than silently merging them. Their exact institutional relationship is unclear."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The narration ends with the incomplete comparison «como si fuese». The next scene statement gives no missing comparison. The frozen line retains the explosions and shaking without inventing the image."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The simulator assigns Angel as Red 2 and the player as Red 3, but Angel's own speaker code addresses Red 2 here. The candidate preserves the explicit callsign and original speaker."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "Li is operating the simulator and the original scene displays Li, but both original and native statements use Lydia's «l» label. The candidate keeps the readiness line neutral. The conflicting speaker binding remains a source issue."
+    },
+    "day29.rpy:80:6": {
+      "id": "day29.rpy:80:6",
+      "reason": "Lydia says she will count to five, then starts at five and counts downward through day29.rpy:105:6. Both the promise and the actual countdown are retained."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original uses the Dax code again here, but the next narration names Sam as the person who picks the book. The candidate stays neutral and retains the original binding."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The proximity of recién nacido and feto is deliberate source evidence. The book's description correctly remains جنین in this line."
+    },
+    "day30.rpy:59:12": {
+      "id": "day30.rpy:59:12",
+      "reason": "The guard calls the father Kaelius here and Kealius at day30.rpy:221:12. The glossary retains both spellings and the Persian distinguishes them."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish key labels for Page Up and Page Down are transposed relative to their help text. The installed Ren'Py keymap establishes Page Up for rollback and Page Down for rollforward. The candidate follows those actual key bindings here and at screens.rpy:1050:17."
+    },
+    "day10.rpy:427:6": {
+      "id": "day10.rpy:427:6",
+      "reason": "The printed «no adoctrinan» appears to omit the s of «nos». The surrounding account of indoctrination supports the candidate's affirmative reading."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source syntax is defective, but the preceding line identifies contact with Dax's buttock. The candidate keeps external contact without resolving it into penetration."
+    },
+    "day18.rpy:58:6": {
+      "id": "day18.rpy:58:6",
+      "reason": "The source lo can pick up the unknown presence or the remembered material. The attached Persian pronoun keeps the referent open."
+    },
+    "day19.rpy:919:6": {
+      "id": "day19.rpy:919:6",
+      "reason": "The anchor’s consequent, day19.rpy:922:6, and qualification, day19.rpy:925:6, are absent from the numbered packets. Direct inspection of the original and native statements confirms their order and the natural assembled meaning: «نمی‌ترسم. تا وقتی کنارمی، نه.» These two context rows are outside packet coverage."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "The Spanish has a missing noun after «tus». Dax is teaching a partnered dance, positions the player at his waist and takes the player's shoulders, so the candidate's reconstruction as hands is supported by context."
+    },
+    "day21.rpy:633:6": {
+      "id": "day21.rpy:633:6",
+      "reason": "This second source occurrence confirms the spelling Mythirl and the candidate repeats the attested-order transliteration from day18.rpy:626:6. The intended pronunciation remains unknown."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The original narration explicitly states both name and rank. The pinned samdoor asset record has no legible plaque and describes unresolved keypad markings. The text remains faithful and the artwork was not visually rechecked."
+    },
+    "day24.rpy:646:6": {
+      "id": "day24.rpy:646:6",
+      "reason": "The consequent at day24.rpy:647:6 is absent from all numbered packets. Direct inspection of the adjacent native lines confirms the conditional joins with «حتی مغز استخونش رو هم می‌خوان.» That consequent remains outside packet coverage."
+    },
+    "day26.rpy:381:6": {
+      "id": "day26.rpy:381:6",
+      "reason": "The line identifies Antoine, but the original and native «a» speaker resolves to Angel. Preserve the source wording and report the mismatched speaker binding."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The public assignment explicitly says «teniente Dan», which conflicts with the alias usually styled «cabo Dan». There is no promotion or correction stated in the exchange. The candidate appropriately preserves the spoken lieutenant rank."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "The source now explicitly says «teniente segundo Dan». Preserve second lieutenant even though day26.rpy:897:6 uses lieutenant and the alias elsewhere uses corporal. The text does not reconcile the titles."
+    },
+    "day26.rpy:3791:6": {
+      "id": "day26.rpy:3791:6",
+      "reason": "The frozen speaker code is «a», but the adjacent source displays Arthur's radio sprite. «کجان؟» preserves the question without assigning a name. The script does not settle the conflicting cue."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The source quantity «más de cientos» is malformed and gives no usable numerical threshold. The candidate preserves the claim of hundreds without inventing a number."
+    },
+    "day26.rpy:5848:5": {
+      "id": "day26.rpy:5848:5",
+      "reason": "«Solo pueden ser concebidos» leaves possibility versus institutional permission unstated. The government-issue contraception supplies policy context, but the candidate appropriately keeps the same modal without inventing a biological explanation."
+    },
+    "day27.rpy:404:5": {
+      "id": "day27.rpy:404:5",
+      "reason": "The source names Lydia here in narration and binds «l» to Lydia for her earlier dialogue. That source label reveals the name before an explicit spoken introduction. Keep the source reveal timing and preserve anonymity in the earlier anonymous cues."
+    },
+    "day29.rpy:352:6": {
+      "id": "day29.rpy:352:6",
+      "reason": "The source says masculine «señor» to Lydia after addressing her formally. The reason for that form is unclear and does not change Lydia's established identity."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "The original assigns this hesitation to the Dax code, but Dax is training recruits while Sam searches the library. The Persian remains a neutral hesitation."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "Dax removes the helmet at day29.rpy:1725:5 and again here. Neither the intervening dialogue nor the scene transition shows him putting it back on. Both actions are explicit in the source."
+    },
+    "day3.rpy:139:17": {
+      "id": "day3.rpy:139:17",
+      "reason": "The preceding row day3.rpy:138:17 is absent from the numbered packets. The original scene and frozen native line both establish that a curved piece of bark serves as a bowl. That setup row is outside packet coverage."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard calls Dax's father Kaelius at day30.rpy:59:12 and Kealius here. The source glossary records the spelling variation. Preserve the distinct renderings without treating them as two people."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source narrator prints Dax here before the spoken introduction at day9.rpy:393:6. The Persian narration preserves anonymity. Source statements day8.rpy:157:6 and day8.rpy:213:22 still use the protected «d» speaker code, which resolves to Dax in the native text. This leaves an early speaker-label reveal at those sites."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "The repeated reveal line matches day8.rpy:204:21 and deliberately avoids premature naming in narration. Original «d» statements in the alternate branch still inherit the Dax label."
+    },
+    "script.rpy:72:24": {
+      "id": "script.rpy:72:24",
+      "reason": "The global «a» label is Angel and correctly remains the nickname. The same source binding also labels Antoine's introduction at day26.rpy:381:6 as Angel. A global relabel would create a false attribution across Angel's scenes."
+    },
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The preceding developer introduction does not establish an explicit owner for the accounts referred to with «su». Persian «ـش» leaves the antecedent implicit."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "The shared activation recipe binds the prompt, default name and fallback to the active string table. In the original statement order the blank-name fallback comes after the two early player-name echoes, so blank text can reach those echoes. The candidate preserves the statement order and the [Myname] slots."
+    },
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "The unpunctuated «infierno humano» can mean ‘human hell’ or use ‘human’ to address the protagonist. The surrounding confrontational exchange supports a vocative. The repeated site at script.rpy:2489:23 needs the same interpretation."
+    },
+    "tl/None/common.rpym:530:9": {
+      "id": "tl/None/common.rpym:530:9",
+      "reason": "The Spanish visible source says «salva» but the original consumer key is «skip unseen text». The Persian follows the skip function and correctly avoids implying that the system saves anything."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish descriptions of both watch short and watch long say «corta». The native console help distinguishes shortened from full representations. The Persian keeps the literal commands and describes their actual distinct functions."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The base line ends at realizando movimientos; the next line is dialogue about the dance. There are no continuation words qualifying those movements. The frozen text keeps coordinated movement without supplying a specific action."
+    },
+    "script.rpy:2442:21": {
+      "id": "script.rpy:2442:21",
+      "reason": "The singular lo has no explicit new antecedent after the pocket-emptying command. The proposed wording keeps the object implicit."
+    }
+  }
+}
