@@ -1,10 +1,10 @@
 {
-  "tl/None/common.rpym:646:9": "עוצמת הקולות",
+  "tl/None/common.rpym:646:9": "עוצמת הדיבוב",
   "tl/None/common.rpym:650:9": "השתקת המוזיקה",
   "tl/None/common.rpym:654:9": "השתקת האפקטים",
-  "tl/None/common.rpym:658:9": "השתקת הקולות",
+  "tl/None/common.rpym:658:9": "השתקת הדיבוב",
   "tl/None/common.rpym:662:9": "השתקת כל הצלילים",
-  "tl/None/common.rpym:666:9": "הקראת הלוח הופעלה. לכיבוי לחצו על 'Shift+C'.",
+  "tl/None/common.rpym:666:9": "העתקת טקסט ההקראה ללוח הופעלה. לכיבוי לחצו על 'Shift+C'.",
   "tl/None/common.rpym:670:9": "ההקראה האוטומטית תקריא את \"[renpy.display.tts.last]\". לכיבוי לחצו על 'alt+shift+V'.",
   "tl/None/common.rpym:674:9": "ההקראה האוטומטית הופעלה. לכיבוי לחצו על 'v'.",
   "tl/None/common.rpym:678:9": "ריק.",

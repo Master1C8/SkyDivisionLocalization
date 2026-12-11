@@ -1,0 +1,350 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "fil",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "f530d9eb983d8a64f80f03e835d120d0e2c243b697a76b8f8693125ed8ec3491",
+  "initialCorpusSHA256": "c67e19a6643e13c4007486acfbc5119451c445585418af937262ee5bc78c2278",
+  "candidateCorpusSHA256": "1711b2d245340a7b72d7ca6ae0b391e61a454ed83c707060e989cdcb6368bffd",
+  "displayMappingsSHA256": "8d47cb38eca30ee39f90fa8c2a1ab26e322d00ffbec2eb132a4a29dfb9de03f5",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/fil.json",
+  "initialSemanticReportSHA256": "afb5c8ce9b9f926d6d9549393079d0ac58f2f0391f05ea4d6d1f033907acdeb7",
+  "nativeExportManifestSHA256": "9ef1ddf476ff83dc7ca12a7e11a6a6ec20245f9076c0e7470c7f4e7925199eea",
+  "cycle": 5,
+  "closureManifestSHA256": "9c08b6e56b7734f846bc66aa0509c40e3679fdea96ebf5cade73b2836ad06afe",
+  "reviewer": {
+    "threadId": "01a26746-e65c-7163-9a91-9c1d1652576d",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "9c08b6e56b7734f846bc66aa0509c40e3679fdea96ebf5cade73b2836ad06afe",
+      "corpusSHA256": "1711b2d245340a7b72d7ca6ae0b391e61a454ed83c707060e989cdcb6368bffd",
+      "reviewedRows": 1,
+      "outcome": "clean",
+      "regressions": {
+        "affectedText": "day27.rpy:1451:6 preserves Li as the person who goes first, uses the pinned term nagsasanay na piloto as a direct form of address, and adds no gender or identity disclosure. Stable ID, dialogue kind, speaker m, and the absence of placeholders or markup were checked. No listed dependent row was invalidated.",
+        "displayMappings": "Five mapping checks carried forward from display.json. Its recorded display SHA-256 matches the cycle-05 mapping file.",
+        "nameInput": "Prior regression evidence carried forward for the unchanged name-input patch.",
+        "priorCoverage": "Unchanged rows and resources retain their prior receipts.",
+        "baseEngineRuntime": "Unrun for this CLI text-only review. The delta establishes no new base-engine behavior.",
+        "visual": "Unrun for this CLI text-only review."
+      }
+    },
+    "receiptSHA256": "415b7bb8b7cce0be0c76ff2059054361c1ff3ef653b11fe1a560b28ac1c6a351",
+    "reviewedIds": [
+      "day27.rpy:1451:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "f06c5c386e5b4cd11da770c237d7b5f8cafd2f47545c1c143d1f574cb8407037",
+        "reviewedRows": 1
+      }
+    },
+    "displayReceiptSHA256": "fd6d5ea089e234956fb8f486a9fbc911e63d5276227e9c2d0ca2e5fda7a6bc82",
+    "checks": "1 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "46771538066907bf039ae20b1cdb87de0b5edd1f1376f0724dad5ae7c7ba527d",
+      "candidateCorpusSHA256": "0eb484be1875e1109d010894a1fd31b45a5beced218e1246ab00a0699944abfa",
+      "adjudicationSHA256": "f1c0891d7325a9758ee83707fc4878d489c7bb38895a8fa256e1ac7c0923e68d",
+      "coverage": {
+        "initialClosure": 4199
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "34055427d65c75da4e08fcda6ca94e3c85d6c6c2acbf73c79c57f964b138e26e",
+      "candidateCorpusSHA256": "828fb2825f4d2b25702737029bd27392a0f594324ca2198326e3ae1efd37f13c",
+      "adjudicationSHA256": "7b84c78324133e2e68f1cbfdbdd1275eaec21a7eeaa5882fc2f8fe88c860aa9d",
+      "coverage": {
+        "corrected": 348,
+        "new": 369,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 718
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "0eaf42da902768a1dced33268afeb377edd7faededc4ec06c7fcf522cf980ffc",
+      "candidateCorpusSHA256": "96f49ae50604c917b148875337d5cc3516e7bbd2274faf76f793f94f5ad851d8",
+      "adjudicationSHA256": "6ac5ff7efbce4060c770f5b62260a38311dd59cbcaf36ba2dd2010b1f8cadfdd",
+      "coverage": {
+        "corrected": 39,
+        "new": 14,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 54
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "e4cb7c3c404c277ac3db49f94981968d93a9078a346694ab02523fa82f69a1ee",
+      "candidateCorpusSHA256": "1b275d91dabb66bd0c45748c37975b3223b98c3139934ed692cdfab546e1c165",
+      "adjudicationSHA256": "efc6b3e02ca645cbf3ee94e9794bd1600754e56a729c9212d33615f80d5338c9",
+      "coverage": {
+        "corrected": 2,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 2
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "9c08b6e56b7734f846bc66aa0509c40e3679fdea96ebf5cade73b2836ad06afe",
+      "candidateCorpusSHA256": "1711b2d245340a7b72d7ca6ae0b391e61a454ed83c707060e989cdcb6368bffd",
+      "adjudicationSHA256": "184fe1b755dc4292ea8fbc19c5dedccd74f0e06af02252c0948620382cd9d216",
+      "coverage": {
+        "corrected": 1,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 1
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The source abruptly uses su after Marius speaks in the first person. Niya preserves the uncertain ownership of the Twitter and Fiverr links rather than assigning them to Marius or the new project."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "The malformed Spanish las malditas llenador de proteína does not identify a particular ration. Line 119 describes several ration types. Keep the phrase generic."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The explicit early Dax narration is already present in the original. The later formal introduction at day9.rpy:393:6 does not authorize masking it."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "This alternate stop branch explicitly uses Dax in the original narration, repeating day8.rpy:204:21. Preserve both early uses."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "The source itself uses d in the continue branch but nn elsewhere before the formal Daxher introduction. Keep the source speaker code and the early disclosure as an authored inconsistency."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "‘Hace mucho que no fueran las raciones’ is malformed, and earlier optional island meals make a claim of no other food unsafe. The frozen ellipsis preserves the gap without imposing a fixed timeline."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The Spanish clause is grammatically broken after evitar and does not make the motion fully clear. Nalga supports the buttock reading. Do not infer a more specific act from this wording alone."
+    },
+    "day12.rpy:769:14": {
+      "id": "day12.rpy:769:14",
+      "reason": "The source says the emperor was silent during the ceremony, then says what happened when he spoke without locating that speech in time. The localized wording leaves that timing open."
+    },
+    "day16.rpy:768:30": {
+      "id": "day16.rpy:768:30",
+      "reason": "Spanish ends at the possessive tu. The missing noun cannot be established as intended wording. Retain the cutoff while making the possessive clear."
+    },
+    "day16.rpy:1259:14": {
+      "id": "day16.rpy:1259:14",
+      "reason": "The preceding stanza says he ran until he went mad, while this stanza has the gods keep him sane. The source does not settle the sequence or reconcile these statements. Preserve both."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player says ‘the lizard I killed.’ At day22.rpy:203:5, Dax delivers the finishing blow to the animal in this encounter. The line does not settle whether the player is referring to a separate lizard. Preserve the first person and the speculative cría relationship."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "The original calls the earlier assignment unidad carmesí and Manfred later names escuadrón escarlata at 1180:8. The intervening sequence does not disambiguate official names. Retain Yunit Karmesin and Eskuwadrong Eskarlata distinctly."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source ends at ‘como si fuese’ with no completion. The localized ellipsis preserves the truncation, and the text retains explicit explosive ammunition."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The original selects code a while the line explicitly addresses rojo dos, associated with a elsewhere in the flashback. The pinned occurrence-level decision requires literal Red 2 even though the prior text, glossary default and part of the source-uncertainty description say Pula 2. The frozen text satisfies the occurrence-level decision."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The player's estimate of hundreds is followed immediately by Manfred's exact 191. Keep both source-authored numbers without reconciling them."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The frozen source uses l even though the following narration names Li and the surrounding answers use li. The candidate leaves the source attribution as supplied. Do not infer that Lydia answers for Li."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The Spanish trails off after realizando movimientos. The source gives no further description in this row, and the frozen text leaves that open."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original assigns 593:6 and 596:6 to d even though Dax is training the recruits and Sam turns to the shelves at 598:5. Preserve the frozen speaker bindings and leave this source discrepancy explicit."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The source first points to the image as a newborn and then reads that it is a fetus at 1436:6. Keep the original sequence and do not normalize the two descriptions."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same original guard uses Kaelius at 59:12 and Kealius here in one sequence. The canon records both. The candidate correctly preserves both source spellings."
+    },
+    "day30.rpy:1250:6": {
+      "id": "day30.rpy:1250:6",
+      "reason": "John is listed here and at day30.rpy:1214:6. The original does not establish whether the two credits name the same supporter. Keep both occurrences."
+    },
+    "day30.rpy:1278:6": {
+      "id": "day30.rpy:1278:6",
+      "reason": "Z3R0H here uses a zero, whereas day30.rpy:1265:6 has Z3ROH with a letter O. The original gives no basis to merge them. Both exact credit spellings are preserved."
+    },
+    "day11.rpy:189:17": {
+      "id": "day11.rpy:189:17",
+      "reason": "The Spanish choice itself pairs licking one's own hands with the label Blowjob. The candidate preserves both parts. Keep the branch-label discrepancy visible rather than aligning the choice to a guessed action."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The original explicitly calls the weapon a rifle here. Retain this source-specific designation while separately checking the small-pistol/rifle continuity at day2.rpy:34:5 and day23.rpy:147:5."
+    },
+    "day17.rpy:255:17": {
+      "id": "day17.rpy:255:17",
+      "reason": "The source menu explicitly says one finger, while the action and subsequent remark at 259:21 and 275:22 use the plural. Keep each occurrence's own number."
+    },
+    "day17.rpy:259:21": {
+      "id": "day17.rpy:259:21",
+      "reason": "The source alternates singular and plural in this branch and does not establish one count to use everywhere."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The recorded Day 17 morning anchor is day17.rpy:883:5, while this Day 18 branch and its companions at day18.rpy:109:6 and day18.rpy:195:6 explicitly say anoche. The wording keeps kagabi."
+    },
+    "day19.rpy:1410:5": {
+      "id": "day19.rpy:1410:5",
+      "reason": "The source is missing a noun after tus. The following source action has Dax holding the player's shoulders as they dance. Hands at Dax's waist is the contextual reading, but the noun is absent in this line."
+    },
+    "day2.rpy:34:5": {
+      "id": "day2.rpy:34:5",
+      "reason": "The original describes the recovered weapon as a small pistol here. Later narration calls the weapon a rifle, including day23.rpy:147:5. Preserve the individual source designation, since continuity is unresolved."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The original explicitly says riple here and calls the recovered weapon a small pistol at day2.rpy:34:5. No change in weapon identity is established within those source lines, so retain each source label and leave continuity open."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The original narration says both name and rank are written on the door. The pinned asset plan identifies samdoor.png and records no legible plaque and unresolved tiny keypad markings. Preserve the narration; art readability and in-game display remain unverified."
+    },
+    "day24.rpy:1989:8": {
+      "id": "day24.rpy:1989:8",
+      "reason": "The article la and both glossaries identify the initial Ninth Squadron speaker as a woman. The pinned Filipino role title has no grammatical gender. Preserve the identity of the initial voice in context without inferring that the later voice is hers."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The final announcement shares the generic sof speaker code but follows a gunshot and the source reports that the commander was shot. Neither that code nor the dialogue identifies the final speaker. The candidate keeps it neutral."
+    },
+    "day26.rpy:772:5": {
+      "id": "day26.rpy:772:5",
+      "reason": "The selector’s listed edges are covered. The adjoining source-only line day26.rpy:781:5 is absent from the numbered packets and specifically names the first arrivals, with the duplicated phrase ‘el artillero, el artillero Shin’. It was inspected as original scene context. The candidate for that missing ID was outside the packet coverage and needs a paired check before closing the wording of that roster."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source speaks of Teniente Dan at 897:6 and teniente segundo Dan at 959:6. Both rank forms are explicit and retained; do not normalize the first to the second or to the corporal cover title used later."
+    },
+    "day26.rpy:1952:8": {
+      "id": "day26.rpy:1952:8",
+      "reason": "Source la líder is feminine and the flashback assigns Pula 2 to Angela. The radio line retains the call sign and does not unmask it prematurely."
+    },
+    "day26.rpy:6020:5": {
+      "id": "day26.rpy:6020:5",
+      "reason": "The source says cabina de tu casa. Flight context and the emergency instrument panel support the obvious caza reading, which the candidate retains."
+    },
+    "day27.rpy:338:6": {
+      "id": "day27.rpy:338:6",
+      "reason": "The spoken Spanish spelling is Lehman here. The pinned Sam entry uses Lehmann and the candidate retains the full explicit rank and canonical name."
+    },
+    "day27.rpy:404:5": {
+      "id": "day27.rpy:404:5",
+      "reason": "The line is explicit narration naming Lydia. Earlier dialogue preserves the rank/address and leaves her name unspoken, as in the source."
+    },
+    "day27.rpy:1501:5": {
+      "id": "day27.rpy:1501:5",
+      "reason": "The Spanish ‘tiro de la del timon’ has a missing noun. The context is a simulator takeoff. ‘Kontrol’ is suitably broad for the implied flight control."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "Day 28 says that they could not do it the previous night. Day 27 has intimate branches at 2091:9 and 2200:9. All three anchors are present. Keep the source's branch-dependent or inconsistent callback open."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The source describes removing Dax's helmet at both 1725:5 and 1756:5. Both exact anchors are covered. The text does not establish when he put it on again, and both removals have been retained."
+    },
+    "day29.rpy:2080:17": {
+      "id": "day29.rpy:2080:17",
+      "reason": "The source labels this paired menu as ‘give to Dax’ versus ‘receive from Dax’ without naming an object. The Filipino choices preserve the direction and the deliberate euphemism."
+    },
+    "day29.rpy:2177:17": {
+      "id": "day29.rpy:2177:17",
+      "reason": "The paired menu is elliptical in the source. The following dialogue identifies the direction of the action without needing to add explicit content to the choice label."
+    },
+    "day29.rpy:2424:8": {
+      "id": "day29.rpy:2424:8",
+      "reason": "The original keeps ella in the third person directly after Dax addresses Lola while the script still uses dom. The surrounding memory does not warrant replacing the pronoun with a named referent."
+    },
+    "day6.rpy:205:18": {
+      "id": "day6.rpy:205:18",
+      "reason": "The original deliberately contrasts the Kergha word Ophus with the player's ofuz. Both forms, as well as Gharos and garros in the parallel branch, are preserved."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The source switches to the named d speaker before the Day 9 introduction. Preserve the source-authored label at this exact occurrence."
+    },
+    "day9.rpy:392:7": {
+      "id": "day9.rpy:392:7",
+      "reason": "The `nn` label starts Dax before `d` gives Daxher and then the preferred Dax at 398:6. All three source-authored steps are present. Retain them alongside the recorded early Day 8 disclosures."
+    },
+    "screens.rpy:684:38": {
+      "id": "screens.rpy:684:38",
+      "reason": "R is the visible initial of rápida in the original quick-page marker. The button still targets FilePage(\"quick\") and preserves the {#quick_page} marker. A switch to the English initial Q would be a UI convention decision, not a change to the protected route."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The original Spanish short label Av. pág. commonly denotes Page Down, but this row describes rollback and the game's bundled 00keymap.rpy binds rollback to Page Up. The candidate matches the actual binding."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The original Re. pág. commonly denotes Page Up, but this row describes roll-forward and the bundled 00keymap.rpy binds it to Page Down. The candidate matches the actual binding."
+    },
+    "script.rpy:2162:20": {
+      "id": "script.rpy:2162:20",
+      "reason": "Input default and empty-input fallback share the exact `Player` lookup and emit `Manlalaro`. The original speaks two [Myname] lines before applying the empty-input fallback. That ordering is a source behavior, retained here."
+    },
+    "script.rpy:2343:6": {
+      "id": "script.rpy:2343:6",
+      "reason": "The protagonist audibly names Angela here in the source. Keep that source disclosure distinct from the unidentified prologue Red 2 and from the later flashback introduction."
+    },
+    "tl/None/common.rpym:666:9": {
+      "id": "tl/None/common.rpym:666:9",
+      "reason": "Bundled 00keymap.rpy binds clipboard voicing to Shift+C, also accepting Alt+Shift+C. Shift+C is the correct English-keyboard caption."
+    },
+    "tl/None/common.rpym:706:9": {
+      "id": "tl/None/common.rpym:706:9",
+      "reason": "The bundled engine binds Shift+O to the console. The candidate uses the actual key combination and preserves the rest of the label."
+    },
+    "tl/None/common.rpym:842:9": {
+      "id": "tl/None/common.rpym:842:9",
+      "reason": "The engine lookup is `q` for the quick-save page and the Spanish display is `r` from rápido. The candidate retains the screenshot-free label decision shared with the `R` quick-page button. The control route remains quick."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish fallback incorrectly describes both watch short and watch long as abbreviated. The actual console help distinguishes abbreviated from as-is representation. The candidate preserves the command tokens and correctly restores that distinction."
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "he",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "5bb9adad78a345638a850e57d014523a5076eda7819aada5b2a293d6062fb041",
+  "initialCorpusSHA256": "88371be1cc85daed080d3898fa52df126b3d5dd569d6c4a1b8a2c8632c2f6147",
+  "candidateCorpusSHA256": "966ff768a23ee3d409752aed4d24b41fad2aacbdcc02245e978b726b3f4e905c",
+  "displayMappingsSHA256": "2c1fdc3ab8a3dd01fd965b3ed914b83b8066b6887f02ede7f818632c2ff446a8",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/he.json",
+  "initialSemanticReportSHA256": "54eda01bc2b0eb677b5952ff23f9484b7e504e94d4a59117a0e6ea53b08bdb4f",
+  "nativeExportManifestSHA256": "0f55739143b0858e5037d21e26a215f9ec180658eeb58184c34b596e3215d6f4",
+  "cycle": 5,
+  "closureManifestSHA256": "4ab706ab7ab214a91c1d736778762f07842d636bcd6a391f5265651c00c2f698",
+  "reviewer": {
+    "threadId": "01a26746-e665-79f3-92fe-ba745c6fa11f",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "4ab706ab7ab214a91c1d736778762f07842d636bcd6a391f5265651c00c2f698",
+      "corpusSHA256": "966ff768a23ee3d409752aed4d24b41fad2aacbdcc02245e978b726b3f4e905c",
+      "reviewedRows": 3,
+      "outcome": "clean",
+      "regressions": [
+        "Day 24: the dialogue preserves officer status and responsibility for communications. The adjacent source scene confirms that the same person hands over the microphone, so the narration identifies the role without exposing a name or adding gender.",
+        "Day 8: the narration retains the follower's agency, the attempt to avoid detection, and the follower's hidden identity. Hebrew agreement follows the noun for the figure and the pinned player address.",
+        "Exact placeholders and protected markup checked in all three rows. None occur in the reviewed text fields.",
+        "All five display-mapping results carried forward from display.json. Its recorded display SHA-256 matches the current display-mappings.json.",
+        "Prior name-input patch evidence carried forward. The cycle 04 and cycle 05 patch SHA-256 values match. Base-engine behavior, runtime, and visual checks were not rerun."
+      ]
+    },
+    "receiptSHA256": "9ac2645e9f3161fa7dffb537f92415a375e6603b0d9a0a6759cdbcac6613c813",
+    "reviewedIds": [
+      "day24.rpy:1580:7",
+      "day24.rpy:1591:5",
+      "day8.rpy:92:5"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "df432b4d64c727b42df316f52bc17ec08a9dba5a96f82c9b569ac9dfe46db377",
+        "reviewedRows": 3
+      }
+    },
+    "displayReceiptSHA256": "2ffb3764487a41159fdccf752ff8ad37a27175a35eb6d15aa4a6e953f0d19715",
+    "checks": "3 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "aecd8953bab38f70faabfe2787057cc4defc67aa1ec5dda39b34c11e487aa59b",
+      "candidateCorpusSHA256": "0f01d39374ea63da9dbe5401f02103bf5589e67d4326ebe7ad436b82be11902e",
+      "adjudicationSHA256": "f64a873bcf44158820f0ecc913da41a54817cfee4c552ae9a06b1fc9a5076ccc",
+      "coverage": {
+        "initialClosure": 3307
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "ce3386640f66802bb9262cda4528901fe107804967d9c8919575180c8133d9a2",
+      "candidateCorpusSHA256": "f677835d33f3b6ea92304f69391f229b532e46b02c906eccae4f52fb71817e45",
+      "adjudicationSHA256": "70143965011124a2a6e7e1fd8f1c129c47f9afaf75849d0aff0167c2b8e42ae7",
+      "coverage": {
+        "corrected": 90,
+        "new": 95,
+        "removed": 0,
+        "explicitlyInvalidated": 2,
+        "review": 187
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "97c6e09dd72eba55ec10e152f99f9738face2d32a73b4092be8e0ff2d2518b8d",
+      "candidateCorpusSHA256": "4296c4144d97ac2c365b30eff6b381dec8e1dbf75575f4b6ae9b290a76b4d10a",
+      "adjudicationSHA256": "680dcb7f7f0735e7ae9fffbafeed4744abbbc3fef489e39a4d787017a2afe817",
+      "coverage": {
+        "corrected": 18,
+        "new": 36,
+        "removed": 0,
+        "explicitlyInvalidated": 1,
+        "review": 55
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "d1f18c502ee4affd13f173f307d868164d9c2b4904194700156b551f3b1b6bd7",
+      "candidateCorpusSHA256": "00800a3d7a198164bcf0025ed9f5663b458b99f1b6beeccbf0b9d59d5de0177f",
+      "adjudicationSHA256": "3e59abeae2882b55fd1ee1a64c00f073967c02a6d3bdcade76963f93fe84d6d1",
+      "coverage": {
+        "corrected": 7,
+        "new": 44,
+        "removed": 1,
+        "explicitlyInvalidated": 0,
+        "review": 51
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "4ab706ab7ab214a91c1d736778762f07842d636bcd6a391f5265651c00c2f698",
+      "candidateCorpusSHA256": "966ff768a23ee3d409752aed4d24b41fad2aacbdcc02245e978b726b3f4e905c",
+      "adjudicationSHA256": "208531079a11c352ecbb0876dc8ddcd27214ce1ba8b4e4eb0228230465dfa7ec",
+      "coverage": {
+        "corrected": 3,
+        "new": 0,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 3
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2442:21": {
+      "id": "script.rpy:2442:21",
+      "reason": "The referent of lo is missing. The knife was already dropped, and the kit and first-aid kit are named as neighboring objects. Retain the indefinite dropped object."
+    },
+    "day2.rpy:100:5": {
+      "id": "day2.rpy:100:5",
+      "reason": "Laguna can name an inland pond or a lagoon. The scene establishes drinkable water and does not establish whether the body of water connects to the sea. Keep the recurring location name pending a canon decision."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The source temporarily switches nn to d on this ellipsis before Dax's introduction. The early name in the speaker label is controlled by the source tag."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The source narrator names Dax before his introduction while adjacent dialogue is anonymous. The candidate preserves that source inconsistency."
+    },
+    "day8.rpy:213:22": {
+      "id": "day8.rpy:213:22",
+      "reason": "The continue branch explicitly switches to d, even though the scene has not formally introduced Dax. Keep the wording and the original speaker binding in this cycle."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "This second branch repeats the source's early Dax narration. Both occurrences retain the explicit source name pending a source decision."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "Hace mucho que no fueran las raciones lacks a usable verb phrase. The meal scene supports a contrast with a long diet of Federation rations; the exact construction remains damaged in source."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source construction No pudiste evitar tu miembro hasta que se hunda is malformed. The candidate leaves the precise agency unresolved while retaining the contact and result."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The weapon is called a rifle here, but the sidearm from Dax is explicitly a small pistol at day2.rpy:34:5. Preserve the wording at each source occurrence pending confirmation of an intervening weapon change."
+    },
+    "day13.rpy:426:6": {
+      "id": "day13.rpy:426:6",
+      "reason": "Dax explicitly calls the weapon his rifle here. This is consistent with day12.rpy:336:5 but the script has not established how it relates to the pistol from day2.rpy:34:5."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The song explanation says Shexadu went mad here and then that the gods kept him sane at day16.rpy:1259:14. Do not supply an order of loss and recovery that the source does not state."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The source has no explicit plural food antecedent in this exchange. Preserve the pronoun without naming the food."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "No puede que sea is nonstandard and could signal either disbelief or stronger denial. The candidate leaves the proposed coincidence uncertain."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The player speaker claims the lizard kill in first person, but day22.rpy:203:5 explicitly shows Dax finishing it. Preserve the source speaker and agency pending a source decision."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The actual weapon is explicitly rifle in this sentence, agreeing with day12.rpy:336:5 and day13.rpy:426:6. The earlier small pistol at day2.rpy:34:5 does not establish the history of this weapon."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "Unidad carmesí is a distinct source designation here, immediately before Manfred says escuadrón escarlata. The text does not establish whether these are names for the same unit. Retain the lexical distinction."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The source ends in the incomplete comparison como si fuese. The candidate keeps the aircraft shaking without inventing the omitted comparison."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The simulator scene explicitly has Angel say rojo dos, although day26.rpy:1538:7 identifies Angel as Red 2 and the player as Red 3. Preserve the spoken Red 2 and leave the discrepancy open."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "Más de cientos de is malformed and the player’s estimate is immediately corrected to 191. The Hebrew preserves the discrepancy without inventing an exact estimate."
+    },
+    "day26.rpy:5550:5": {
+      "id": "day26.rpy:5550:5",
+      "reason": "Manteca can denote butter or another cooking fat in Latin American Spanish. The sweet cookie context permits butter without settling the exact ingredient."
+    },
+    "day26.rpy:5966:8": {
+      "id": "day26.rpy:5966:8",
+      "reason": "The verbless Todos los radares pasivos activos could be a readiness instruction or status call. The following direction to report abnormalities does not disambiguate the first clause."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "Cuando des attributes the green-light action to the addressee, but the player then says ¡Ahora! to cue Li. The impersonal Hebrew preserves the cue and sequence without guessing its giver."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original l tag displays Lydia's speaker binding even though the scene shows Li and the next narration names Li. Preserve the Hebrew readiness line and flag the source speaker-binding issue."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The source stops at realizando movimientos. The preceding al compás supports the candidate's coordination idea, but no specific move is supplied. day28.rpy:663 continues with separate dialogue."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original d speaker tag conflicts with the Sam sprites and the next narration of Sam fetching the book. Keep the translated words and flag the binding for source review."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Palo and bastón leave the exact type of improvised practice implement open. The broomstick context supports a stick or staff; no further specificity is established."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The adjacent line calls the image a newborn, while this line reads the caption as a healthy fetus. Keep the distinct labels rather than harmonizing the source."
+    },
+    "day29.rpy:2354:5": {
+      "id": "day29.rpy:2354:5",
+      "reason": "Frutos secos can mean dried fruit or nuts. The dream supplies only the sweet smell. Dried fruit remains a plausible contextual reading."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The source uses Kaelius earlier and Kealius here for the same father reference. Both spellings remain visible as written."
+    },
+    "day30.rpy:1155:8": {
+      "id": "day30.rpy:1155:8",
+      "reason": "Un Calystria leaves the status of Calystria as a family, lineage or house name unconfirmed. The candidate keeps the name without declaring a formal house."
+    },
+    "day14.rpy:497:5": {
+      "id": "day14.rpy:497:5",
+      "reason": "The source omits the verb in no se tan mal. The surrounding inspection and next line support the reading that the foot did not look that bad."
+    },
+    "day16.rpy:755:29": {
+      "id": "day16.rpy:755:29",
+      "reason": "Engulló entre su lengua is malformed. The scene establishes the oral action and tongue involvement but the exact tongue movement is unconfirmed."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The Spanish omits the recipient of the tickling sensation. It does not explicitly say whose sensation it is."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The pinned samdoor plan binds the narration to day23.rpy:564 and script.rpy:435. Its existing evidence does not establish readable name/rank lettering. Preserve the narration; the displayed artwork remains unverified."
+    },
+    "day24.rpy:1844:6": {
+      "id": "day24.rpy:1844:6",
+      "reason": "The address oficial explicitly identifies an officer, while radio is gender-undetermined in the glossary and the exchange establishes no further rank or gender. The neutral candidate retains the order and authority but elides this title. A direct masculine title would introduce unsupported agreement."
+    },
+    "day24.rpy:1947:7": {
+      "id": "day24.rpy:1947:7",
+      "reason": "Interferir literally suggests interference, while the following intelligence suggests intercepting or monitoring. The exact communications mechanism remains unconfirmed."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The same cover identity is called teniente here and teniente segundo at day26.rpy:959:6, while other scenes use cabo. These source ranks should remain distinct."
+    },
+    "day26.rpy:959:6": {
+      "id": "day26.rpy:959:6",
+      "reason": "Teniente segundo is an explicit rank here. The source also calls Dan teniente and cabo elsewhere. The line does not resolve the discrepancy."
+    },
+    "day26.rpy:2053:8": {
+      "id": "day26.rpy:2053:8",
+      "reason": "Pilotos de acción is not tied here to a named unit or a proven specific duty. The candidate leaves the meaning broad and preserves the one-minute readiness claim."
+    },
+    "day26.rpy:4501:8": {
+      "id": "day26.rpy:4501:8",
+      "reason": "No separaremos appears to omit the s in Nos. The immediately following orders create two groups, supporting the affirmative split; keep Red 2 explicit."
+    },
+    "day29.rpy:1047:7": {
+      "id": "day29.rpy:1047:7",
+      "reason": "The Spanish goes from one encountered Kergha to a plural pronoun. The Hebrew retains that shift as a reference to the Kergha collectively."
+    },
+    "day30.rpy:996:5": {
+      "id": "day30.rpy:996:5",
+      "reason": "The toy-lance callback has three source occurrences outside the packet closure at day30.rpy:1053:9, day30.rpy:1054:9 and day30.rpy:1056:5. Also include the immediate dropped-object antecedent day30.rpy:1058:5 with anchor day30.rpy:1060:5 if this wording changes. Those lines were consulted only for this contextual dependency."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish key caption Av. pág. conflicts with its rollback description. Bundled renpy/common/00keymap.rpy binds rollback to Page Up, matching the candidate."
+    },
+    "screens.rpy:1050:17": {
+      "id": "screens.rpy:1050:17",
+      "reason": "The Spanish caption Re. pág. conflicts with the adjacent rollforward description. Bundled renpy/common/00keymap.rpy matches the candidate's Page Down label."
+    },
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "Infierno humano can be a modified noun phrase as the frozen Hebrew reads it, or infierno followed by a vocative with a missing comma. Neither the adjacent alien-language utterance nor the fatal branch settles the punctuation."
+    },
+    "script.rpy:2489:23": {
+      "id": "script.rpy:2489:23",
+      "reason": "The alternate fatal branch repeats infierno humano. Keep both versions consistent while the modifier-versus-vocative ambiguity remains open."
+    },
+    "tl/None/common.rpym:1086:9": {
+      "id": "tl/None/common.rpym:1086:9",
+      "reason": "Bundled 00gamepad.rpy consumes lowercase [name]. The frozen native strings include a separate matching lowercase alias and preserve this uppercase original entry."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "The bundled 00gamepad.rpy passes raw English button or axis through [kind], with no separate display entry in the frozen packet closure. The candidate preserves the placeholder and can expose either literal."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "The Spanish mistakenly describes both watch short and watch long as shortened output. Bundled 00console.rpy sets the traced-short switch false for watch long. The candidate correctly follows the executable consumer."
+    },
+    "day26.rpy:781:5": {
+      "id": "day26.rpy:781:5",
+      "reason": "The source repeats el artillero before naming Shin. The three named arrivals, the three shown characters and the immediately following a los tres corroborate the existing three-person reading. Preserve that wording."
+    },
+    "day26.rpy:1266:7": {
+      "id": "day26.rpy:1266:7",
+      "reason": "The repeated slogan at day26.rpy:1875:7 confirms the boast and its callback. The repeated context leaves the precise force of regios open between stateliness and colloquial praise. The candidate repeats חזקים ועומדים איתן למען האנושות verbatim, and the evidence supports no more specific replacement."
+    }
+  }
+}
