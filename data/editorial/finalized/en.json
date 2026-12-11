@@ -1,0 +1,59 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "en",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "205e81d3d954c65beca1c8a43b6baac884749d414470166fa3faf97580a524ee",
+  "initialCorpusSHA256": "0906a7616e3521c3d519bad786605b48a12c81017d2814e45b02acfabd49377a",
+  "candidateCorpusSHA256": "a80e96e536e67148d6cd2f6caa16bd2c925fc45dd3cfc483df362a5ad37b62bb",
+  "displayMappingsSHA256": "d72380ed9559629c75e503f227b4f69a9470a5f455f300828226968b4baf9b70",
+  "initialSemanticReport": "data/editorial/proof-15-20261211/en.json",
+  "initialSemanticReportSHA256": "43a245167e8cfd143f66273bbce050e17963c6d1025e4155a42b3621988d6fbe",
+  "nativeExportManifestSHA256": "a16c9ff98629327f2c47479eb76138edaf512c1a0adac1b379be1e5e405e29eb",
+  "cycle": 5,
+  "closureManifestSHA256": "bc2d176894b78c9da49363ec91e0db3d98d9c0d0cb453c665d85bb49fea2900b",
+  "reviewer": {
+    "threadId": "01a266fd-6bd2-7f93-ac04-17b57188fb86",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "bc2d176894b78c9da49363ec91e0db3d98d9c0d0cb453c665d85bb49fea2900b",
+      "corpusSHA256": "a80e96e536e67148d6cd2f6caa16bd2c925fc45dd3cfc483df362a5ad37b62bb",
+      "reviewedRows": 2,
+      "outcome": "clean",
+      "runtime": "unrun",
+      "visual": "unrun",
+      "regressions": [
+        "Verified GPT-6.2 Sol with medium reasoning before loading localization inputs. The immutable delta contains one correction, day29.rpy:2031:13, one added dependency, day29.rpy:2029:13, and zero explicitly invalidated rows. Both packet rows were read in order. All declared dependency edges have their anchors and members in the closure.",
+        "Read the original Day 29 menu branch and checked the two authored strings against the generated English narration. Day29.rpy:2029:13 establishes Dax's agency and the inward movement. Day29.rpy:2031:13 retains the directional context, complete enclosure and physical reaction. The Spanish shifts into present tense here. The English past tense fits the surrounding narration. The intervening player utterance stays separate, and both reviewed lines stay in the same choice branch.",
+        "Compared cycle 04 and cycle 05 by stable ID. All 1,413 mandatory regression rows and their recorded consumer statements carry forward unchanged. Checked closure membership for explicit ranks including the two direct corporal addresses and Dan's differing ranks, the prologue Red 2 transmissions and interrupted flare call, anonymous speaker and name-reveal transitions, and repeated callbacks. Coverage for those carried rows derives from prior review evidence. All 41 protected literals match the original scripts exactly and are identical across the two closures.",
+        "Read all five display mappings against the pinned cases. Hit and Miss match the two hunt outcomes. The six generated display lookups retain their respective variables and use the exact acierto and fallo keys. The three Patreon lines preserve the Christmas event, the minigame and Patreon exclusivity in the copy planned for gui/main_menu.png and images/add.png.",
+        "The earlier missing dependency cited under day29.rpy:2035:13 is present and reviewed as day29.rpy:2029:13. Source ambiguities and inconsistencies continue to be tracked in the pinned closure/source-uncertainties.json. Examples include the unidentified post-shot voice at day24.rpy:2007:8, the differing explicit ranks attached to Dan at day26.rpy:897:6, day26.rpy:959:6 and day27.rpy:565:6, the morning versus last-night timing at day17.rpy:883:5 and day18.rpy:195:6, and the ambiguity shared by script.rpy:2402:15 and script.rpy:2489:23. The pinned Sam-door plan retains day23.rpy:566:5 because the art evidence supplies no legible name or rank. These source issues carry forward without a new English correction."
+      ]
+    },
+    "receiptSHA256": "c2798ffcef2f02685c847988518dff62d210321c25adbf69f04fb5991b06739c",
+    "reviewedIds": [
+      "day29.rpy:2029:13",
+      "day29.rpy:2031:13"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "d6fdf9f2a3d1a89b740f65c0aba7763a1a2b26d1fa8d1c5299e5d1fb00419faa",
+        "reviewedRows": 2
+      }
+    },
+    "displayReceiptSHA256": "63b2a513a8ff0a247ba16e0ff7e7cf6c20d87f3d4686b7ceb8036a8765e96e91",
+    "checks": "2 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  }
+}
