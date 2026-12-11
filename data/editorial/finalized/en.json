@@ -55,5 +55,286 @@
     "staticNativeExportsByteIdentical": true,
     "runtime": "unrun-on-final-corpus",
     "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "016954b82bf6473fefcb97c619e636cfbe284c70771fae38f861cfd44e445ecd",
+      "candidateCorpusSHA256": "db8edf7ddabeb3f4f5027bf3ecc0df1aa8fa0f01d97577916b86e9304b3fbbb7",
+      "adjudicationSHA256": "893cf5732b03746147778ba4b08ee5f6ff2188b93bb368c838c9edd948a3e067",
+      "coverage": {
+        "initialClosure": 2261
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "860894d913937569882559f6604e2027800c90bf610d0f3dcfecf386f27ed950",
+      "candidateCorpusSHA256": "1ea733fd1d55de4d70c41bbd053e847cff35101384533dc4b107dd9580f13aeb",
+      "adjudicationSHA256": "54803642a57b7923814a22650869d2b20f66a28ac1b9715d2a3df1a3e07a3110",
+      "coverage": {
+        "corrected": 36,
+        "new": 39,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 75
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "b617949f335b71f2eb5f6001cdedea910363e0bb8af90cfdba195cbaf6e6d5e4",
+      "candidateCorpusSHA256": "015d8d548984770b67584eb9208fa03c2ef671836de4b397cdc900afe7d98bfb",
+      "adjudicationSHA256": "d72ff39ac13313db31ee26d8d1b8348cb307338c556a71473d0ead1b4067eab1",
+      "coverage": {
+        "corrected": 4,
+        "new": 75,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 79
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "45f018c410c2d48a2fd0b4ca6866bf94c2fed211a45523c777b06ec214f3b132",
+      "candidateCorpusSHA256": "cd8efbfbf8a3074f1ead155c0924755f9fa35afada1de4fd45fab635ada57fc0",
+      "adjudicationSHA256": "953cc580dd550033ffda02b5610e2e4649dd42794eb84dbee285d9cbca3d8814",
+      "coverage": {
+        "corrected": 6,
+        "new": 13,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 19
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "bc2d176894b78c9da49363ec91e0db3d98d9c0d0cb453c665d85bb49fea2900b",
+      "candidateCorpusSHA256": "a80e96e536e67148d6cd2f6caa16bd2c925fc45dd3cfc483df362a5ad37b62bb",
+      "adjudicationSHA256": "ff044fa8ba439d76a1d48796e5382d7d6d6adfe936375032d9fab123fa3a3554",
+      "coverage": {
+        "corrected": 1,
+        "new": 1,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 2
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "Llenador de proteína is malformed. The ration ingredients at day3.rpy:119:17 and the later protein foods do not settle the exact product. Generic protein rations preserves the secure meaning."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The original actually selects d for this ellipsis, then returns to nn, before the introduction. Keep the inconsistent source attribution pending clarification. Add the missing introduction sequence day9.rpy:392:7, 393:6 and 397:6 as the actual reveal boundary."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The original explicitly names Dax before the introduction. This is source-authored early disclosure, not a name the English added. Keep both occurrences pending clarification."
+    },
+    "day8.rpy:251:13": {
+      "id": "day8.rpy:251:13",
+      "reason": "Same source-authored early Dax reference as day8.rpy:204:21. Keep both occurrences pending clarification."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second sentence lacks a governing phrase for que no fueran. The surviving wording contrasts the meal with Federation rations without clearly fixing chronology. The English's long period on rations is plausible background, but the exact timing remains unresolved."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "Original selects nn for a silent beat amid Dax dialogue after his name reveal. The scene gives no evidence to assign this ellipsis to a named speaker."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "No pudiste evitar tu miembro lacks the action after evitar. The result is visible in the source sentence, but the missing action cannot be recovered with certainty."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The original scene uses rifle; day2.rpy:34:5 describes a small pistol. The source does not establish whether this is the same weapon. Retain the local type."
+    },
+    "day13.rpy:426:6": {
+      "id": "day13.rpy:426:6",
+      "reason": "The source explicitly says rifle, matching day12.rpy:336:5. The discrepancy with day2.rpy:34:5 does not justify changing the weapon type in English."
+    },
+    "day15.rpy:407:6": {
+      "id": "day15.rpy:407:6",
+      "reason": "The exam exchange first calls copying against the rules, supporting the current reading, but guías could also refer to the Federation guides. The source does not identify the referent."
+    },
+    "day16.rpy:1050:6": {
+      "id": "day16.rpy:1050:6",
+      "reason": "Al morir leaves open whose death is meant. In death preserves the timing without assigning the death to the mount or rider."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "Last night is faithful locally, but day17.rpy:883:5 says that morning. The alternate-branch temporal callbacks day18.rpy:109:6 and day18.rpy:195:6 occur in the script and are absent from the frozen closure. Add both to the chronology regression before resolving this cluster."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "No puede que sea is malformed. It supports either a tentative or a strong denial of coincidence. The tentative wording is a reasonable reading of the exchange."
+    },
+    "day21.rpy:851:6": {
+      "id": "day21.rpy:851:6",
+      "reason": "The unpunctuated repetition of estrella may be intentional or a drafting duplicate. The English retains both occurrences and supplies a natural pause."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The protagonist claims the kill, but the original narration at day22.rpy:203:5 credits Dax with the finishing blow. Keep the first person. The narrated blow is outside the packet closure and should be added to this source-chronology regression."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "Rifle follows the local script. The inventory should include the continuity anchor day2.rpy:34:5, which describes a small pistol and is absent from the frozen closure, alongside day12.rpy:336:5 and day13.rpy:426:6."
+    },
+    "day24.rpy:1947:7": {
+      "id": "day24.rpy:1947:7",
+      "reason": "The source leaves the mechanism open. Interfering with the communications could involve disruption, interception, or both. The English retains that breadth."
+    },
+    "day24.rpy:3602:6": {
+      "id": "day24.rpy:3602:6",
+      "reason": "The source distinguishes la raza imperial from Dax's own race. The canon confirms he is Kergha but does not specify the referent of the Imperial race."
+    },
+    "day26.rpy:115:5": {
+      "id": "day26.rpy:115:5",
+      "reason": "The announcement changes recipients during its repeat. Both lists follow the original. Preserve the inconsistency pending source clarification."
+    },
+    "day26.rpy:772:5": {
+      "id": "day26.rpy:772:5",
+      "reason": "Spanish uses a completed plural return despite the staged arrivals. The progressive English preserves the sequence. The closure omits day26.rpy:810:6 and day26.rpy:811:6, where Dax says the fourth candidate almost missed the deadline and one still has not returned, and day26.rpy:840:6, where the protagonist declares their collective failure. These are direct dependencies for the timing and scope of the assignment-completion clause."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The original ends with an incomplete como si fuese comparison. Neither the simulator exchange nor the sentence supplies a comparison target. The wording retains the bursting rounds and shaking."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "The original script selects Angel and directly addresses Red 2. Angel is explicitly Red 2 in this simulator sequence at day26.rpy:1538:7. Preserve both speaker and vocative without inferring another intended call sign."
+    },
+    "day26.rpy:5848:5": {
+      "id": "day26.rpy:5848:5",
+      "reason": "Only aboard the arks may reflect Federation policy or a literal constraint. The modal ‘could’ retains both readings."
+    },
+    "day27.rpy:565:6": {
+      "id": "day27.rpy:565:6",
+      "reason": "Corporal Dan is explicit here and at 632:6 and 637:6, versus Lieutenant Dan at day26.rpy:897:6 and Second Lieutenant Dan at day26.rpy:959:6. Keep all attested ranks. The additional direct addresses Cabo at day27.rpy:129:6 and Buen trabajo, cabo at day27.rpy:1164:6 are outside the frozen closure and needed for the rank regression."
+    },
+    "day27.rpy:969:6": {
+      "id": "day27.rpy:969:6",
+      "reason": "This can describe Dax or the chance to speak with a Kergha. The English fragment leaves both readings open."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The source selects the Lydia speaker code for the ready call in Li's takeoff sequence. Neutral wording leaves the actor unassigned. Preserve the source code pending a decision about the attribution."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "Keep the source's last-night wording. The previous scene depicts sex in both routes, beginning at day27.rpy:2091:9 and day27.rpy:2200:9. Those branch anchors are outside the frozen closure and should be included to adjudicate the contradiction."
+    },
+    "day29.rpy:352:6": {
+      "id": "day29.rpy:352:6",
+      "reason": "The original uses masculine señor to address Lydia. Commander follows the established rank and leaves the ambiguous choice of honorific open."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "This line and day29.rpy:593:6 select the Dax speaker code while the scene uses Sam's sprites and Sam starts looking for the book at day29.rpy:598:5. Preserve neutral wording and add that out-of-closure narration to any attribution review."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Keep Dax's statement that he needs a stick or staff. The Day 28 sequence already has the pair obtain broom handles and practice with them, at day28.rpy:595:5, 622:5 and 707:5. These rows fall outside the frozen closure and are needed to resolve the repeated setup."
+    },
+    "day29.rpy:1435:6": {
+      "id": "day29.rpy:1435:6",
+      "reason": "The protagonist calls the image a newborn and immediately reads it as a fetus in day29.rpy:1436:6. The first line may reflect a mistaken first impression. Keep both descriptions and add the missing caption row to the regression."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The original removes the helmet a second time here, after day29.rpy:1725:5, without an intervening replacement. Add that first removal to the regression. The local action is correctly preserved."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The guard says Kealius here and Kaelius at day30.rpy:59:12 for the same father. Both are recorded by the source canon and no preferred spelling is established."
+    },
+    "day30.rpy:1265:6": {
+      "id": "day30.rpy:1265:6",
+      "reason": "Z3ROH here and Z3R0H at day30.rpy:1278:6 are different source handles. Keep both literal spellings. The source does not establish whether they denote one or two supporters."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The original help swaps the Page Down and Page Up abbreviations relative to their action descriptions at 1047:16 and 1051:16. The candidate's labels match rollback and rollforward in the shipped 00keymap.rpy static definitions."
+    },
+    "day16.rpy:1165:6": {
+      "id": "day16.rpy:1165:6",
+      "reason": "The possessor in sus camaradas is implicit. The reading 'his' follows the companion-centered lyric, but the source does not identify whose comrades died."
+    },
+    "day23.rpy:579:6": {
+      "id": "day23.rpy:579:6",
+      "reason": "The linked Sam-door asset plan identifies day23.rpy:566:5 as the narration that asserts a name and rank on the door. That row is absent from the packet closure. Add it for the text review. The source asset plan records no legible plaque and unresolved keypad markings."
+    },
+    "day24.rpy:1990:8": {
+      "id": "day24.rpy:1990:8",
+      "reason": "Context anchor day24.rpy:1989:8 identifies the initial Ninth Squad leader as female. The game switches voices under one Federation Soldier label. Add missing rows day24.rpy:1992:8–1993:8, Yamada at 1996:8–1998:8, the Ninth leader's outburst at 2000:8–2002:8, the radio shot and pause at 2003:5–2005:6, and the post-shot Ninth surrender at 2007:8. The post-shot voice's identity is unconfirmed."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "The original cuts from Angel's image to static. It leaves unstated whether the player lost sight of Angel, her fighter, or her signal."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The sentence trails off at realizando movimientos with no further description of the motions. The next dialogue begins a separate thought. The English ends with the complete arms-and-feet observation."
+    },
+    "day30.rpy:723:18": {
+      "id": "day30.rpy:723:18",
+      "reason": "This dependent clause continues in Oprio's next utterance, day30.rpy:728:18, which is absent from the numbered closure. Add it to verify the English conjunction and capitalization across the split."
+    },
+    "day4.rpy:82:9": {
+      "id": "day4.rpy:82:9",
+      "reason": "The preceding Spanish line explicitly names diarrhea, resolving what 'passed' means here. The original condition immediately above is `if day3 == \"fruto3\" or \"fruto2\":`, whose second operand is a truthy literal. Preserve the source branch and track any routing correction separately."
+    },
+    "script.rpy:63:26": {
+      "id": "script.rpy:63:26",
+      "reason": "The fixed Domina label is correct after the reveal. The freeze includes this label and later family dialogue, but omits the original anonymous-to-named transition in day29.rpy:2355:8 through 2400:6, especially anonymous self-description at 2383:8 and 2389:8 and the label switch at 2397:8. Add the exchange to verify the English keeps the relationship concealed before the switch."
+    },
+    "script.rpy:72:24": {
+      "id": "script.rpy:72:24",
+      "reason": "Angel correctly remains the dialogue label. The freeze omits the reveal line 'Mi nombre es Angela' at day26.rpy:5336:6. Add that line and its immediate exchange to the name-timing regression before approving later uses of Angela."
+    },
+    "script.rpy:2240:6": {
+      "id": "script.rpy:2240:6",
+      "reason": "The prologue Red 2 dialogue must stay neutral. The frozen closure omits in-scope radio utterances at 2242:10, 2245:10, 2247:10, 2249:10, 2277:10 and 2279:10, including acquisition in progress, feminine/masculine grammar without identity confirmation and the cut-off flare call. Include these with the visible down call at script.rpy:2281:10 before closing the regression."
+    },
+    "script.rpy:2402:15": {
+      "id": "script.rpy:2402:15",
+      "reason": "The unpunctuated source allows humano to modify infierno or address the protagonist. The candidate preserves the literal modifier reading used for this correction; keep that choice in the callback at script.rpy:2489:23 pending a source decision."
+    },
+    "tl/None/common.rpym:1222:9": {
+      "id": "tl/None/common.rpym:1222:9",
+      "reason": "Spanish repeats corta for both watch short and watch long. The shipped 00console.rpy documents long as the as-is representation. The candidate correctly distinguishes abbreviated and full output and keeps the two newlines and command spellings."
+    },
+    "day24.rpy:1996:8": {
+      "id": "day24.rpy:1996:8",
+      "reason": "Yamada’s self-identification preserves the Fourth Squadron and leaves gender open. The surrounding surrender exchange runs from the initial Ninth Squadron identification at day24.rpy:1989:8 through the inference at 2008:5, and its missing turns prevent complete verification of the handoff after the radio shot. The source leaves the post-shot speaker unconfirmed."
+    },
+    "day27.rpy:1165:6": {
+      "id": "day27.rpy:1165:6",
+      "reason": "The immediately preceding “Buen trabajo, cabo” at day27.rpy:1164:6 is outside the closure. That line fixes the addressee and rank before the rest and meal-break orders. The separate “Cabo” address at day27.rpy:129:6 is also missing from the explicit-rank regression."
+    },
+    "day27.rpy:1167:6": {
+      "id": "day27.rpy:1167:6",
+      "reason": "The malformed “de vuelto” can suggest “de vuelo” or “de vuelta.” The later same-day order at day27.rpy:1386:6 tells the current candidates to begin simulator training. Flight training fits this sequence without asserting a second simulator session."
+    },
+    "day29.rpy:2035:13": {
+      "id": "day29.rpy:2035:13",
+      "reason": "The directional “in” fits the original scene and the past-tense English branch. The closure lacks day29.rpy:2029:13, the preceding narration that establishes the direction and initial agency explicitly. Include that ID as a dependency for the correction’s branch-specific rationale."
+    },
+    "day18.rpy:195:6": {
+      "id": "day18.rpy:195:6",
+      "reason": "The Day 18 last-night callbacks at day18.rpy:109:6, day18.rpy:129:10 and this line conflict with the morning reference at day17.rpy:883:5. Retain the local last-night wording in each route. The source timing remains unresolved."
+    },
+    "day28.rpy:622:5": {
+      "id": "day28.rpy:622:5",
+      "reason": "Day 28 shows acquisition and use of broom handles at day28.rpy:595:5, this line and day28.rpy:707:5. Dax says he will need a stick or staff at day29.rpy:1258:6. The source leaves his reason for needing one again open. Preserve the repeated setup and the unspecified motion of the handle."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The protagonist initially describes the pictured human as a newborn at day29.rpy:1435:6, then reads the caption identifying a fetus here. Whether the first line is a mistaken first impression is unresolved. Preserve both descriptions."
+    }
   }
 }
