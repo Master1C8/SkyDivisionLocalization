@@ -6,13 +6,26 @@ December 11, 2026. Target: Russian (`ru`) standard localization for Sky Division
 
 | Locale | Phase | Translated / total | Glossary | Editorial | Fonts | Textures | Build | Runtime | Visual | Screenshot upload | Screenshot review | Release | Blocker and next action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ru | text accepted | 14,340 / 14,340 script occurrences | Pinned 87-entry Russian layer | Clean independent 76-position delta | Static cmap check on the accepted text | Two copies of the promo wording mapped | Not run | Not run | Not run | Out of scope | Out of scope | Not started | Local text delivery verified. Localized artwork and in-game verification remain open. |
+| ru | local macOS build launched | 14,340 / 14,340 script occurrences | Pinned 87-entry Russian layer | Clean independent 76-position delta | DejaVu Sans coverage and rendered Cyrillic confirmed | Original artwork retained by owner request | Local app built | Russian opening narration and quick menu confirmed | One live frame inspected | Out of scope | Out of scope | Local app | Full gameplay and menu coverage remain untested. |
 
 The reviewed 87-entry Russian glossary is pinned to SiteForMods commit `061682935aebef8f82ab6ccd08547eafb82c0779`, canonical source fingerprint `c643bd5dbbadfa12c9508a8008755ee3d15a8362b4c5acc0112af8c5e6ea3413` and compact Russian layer SHA-256 `0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129`. See `data/games/sky-division/glossary-translation-review.md` in the master checkout. Preserve scene-specific gender uncertainty and reveal timing. Glossary terms are not a substitute for the complete source inventory.
 
+## Local macOS build
+
+Rebuild from the original 18.0 app into a new output path.
+
+```sh
+python3 -B tools/build-ru-app.py ~/Downloads/skydivision.app "dist/Sky Division RU.app"
+open "dist/Sky Division RU.app"
+```
+
+The builder reconstructs the Spanish inventory, native bindings, and accepted Russian editorial snapshot. It verifies the native export against the clean independent review before applying the activation edits to a staged app. The build starts in Russian on a fresh profile, keeps the in-game language selector, and stores its local saves under `~/Library/RenPy/skydivision2-1714112738-ru/`.
+
+On December 12, 2026 the 1,225 source image files matched their counterparts in the build byte for byte. The live opening rendered Russian narration and the Russian quick menu in the same active window. The native capture hash is `55780c1aadf4d04c4251a9eccc8e700da8adb013a4d18c57b27ac70f4f51240c` under `work/ru-launch-20261212/`. This frame confirmed Cyrillic, two-line narration, the localized player-name substitution «Игрок» at `script.rpy:2168:5`, and the visible quick-menu labels. Later branches and save/load behavior remain untested.
+
 ## Source and Russian text
 
-The owner directed translation first and font verification after the text stage on December 11, 2026. The existing static probe remains evidence of the known font risk. CLI development continues without building or running the game.
+The owner directed translation first and font verification after the text stage on December 11, 2026. The static probe records the original font coverage. The first CLI pass was text-only.
 
 - `tools/inventory.py` scans the 44 authored source files, records non-text code in per-file protected skeleton digests and pins 58 bundled framework scripts. It separates 14,340 visible occurrences from 2,389 protected quoted values. The 72 framework-only fallbacks are from the current engine scripts, since the Spanish framework catalogue has no entry under those keys. Gameplay narrative is directly from Spanish.
 - `tools/native-bindings.py` reads inert compiled AST records without importing the engine. The final mapping contains 13,568 unique native dialogue/narration IDs with matching wording and speaker data and checks all 226 choice captions against the compiled menus. This comparison caught 102 quoted animation resource names that are now protected.
@@ -89,7 +102,7 @@ Use the shared stage IDs in SiteForMods `tools/codex-skills/shared/ROUTING.md` (
 
 The `scope` stage confirms the local read-only source bundle, the target language and the reviewed glossary. The `probe` stage uses static script inspection and local font coverage. CLI localization is text-only. No instance of the game, engine, installer or runtime may be run in this workflow. The eventual corpus, ID mapping, full preserve-exactly set, special-scene registry, adaptation recipe and checks are pinned under the source and translation paths above. Use `./vnrevival glossary work sky-division ru` and `./vnrevival glossary check` in the master checkout for the `glossary` stage. Follow the universal semantic and independent-diff protocol at `editorial`. The `resources`, `package`, `runtime`, `screenshot-upload`, `screenshot-review` and `delivery` gates are tracked separately. Production game publication, visibility, deployment and mod upload are outside this task.
 
-The coordinator and independent reviewer used GPT-6.2 Sol (medium). The review reports bind the reviewer to both audit cycles. The game runtime and visual checks are unrun.
+The coordinator and independent reviewer used GPT-6.2 Sol (medium). The review reports bind the reviewer to both audit cycles. The later local runtime check is recorded above.
 
 A bounded byte-preserving text round trip decoded and re-encoded one quoted UTF-8 field per surface in memory and compared the complete source file afterward. The untouched source still matches the hashes above. Cases: dialogue `script.rpy:2174`, choice `script.rpy:2139` and language menu `screens.rpy:312`. The dialogue speaker code can abut the opening quote, so a future extractor must accept that form. This test did not compile, package, run or render a locale.
 
