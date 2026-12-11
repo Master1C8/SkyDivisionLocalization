@@ -1,0 +1,280 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "bg",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "28010c2f9dc4f0f3b7129772d16d0b574cbb0a9cf27f4ea870ec30cc50961525",
+  "initialCorpusSHA256": "6f09976fbe86e3107ded463706a05a4649aaedfef9bfcdaa5db613fb13b242c2",
+  "candidateCorpusSHA256": "65ae8a2be6032262b14e6d525120a11577cfb88d043ddf14c51f395697c6aba5",
+  "displayMappingsSHA256": "1101cc0d4f4fcfa83c4b1b5251ea744b4232f825b066d4a8841d3289181bd384",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/bg.json",
+  "initialSemanticReportSHA256": "743df90c83a0a469eff77e434d5092fd4bd0cc208fd3b6d5da2f9ae6ccbcb618",
+  "nativeExportManifestSHA256": "8a7d6186f3c8ad2598cb826ec0bc6838aff411585082e7778ea912d3926c6ab2",
+  "cycle": 5,
+  "closureManifestSHA256": "e5c84aa1bb48b7cfb948b576369c83a168cc089c055338586a2e211c049995ac",
+  "reviewer": {
+    "threadId": "01a26741-d224-7d32-b92b-fd17d913df27",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "e5c84aa1bb48b7cfb948b576369c83a168cc089c055338586a2e211c049995ac",
+      "corpusSHA256": "65ae8a2be6032262b14e6d525120a11577cfb88d043ddf14c51f395697c6aba5",
+      "reviewedRows": 4,
+      "outcome": "clean",
+      "regressions": [
+        "Day 30 guard continuity, agency, and hidden gender rechecked across mounting, riding, and dismounting. The source cue at 80:12 supports the same guard as the rider, and the Bulgarian wording leaves the guard's gender unstated.",
+        "Pinned terminology checked for the imperial guard, шиира, and Империята. The unchanged narrative dependency at 90:5 remains valid. Row IDs, kinds, and speaker fields were checked, and the listed sentences contain no placeholders or markup.",
+        "The five display mappings retain their prior receipt. The cycle 04 and 05 inputs both match the display receipt SHA-256 1101cc0d4f4fcfa83c4b1b5251ea744b4232f825b066d4a8841d3289181bd384.",
+        "Name-input patch evidence carries forward. The cycle 04 and 05 patches match SHA-256 41a2ece99836c5f91ed36ee8d67bf66ae3a7e70fc7ce1892b4e10aeb6bfb4c4d.",
+        "Other unchanged rows, regressions, and resources retain their prior receipts. Base-engine behavior is a separate regression surface with no new observation in this text-only review. Runtime and visual checks were unrun."
+      ]
+    },
+    "receiptSHA256": "1f61c41c53e609c4fe58db5fdb0a639357a250d3d44ae323720b9ff496e123b3",
+    "reviewedIds": [
+      "day30.rpy:76:5",
+      "day30.rpy:82:5",
+      "day30.rpy:90:5",
+      "day30.rpy:94:5"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "a2924e0ea6f71df76f84648af82dfed0a42819d30d771bcbb9ea2ad2b29f10c2",
+        "reviewedRows": 4
+      }
+    },
+    "displayReceiptSHA256": "3bb1e9e6856f7729ba69d992b14212bfac3c10536bdab468e5b8dab26eebe076",
+    "checks": "4 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "0b0a7a8139fe98e7a37abb3bf6eb0e3d2cd4f74a119f8861f87c41a7134e9218",
+      "candidateCorpusSHA256": "46da63c002bc834e9c9cdebf0c2d638da958af5adefc564834db5c6dc8411f0f",
+      "adjudicationSHA256": "4ad1b23b7f792c01d8b4eb73b9dc5b3ac4f738b7eef4e1bc06a1ca5df4b18381",
+      "coverage": {
+        "initialClosure": 2808
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "58a7cbfaa105297a45e28d4d960ea34ec34a6d67e9b9e68c3c884e6879f5e748",
+      "candidateCorpusSHA256": "4c55ca6335db50394df656ec066f15b0c0e92efc4d4b09eaabe201fefe5a108b",
+      "adjudicationSHA256": "cf170f689569352c8b5fba0c62cac26aa8d78f39bdc3bd13c11fb1bf0c675576",
+      "coverage": {
+        "corrected": 121,
+        "new": 115,
+        "removed": 0,
+        "explicitlyInvalidated": 4,
+        "review": 240
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "44bd3b813b5185d185dcdc087092fe61564ac9f51a007f5626d6f0c9eac4a67d",
+      "candidateCorpusSHA256": "7e0d51da2994b376e02c46a442cd923bcbf75eeead7f8b05bf2ff5dfc383637d",
+      "adjudicationSHA256": "025ab80ca3b05d6ef6bdfbc1c3e193910917d982f5e5ddd21bbfb8d199c73bb4",
+      "coverage": {
+        "corrected": 14,
+        "new": 28,
+        "removed": 0,
+        "explicitlyInvalidated": 5,
+        "review": 47
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "5fa2d6e9b2a9241af796dfc034e1833e48c28b299b17880d3b76b2db0cac1177",
+      "candidateCorpusSHA256": "c7f3323afb9344a4c956cbd8f29e2cb6449a8e3eb06067ec644bae2717b3c484",
+      "adjudicationSHA256": "a43bcc005ef5d1627f611c344093d08b36dee6e6249b73a3a969611216702c47",
+      "coverage": {
+        "corrected": 6,
+        "new": 27,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 33
+      }
+    },
+    {
+      "cycle": 5,
+      "closureManifestSHA256": "e5c84aa1bb48b7cfb948b576369c83a168cc089c055338586a2e211c049995ac",
+      "candidateCorpusSHA256": "65ae8a2be6032262b14e6d525120a11577cfb88d043ddf14c51f395697c6aba5",
+      "adjudicationSHA256": "ed5027df1bc19c144a81fbd9131879e1e0380c8135157366efdb78a6e8c96ab5",
+      "coverage": {
+        "corrected": 3,
+        "new": 1,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 4
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "Su has no clear antecedent in the developer’s speech. The current wording points to both profiles without deciding who owns them."
+    },
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The visible answer explicitly says 5 days, although the crash predates Day 2 and the chapter is Day 5. Preserve the stated interval. The counting convention is unresolved."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The protected d code briefly replaces nn on this ellipsis. It can surface Dax’s name before the later introduction at day9.rpy:393:6. The ellipsis is unchanged, and the author’s early label remains unresolved."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "Dax is named explicitly in the narration here and at day8.rpy:251:13, before the formal introduction. Both source-authored names are kept, as are the nearby anonymous dialogue labels."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The Spanish second sentence is incomplete. It evokes a long interval and contrasts the food with Federation rations, but does not establish what was eaten throughout that interval. The candidate keeps the contrast without contradicting the earlier fresh meals."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "Source switches to the protected anonymous nn code for the ellipsis before returning to Dax. The surrounding exchange suggests Dax, but his attribution here remains unconfirmed. The ellipsis is preserved."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The scene explicitly says rifle. The earlier small pistol at day2.rpy:34:5 and the later rifle at day23.rpy:147:5 do not establish that the weapon is the same. The Bulgarian rifle wording tracks this scene."
+    },
+    "day12.rpy:769:14": {
+      "id": "day12.rpy:769:14",
+      "reason": "The source leaves the juncture between the silent ceremony and the subsequent speech unresolved. The candidate faithfully supplies no time for the speech."
+    },
+    "day14.rpy:882:6": {
+      "id": "day14.rpy:882:6",
+      "reason": "Астратарус is the only source occurrence. The apposition establishes the command role, while the term may be a personal name or title. The transliteration and apposition carry both readings."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The source explicitly has Shexadu run until he goes mad, then at day16.rpy:1259:14 has the gods keep him sane. Both claims and the plural forests remain in Bulgarian."
+    },
+    "day16.rpy:1432:6": {
+      "id": "day16.rpy:1432:6",
+      "reason": "The source phrase en la tierra leaves the exact habitat unresolved. Neither the Osgok glossary nor the later statement about their diet establishes underground habitation."
+    },
+    "day18.rpy:306:6": {
+      "id": "day18.rpy:306:6",
+      "reason": "The source gives an indefinite request to find something else to eat, followed by the plural son muy ricos. The candidate appropriately leaves the plural referent unresolved."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source leaves the person who feels the tickle implicit. Day19.rpy:2118:6 suggests Dax’s experience without settling the attribution. The impersonal Bulgarian preserves the ambiguity and avoids adding numbness."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The speaker using the protected nnn code is unconfirmed in the pinned glossary. Preserve the anonymous attribution and the established return-home wording."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "The first-person claim of killing the reptile conflicts with the explicit finishing blow by Dax at day22.rpy:203:5. Both rows are present and the Bulgarian preserves their separate agents."
+    },
+    "day24.rpy:3:5": {
+      "id": "day24.rpy:3:5",
+      "reason": "The Day 24 recap explicitly counts 24 days surviving on the island although departure begins in Day 23. Preserve the stated figure and the company of the enemy pilot. The intended counting convention remains unresolved."
+    },
+    "day24.rpy:1947:7": {
+      "id": "day24.rpy:1947:7",
+      "reason": "The reported intelligence and later radio connection support interception. The source verb also allows interference and leaves any additional jamming unconfirmed."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "Unidad carmesí and Escuadrón Escarlata at day26.rpy:1180:8 are distinct source labels. Their possible identity is unresolved. The Bulgarian retains Пурпурното подразделение and Алената ескадрила separately."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The Spanish comparison ends after como si fuese with no recoverable comparison object. The Bulgarian leaves the comparison open."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Preserve the explicitly requested Red 2. The source uses the protected Angel-linked a code and the cangel scene staging while addressing the call sign assigned to Angel at day26.rpy:1538:7. The intended attribution is unresolved."
+    },
+    "day26.rpy:4397:5": {
+      "id": "day26.rpy:4397:5",
+      "reason": "The previous row establishes the protagonist’s sleeplessness, but the following modifier does not grammatically name who tossed and turned. The candidate leaves the participant unstated."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The protected l code normally names Lydia, yet the surrounding instruction and takeoff are Li’s. The feminine readiness report fits either and adds neither name. Attribution remains a source issue."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The Spanish trails off after a redundant reference to making movements. There is no further description to recover. The candidate keeps both the coordination and the unfinished phrase."
+    },
+    "day29.rpy:593:6": {
+      "id": "day29.rpy:593:6",
+      "reason": "This hum is coded as Dax while the scene immediately has Sam answer and look for the book. Keep the speaker code and attribution-free text pending a source decision."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The offer is coded as Dax, but at day29.rpy:598:5 Sam begins moving books in his library and then speaks. The Bulgarian adds no name and preserves the mismatch."
+    },
+    "day29.rpy:1246:6": {
+      "id": "day29.rpy:1246:6",
+      "reason": "Dax raises the training idea anew despite the Day 28 spear and broom-handle discussion and prior practice. The candidate faithfully leaves the chronology unsettled."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The prior statement describes a newborn and this caption names a fetus. Both explicit descriptions survive in Bulgarian. The source mismatch remains."
+    },
+    "day29.rpy:1585:6": {
+      "id": "day29.rpy:1585:6",
+      "reason": "The earlier promise names the island as their home, while this line names the place where Dax grew up with his grandmother. Their relation is unstated and the candidate supplies no location."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "The same guard says Кеалиус here and Каелиус at day30.rpy:59:12. The pinned father entry records both forms and establishes no preferred spelling. The candidate preserves both."
+    },
+    "day18.rpy:129:10": {
+      "id": "day18.rpy:129:10",
+      "reason": "The source here says last night and the alternate branch repeats it at day18.rpy:195:6. Day 17 explicitly calls the earlier encounter morning at day17.rpy:883:5, which is outside the packets. Keep all stated times pending clarification."
+    },
+    "day23.rpy:147:5": {
+      "id": "day23.rpy:147:5",
+      "reason": "The source explicitly calls this weapon a rifle. The closure also includes the earlier small pistol at day2.rpy:34:5 and the Day 12 rifle at day12.rpy:336:5. The continuity and identity of the weapon remain unresolved."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The pinned Sam-door plan at day23.rpy:579:6 confirms the narration’s claim at day23.rpy:566:5. Prior asset evidence did not make a name or rank legible. The translated claim matches the script, and artwork verification is unrun."
+    },
+    "day24.rpy:2007:8": {
+      "id": "day24.rpy:2007:8",
+      "reason": "The speaker after the shot uses the same generic protected code as the earlier woman and other federal voices. The unit speaks in the third person and the candidate preserves the unresolved voice identity."
+    },
+    "day26.rpy:772:5": {
+      "id": "day26.rpy:772:5",
+      "reason": "The first line describes the returning candidates and completed task. The next report at day26.rpy:782:6 counts three and Shin says two fell behind at day26.rpy:791:7 and day26.rpy:792:7. The initial plural can refer to the first group and should carry no invented total."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The script calls Dan teniente here and teniente segundo at day26.rpy:959:6. The distinction is explicit and the candidate correctly preserves it. Later cabo addresses are a separate source surface."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "The instruction literally has des luz verde, while the following action shows the instructor giving the actual cue at day27.rpy:1500:6. При зелен сигнал preserves the cue without assigning its source."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The previous chapter shows intimate scenes in both the active and passive branches, including day27.rpy:2091:9 and day27.rpy:2200:9, and both lead to Day 28. The source here says they could not do it last night. Keep this line as authored while the route chronology remains unresolved."
+    },
+    "day29.rpy:1756:5": {
+      "id": "day29.rpy:1756:5",
+      "reason": "The source has Dax remove his helmet at day29.rpy:1725:5 and again after the transition to the bedroom. No re-donning is stated in between. Keep both removals and leave the continuity question open."
+    },
+    "script.rpy:2159:6": {
+      "id": "script.rpy:2159:6",
+      "reason": "The source interpolates the trimmed input before it checks for a blank value and supplies the fallback at script.rpy:2162:20. Both Играч strings agree and the interpolation is exact. The original ordering can still produce a blank early greeting."
+    }
+  }
+}

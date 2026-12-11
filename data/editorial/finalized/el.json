@@ -1,0 +1,305 @@
+{
+  "game": "Sky Division",
+  "version": "18.0",
+  "sourceLocale": "es-419",
+  "targetLocale": "el",
+  "status": "editorially-accepted",
+  "sourceInventorySHA256": "cb9bc08acdb030f0f87bf8de1850344d4ae0d0d9d213834b8f87a3362c4a1a03",
+  "nativeBindingsSHA256": "4c3cbd0b9613076b0f9cf6676b9a36385817fd3c1a6e6ac87266fb5fa14be480",
+  "glossarySHA256": "24f2dd298bfa626566bf681e7abaad06933a9493afc6639b9c2150800d246a71",
+  "initialCorpusSHA256": "33c985e3cabf3690520685bbf098e58f943aad0893ca22a711d2413cb6e36a24",
+  "candidateCorpusSHA256": "d532a879dd353bfe87e1ed01c759c429ebce88c948c1bfd5be90da6d5ddb4d2c",
+  "displayMappingsSHA256": "faf1288b3242521a7740bb0406059d9ad9e9f255969a4c5c1472dccebf6bf7b1",
+  "initialSemanticReport": "data/editorial/proof-remaining-20261212/el.json",
+  "initialSemanticReportSHA256": "636243c7f2ca716466f131445718be8cbb801cf9938f48a4a469d88aa5f7b555",
+  "nativeExportManifestSHA256": "2708ee765f8a47aa180fc9eba0efb5b6b594acefe2b1d9cc2bce93d0947735c4",
+  "cycle": 4,
+  "closureManifestSHA256": "446c4b19782b093863fca8c4c12f0a9fe0f5893bd15ef654296e9727f66d311a",
+  "reviewer": {
+    "threadId": "01a26742-c307-7be0-95fa-dd7cebfc83a1",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium"
+  },
+  "independentReview": {
+    "receipt": {
+      "closureSHA256": "446c4b19782b093863fca8c4c12f0a9fe0f5893bd15ef654296e9727f66d311a",
+      "corpusSHA256": "d532a879dd353bfe87e1ed01c759c429ebce88c948c1bfd5be90da6d5ddb4d2c",
+      "reviewedRows": 15,
+      "outcome": "clean",
+      "regressions": [
+        "Reviewed seven edited spear references and eight listed dependencies. Λόγχη is consistent with the pinned Greek glossary usage and correctly inflected. The broom referent, exchange and instruction sequence, speaker labels, identity and gender cues, and stutter are preserved. No placeholders or markup occur in these rows.",
+        "Carried forward five display mappings from display.json. The current display mappings hash matches the recorded displaySHA256 faf1288b3242521a7740bb0406059d9ad9e9f255969a4c5c1472dccebf6bf7b1.",
+        "Carried forward the name-input evidence. Cycle 03 and cycle 04 player-input.patch files match SHA-256 ef7c5269138ee183cf9ebcef075578d27d1a11fdb2dd7931f87a07bb1726f878.",
+        "Other unchanged rows, resources and regressions retain their prior receipts. Base-engine behavior, runtime, compilation and visual checks were not run in this text-only review."
+      ]
+    },
+    "receiptSHA256": "d1cec60dfc11d75a238f979f44c9359efcd82787c5d97d91044476045bdb7508",
+    "reviewedIds": [
+      "day28.rpy:185:6",
+      "day28.rpy:521:6",
+      "day28.rpy:529:6",
+      "day28.rpy:625:6",
+      "day28.rpy:628:6",
+      "day28.rpy:643:6",
+      "day28.rpy:646:6",
+      "day28.rpy:649:6",
+      "day28.rpy:652:6",
+      "day28.rpy:655:6",
+      "day28.rpy:656:6",
+      "day28.rpy:713:6",
+      "day28.rpy:728:6",
+      "day28.rpy:731:6",
+      "day28.rpy:734:6"
+    ],
+    "packetReceipts": {
+      "001.json": {
+        "SHA256": "4a423d8c86dcf69448f07ef52e9f7a6e5ca5b5af431b7033082807dc09ce837c",
+        "reviewedRows": 15
+      }
+    },
+    "displayReceiptSHA256": "a5e5da7f5ce2f60f55344f7a474e06a58c8278d49b3cc0fc7814f830fb643f21",
+    "checks": "15 closure rows, five display mappings, 0 findings"
+  },
+  "sourceUncertainties": [],
+  "technical": {
+    "staticNativeExportsByteIdentical": true,
+    "runtime": "unrun-on-final-corpus",
+    "visual": "unrun-on-final-corpus"
+  },
+  "cycleHistory": [
+    {
+      "cycle": 1,
+      "closureManifestSHA256": "4e914c8f5ca419a220fc94d489aebf2306819a1260e0ac839cf706e1eb613c54",
+      "candidateCorpusSHA256": "200e5709549cbaadf8ff89f732b81d8bfe7149701af46f906c6566aad02a418f",
+      "adjudicationSHA256": "feb9baa85ec06c82c3d02c130828a477f5b729f4a4e9e2ad2be79c7a0d259daf",
+      "coverage": {
+        "initialClosure": 3917
+      }
+    },
+    {
+      "cycle": 2,
+      "closureManifestSHA256": "ca6f2a45d851ed2f5197fe0c84521f6861b6e32b2806b5ed2b8b3aaf04607ebb",
+      "candidateCorpusSHA256": "24d9f5550c3102e955e53dfc8ec39558ea73b99bb4f13d27da3d07ddd1bf7f10",
+      "adjudicationSHA256": "ce8d313db75e4831b020dded1e6b243d00dd8a18e94fd56d7df8f78863777f8a",
+      "coverage": {
+        "corrected": 292,
+        "new": 109,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 401
+      }
+    },
+    {
+      "cycle": 3,
+      "closureManifestSHA256": "01122f894da70fd5ecedb8651101039bcda1fa19ad97219c856e31d5855082a5",
+      "candidateCorpusSHA256": "76937bfaf515d3b1114dab522c64866070742c37a4f1901e7588383711c31467",
+      "adjudicationSHA256": "0e8157b225006ecfaa557a160bd5a679fd2cf4f9d926439d0582628bd118d3b0",
+      "coverage": {
+        "corrected": 4,
+        "new": 25,
+        "removed": 3,
+        "explicitlyInvalidated": 1,
+        "review": 30
+      }
+    },
+    {
+      "cycle": 4,
+      "closureManifestSHA256": "446c4b19782b093863fca8c4c12f0a9fe0f5893bd15ef654296e9727f66d311a",
+      "candidateCorpusSHA256": "d532a879dd353bfe87e1ed01c759c429ebce88c948c1bfd5be90da6d5ddb4d2c",
+      "adjudicationSHA256": "dd593ea09dcaa25c05dd0754f6b8f476e4488845c4bcfd329acda84b725f49f1",
+      "coverage": {
+        "corrected": 7,
+        "new": 8,
+        "removed": 0,
+        "explicitlyInvalidated": 0,
+        "review": 15
+      }
+    }
+  ],
+  "sourceDispositions": {
+    "script.rpy:2148:11": {
+      "id": "script.rpy:2148:11",
+      "reason": "The script switches from Marius speaking in the first person at script.rpy:2146–2147 to third-person su. Whose Twitter and Fiverr accounts these are remains unspecified. The Greek preserves that shift."
+    },
+    "script.rpy:2296:5": {
+      "id": "script.rpy:2296:5",
+      "reason": "The original attributes a sound to the warning lights. It does not establish a separate warning tone or a separate illumination event. Preserve the anomaly and the simultaneous lock and launch."
+    },
+    "day3.rpy:112:10": {
+      "id": "day3.rpy:112:10",
+      "reason": "The malformed phrase llenador de proteína cannot identify a particular ration format. Day3.rpy:119:17 lists bars, soup and recycled water, so the broad protein-ration wording remains defensible."
+    },
+    "day5.rpy:137:9": {
+      "id": "day5.rpy:137:9",
+      "reason": "The source says five days explicitly, despite the Day 5 heading and the crash occurring before the Day 2 heading. The exact elapsed time is unresolved. Preserve the numeral."
+    },
+    "day8.rpy:157:6": {
+      "id": "day8.rpy:157:6",
+      "reason": "The original uses the named d binding for one ellipsis amid anonymous nn lines before the introduction. Preserve the binding and do not infer whether the early label was intended."
+    },
+    "day8.rpy:204:21": {
+      "id": "day8.rpy:204:21",
+      "reason": "The original narration names Dax here and at day8.rpy:251:13, with d at day8.rpy:213:22. The frozen text follows those exact reveal beats, even though they precede the explicit self-introduction."
+    },
+    "day9.rpy:509:5": {
+      "id": "day9.rpy:509:5",
+      "reason": "The second sentence is incomplete. Prior island branches already allow eating soup and other foods, so do not infer the exact period or exclusivity of the Federation rations."
+    },
+    "day10.rpy:258:7": {
+      "id": "day10.rpy:258:7",
+      "reason": "The silent beat uses the anonymous nn source binding after Dax's introduction. The neighboring conversation suggests Dax, but the script supplies no explicit identification for this beat. Preserve the binding and ellipsis."
+    },
+    "day10.rpy:427:6": {
+      "id": "day10.rpy:427:6",
+      "reason": "Original day10.rpy:427 reads no adoctrinan. The following doctrine and sacrifice lines strongly support a possible nos typo, but the intended polarity remains unconfirmed. Greek currently preserves the visible negation."
+    },
+    "day11.rpy:164:13": {
+      "id": "day11.rpy:164:13",
+      "reason": "The source clause is malformed and does not establish the exact movement or sense of hunda. The edited line preserves the explicit buttock and removes the added softness."
+    },
+    "day12.rpy:336:5": {
+      "id": "day12.rpy:336:5",
+      "reason": "The original calls the weapon a rifle here and a small pistol at day2.rpy:34:5, with no explicit swap explaining it. Preserve the two source weapon terms."
+    },
+    "day14.rpy:882:6": {
+      "id": "day14.rpy:882:6",
+      "reason": "Present comanda is embedded in a past account. The candidate preserves the tense shift pending confirmation of Astratarus's timeline."
+    },
+    "day16.rpy:1254:14": {
+      "id": "day16.rpy:1254:14",
+      "reason": "The account says Shexadu lost his sanity here yet was kept sane by the gods at day16.rpy:1259:14. Both statements remain in the source."
+    },
+    "day19.rpy:1600:6": {
+      "id": "day19.rpy:1600:6",
+      "reason": "No puede que sea una casualidad is malformed. It may signal certainty or only a suspicion. The Greek preserves a hesitant reading; either strength of claim remains unconfirmed."
+    },
+    "day19.rpy:2117:6": {
+      "id": "day19.rpy:2117:6",
+      "reason": "The source leaves the experiencer of the tickle unstated. The edited wording keeps the effect without assigning it to Dax or the protagonist."
+    },
+    "day20.rpy:757:8": {
+      "id": "day20.rpy:757:8",
+      "reason": "The nnn voice remains unidentified, and casa has no named destination. Γύρνα σπίτι matches the glossary's preserved callback without naming either."
+    },
+    "day22.rpy:331:6": {
+      "id": "day22.rpy:331:6",
+      "reason": "Original day22.rpy gives this first-person line to m in a Dax exchange where Dax dealt the fatal blow. The source also distinguishes a potential mother from her young, so the exact referent and whether m is a speaker-tag error remain unresolved. Keep the source assignment and first person."
+    },
+    "day24.rpy:1704:7": {
+      "id": "day24.rpy:1704:7",
+      "reason": "The candidate's τον preserves the ambiguity of traerlo between lieutenant and commander. Day24.rpy:1774:6 establishes the lieutenant goes to get the commander, giving the mission context without forcing the earlier pronoun."
+    },
+    "day26.rpy:797:5": {
+      "id": "day26.rpy:797:5",
+      "reason": "Un par de minutos can be an approximate short interval. Day26.rpy:810:6 says almost four minutes. Keep both distinct source time statements."
+    },
+    "day26.rpy:1162:6": {
+      "id": "day26.rpy:1162:6",
+      "reason": "Unidad carmesí precedes the announcement of Escuadrón Escarlata at day26.rpy:1180:8. The source does not settle whether this is a former or alternate name, a different unit, or inconsistent wording. Retain Πορφυρή Μονάδα at the unique anchor and Άλικη Μοίρα at the explicit introduction."
+    },
+    "day26.rpy:1673:7": {
+      "id": "day26.rpy:1673:7",
+      "reason": "Trist uses the masculine señor to address Angel; her gender is explicit in this part of the memory. The reason for the marked address is unresolved, so the source form remains."
+    },
+    "day26.rpy:2123:5": {
+      "id": "day26.rpy:2123:5",
+      "reason": "The unfinished simile ends at como si fuese. The candidate retains the cutoff and leaves the comparison unnamed."
+    },
+    "day26.rpy:2463:6": {
+      "id": "day26.rpy:2463:6",
+      "reason": "Speaker a is Angel in this scene and Angel has previously been assigned Red 2, yet the Spanish explicitly addresses Red 2 here. Preserve Κόκκινο 2 and the source speaker binding pending adjudication."
+    },
+    "day26.rpy:3185:6": {
+      "id": "day26.rpy:3185:6",
+      "reason": "The explicit masculine señor repeats the unusual address to Angel at day26.rpy:1673:7. Preserve the marked address and the feminine dialogue and narration elsewhere."
+    },
+    "day26.rpy:5411:6": {
+      "id": "day26.rpy:5411:6",
+      "reason": "The protagonist's malformed claim of hundreds is immediately narrowed by Manfred to 191 at day26.rpy:5417:8. The candidate preserves both figures and the correction."
+    },
+    "day27.rpy:1499:6": {
+      "id": "day27.rpy:1499:6",
+      "reason": "The original tags the ready response as l (Lydia), while the simulator action at day27.rpy:1501:5 explicitly names Li. Both women fit the wording Ε-είμαι έτοιμη. Preserve the attribution and report the apparent source binding error."
+    },
+    "day27.rpy:1500:6": {
+      "id": "day27.rpy:1500:6",
+      "reason": "The instructor audibly provides Τώρα! here; the earlier day27.rpy:1495:6 literally says the trainee gives the green light. Preserve the conflicting cues pending source adjudication."
+    },
+    "day28.rpy:111:6": {
+      "id": "day28.rpy:111:6",
+      "reason": "The exact previous-night denial conflicts with the completed encounter on the active sex3 branch in the original Day 27 script (roughly lines 2073–2258). Preserve the source chronology pending resolution."
+    },
+    "day28.rpy:660:5": {
+      "id": "day28.rpy:660:5",
+      "reason": "The original stops after realizando movimientos. The following dialogue starts a separate image of dancing with the weapon and does not complete the missing narration. Keep the cutoff."
+    },
+    "day29.rpy:596:6": {
+      "id": "day29.rpy:596:6",
+      "reason": "The original tags this line and day29.rpy:593:6 as d, while the visible action and following narration place Sam at the bookshelf. The text can be spoken by either. No rebinding is proposed."
+    },
+    "day29.rpy:1258:6": {
+      "id": "day29.rpy:1258:6",
+      "reason": "Day 28 shows Dax already obtaining broom handles and practicing with them (day28.rpy:595:5–707:5). His new request for a staff has no explicit explanation in the source. Preserve the request."
+    },
+    "day29.rpy:1436:6": {
+      "id": "day29.rpy:1436:6",
+      "reason": "The preceding line describes newborns, and this line describes the same image as a fetus. Both descriptions remain explicit, as in the original."
+    },
+    "day30.rpy:221:12": {
+      "id": "day30.rpy:221:12",
+      "reason": "Day30.rpy:59:12 spells the father's name Kaelius and this line Kealius. Both point to the same father in the scene, but no single spelling is established. The candidate retains distinct renderings."
+    },
+    "screens.rpy:1046:17": {
+      "id": "screens.rpy:1046:17",
+      "reason": "The Spanish Page Up/Down captions are reversed relative to the adjacent functions. The installed 00keymap.rpy statically binds Page Up to rollback and Page Down to rollforward, matching the Greek labels at both rows."
+    },
+    "plantitas/plantitas8.rpy:15:17": {
+      "id": "plantitas/plantitas8.rpy:15:17",
+      "reason": "The first-taste route can show this narration and the identical unconditional line at plantitas/plantitas8.rpy:17:13. The duplicate and its branch placement come from the source; the candidate preserves both."
+    },
+    "day23.rpy:566:5": {
+      "id": "day23.rpy:566:5",
+      "reason": "The original narration says the door carries Sam’s name and rank. The pinned asset plan (day23.rpy:564; script.rpy:435) records no legible plaque and unresolved keypad marks. Preserve the narrative text. Its depiction remains unverified."
+    },
+    "day24.rpy:2111:6": {
+      "id": "day24.rpy:2111:6",
+      "reason": "Missing dependency day24.rpy:2109:6. The immediate question ¿Ella? supplies the feminine callback, and day24.rpy:2107:6 supplies the FTB Κατιούσα referent. Both are outside the numbered closure. Static inspection of the exchange supports preserving the echo without naming Lydia."
+    },
+    "day26.rpy:52:5": {
+      "id": "day26.rpy:52:5",
+      "reason": "Missing closure dependency at day26.rpy:51:5. The preceding sentence supplies the anatomical antecedent (Dax's own) and the feminine Greek noun required by τη in this row. It is present in the original script and frozen edited Day 26 file, but absent from the numbered packets. Context confirms the current pronoun; this antecedent was outside counted coverage."
+    },
+    "day26.rpy:260:6": {
+      "id": "day26.rpy:260:6",
+      "reason": "Missing split dependency day26.rpy:256:6. Sam stops at esas best-, Dax reacts in day26.rpy:257:6, then Sam substitutes Contra los Kerghas at this anchor. Include the interrupted first half to verify that the candidate resumes the same syntactic construction and that the insult is truncated before the species name."
+    },
+    "day26.rpy:381:6": {
+      "id": "day26.rpy:381:6",
+      "reason": "The same source code a is used for Antoine here and for Angel in the flashback. The frozen translation preserves a as authored, whose generic speaker label remains Άγγελος. The dialogue identifies Antoine independently; resolving the code collision would require a source/binding change."
+    },
+    "day26.rpy:897:6": {
+      "id": "day26.rpy:897:6",
+      "reason": "The source calls Dan teniente here, teniente segundo at day26.rpy:959:6, and cabo at day27.rpy:565:6, :632:6 and :637:6. All three distinctions are explicit and retained. The script does not explain the rank variation."
+    },
+    "day26.rpy:6019:6": {
+      "id": "day26.rpy:6019:6",
+      "reason": "The flashback shows a visual disappearance but ya no estaba supplies no subject. Keep the omission rather than naming Angela from the adjacent context."
+    },
+    "day29.rpy:352:6": {
+      "id": "day29.rpy:352:6",
+      "reason": "The original has the protagonist answer Lydia with señor despite her explicitly feminine rank and speaker identity. Keep the source address as printed. The script does not explain the mismatch."
+    },
+    "script.rpy:2648:5": {
+      "id": "script.rpy:2648:5",
+      "reason": "Missing dependency script.rpy:2647:5. The previous thermal-blanket narration supplies the referent and feminine agreement for μία. The original script supplies the context, but the previous row is outside the numbered coverage."
+    },
+    "tl/None/common.rpym:1090:9": {
+      "id": "tl/None/common.rpym:1090:9",
+      "reason": "00gamepad.rpy supplies the unlocalized strings button and axis as kind, and raw controller identifiers as control. The caption can be corrected while retaining the variables. Greek localization of those injected values would need a separate consumer change."
+    },
+    "day27.rpy:1495:6": {
+      "id": "day27.rpy:1495:6",
+      "reason": "The source mixes singular and plural address and says the trainee gives the green light, but the instructor says ¡Ahora! at day27.rpy:1500:6. The wording preserves the source split; actual cue authority is unresolved."
+    }
+  }
+}
