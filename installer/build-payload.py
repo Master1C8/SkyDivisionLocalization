@@ -105,14 +105,14 @@ def fonts_for(locale, code, targets, styles, coverage):
 
 
 def install_menu(languages):
-    # These styles are independent of the language active before opening the chooser.
+    # Autonyms and their fonts are independent of the active language.
     official = [("Español", "espanol", ("dejavu", 0)),
                 ("العربية", "arabe", ("dejavu", 0))]
     rows = official + [(name, languages[tag], PREFERRED.get(tag, ("dejavu", 0)))
                        for tag, name in NAMES.items()]
     buttons = [
         f"                textbutton {name!r} action [Hide('vn_sky_languages'), Language({code!r})]"
-        f" text_font {font_name(face)!r} text_size 36 xsize 450"
+        f" substitute False text_font {font_name(face)!r} text_size 36 xsize 450"
         for name, code, face in rows
     ]
     return ("screen vn_sky_languages():\n"
