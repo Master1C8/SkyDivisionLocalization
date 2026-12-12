@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the Sky Division 18 macOS payload from accepted editable language files."""
+"""Rebuild the Sky Division 18 payload from accepted editable language files."""
 
 import gzip
 import io
@@ -58,15 +58,15 @@ def encoded(value):
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
 
 
-def font_name(face):
+def font_name(face, font_paths):
     key, index = face
-    return f"{index}@vn_sky_{key}{Path(FONTS[key]).suffix}"
+    return f"{index}@vn_sky_{key}{Path(font_paths[key]).suffix}"
 
 
-def font_coverage(game):
+def font_coverage(game, font_paths, preferred):
     coverage = {}
-    for key, index in sorted({*PREFERRED.values(), ("dejavu", 0), ("fallback", 0)}):
-        path = game / FONTS[key]
+    for key, index in sorted({*preferred.values(), ("dejavu", 0), ("fallback", 0)}):
+        path = game / font_paths[key]
         output = subprocess.check_output(
             ["fc-query", "-i", str(index), "--format", "%{charset}", path], text=True
         )
@@ -78,10 +78,10 @@ def font_coverage(game):
     return coverage
 
 
-def fonts_for(locale, code, targets, styles, coverage):
+def fonts_for(locale, code, targets, styles, coverage, font_paths, preferred):
     faces = [("dejavu", 0), ("fallback", 0)]
-    if locale in PREFERRED:
-        faces.insert(0, PREFERRED[locale])
+    if locale in preferred:
+        faces.insert(0, preferred[locale])
     required = set(range(32, 127))
     for value in [*targets, NAMES[locale]]:
         visible = re.sub(r"\{[^{}]*\}|\[[^\[\]]*\]", "", value)
@@ -97,22 +97,22 @@ def fonts_for(locale, code, targets, styles, coverage):
         else:
             runs.append([face, point, point])
     variable = f"vn_sky_font_{code}"
-    lines = [f"    {variable} = FontGroup().add({font_name(faces[0])!r}, None, None)"]
-    lines.extend(f"    {variable}.add({font_name(face)!r}, {low}, {high})"
+    lines = [f"    {variable} = FontGroup().add({font_name(faces[0], font_paths)!r}, None, None)"]
+    lines.extend(f"    {variable}.add({font_name(face, font_paths)!r}, {low}, {high})"
                  for face, low, high in runs)
     lines.extend(f"\ntranslate {code} style {style}:\n    font {variable}" for style in styles)
     return ("init -1 python:\n" + "\n".join(lines) + "\n").encode()
 
 
-def install_menu(languages):
+def install_menu(languages, font_paths=FONTS, preferred=PREFERRED):
     # Autonyms and their fonts are independent of the active language.
     official = [("Español", "espanol", ("dejavu", 0)),
                 ("العربية", "arabe", ("dejavu", 0))]
-    rows = official + [(name, languages[tag], PREFERRED.get(tag, ("dejavu", 0)))
+    rows = official + [(name, languages[tag], preferred.get(tag, ("dejavu", 0)))
                        for tag, name in NAMES.items()]
     buttons = [
         f"                textbutton {name!r} action [Hide('vn_sky_languages'), Language({code!r})]"
-        f" substitute False text_font {font_name(face)!r} text_size 36 xsize 450"
+        f" substitute False text_font {font_name(face, font_paths)!r} text_size 36 xsize 450"
         for name, code, face in rows
     ]
     return ("screen vn_sky_languages():\n"
@@ -149,7 +149,7 @@ def navigation(source):
     return updated
 
 
-def assemble(source, stage):
+def assemble(source, stage, font_paths=FONTS, preferred=PREFERRED, *, windows=False):
     game = source / GAME
     inventory_path, bindings_path = stage / "inventory.json", stage / "bindings.json"
     run(sys.executable, "-B", TOOLS / "inventory.py", source, inventory_path)
@@ -169,10 +169,9 @@ def assemble(source, stage):
     russian_files = PATCH["verified_native_manifest"](russian)["files"]
     files = {str(GAME / name): (russian / name).read_bytes()
              for name in russian_files if name != "activation.json"}
-    coverage = font_coverage(game)
+    coverage = font_coverage(game, font_paths, preferred)
     layers = [russian]
     languages = {"ru": "ruso"}
-    cases = read(ROOT / "data/special-scenes.json")
     for locale in NAMES:
         folder = ROOT / "locales" / locale
         acceptance = review if locale == "ru" else read(EDITORIAL / "finalized" / f"{locale}.json")
@@ -190,7 +189,7 @@ def assemble(source, stage):
         targets = [value for path in folder.glob("[0-9]*.json") for value in read(path).values()]
         targets.extend(read(folder / "display-mappings.json")["hunt-result"].values())
         files[str(GAME / f"tl/{code}/zz_skydiv_fonts.rpy")] = fonts_for(
-            locale, code, targets, activation["fontStyles"], coverage
+            locale, code, targets, activation["fontStyles"], coverage, font_paths, preferred
         )
         if locale == "fa":
             layout_path = str(GAME / f"tl/{code}/zz_skydiv_layout.rpy")
@@ -236,7 +235,7 @@ def assemble(source, stage):
                    input=PATCH["player_input_patch"](game, inventory_path, layers), check=True)
     for path in edited.rglob("*.rpy"):
         files[str(GAME / path.relative_to(edited))] = path.read_bytes()
-    files[str(GAME / "zz_skydivision_languages.rpy")] = install_menu(languages)
+    files[str(GAME / "zz_skydivision_languages.rpy")] = install_menu(languages, font_paths, preferred)
     files[str(GAME / "zz_skydivision_vn_config.rpy")] = (
         'define config.default_language = "ruso"\n'
         'define config.enable_language_autodetect = False\n'
@@ -246,11 +245,12 @@ def assemble(source, stage):
     ).encode()
     if files[str(GAME / "screens.rpy")].count(b'Language("ruso")'):
         raise ValueError("The obsolete Russian quick button survived")
-    plist_path = "Contents/Info.plist"
-    plist = plistlib.loads((source / plist_path).read_bytes())
-    plist["CFBundleIdentifier"] = "fun.vnrevival.skydivision.localized"
-    plist["CFBundleName"] = "Sky Division"
-    files[plist_path] = plistlib.dumps(plist)
+    if not windows:
+        plist_path = "Contents/Info.plist"
+        plist = plistlib.loads((source / plist_path).read_bytes())
+        plist["CFBundleIdentifier"] = "fun.vnrevival.skydivision.localized"
+        plist["CFBundleName"] = "Sky Division"
+        files[plist_path] = plistlib.dumps(plist)
     pinned = {
         str(GAME / item["path"]): item["sha256"] for item in inventory["files"]
     }
@@ -264,12 +264,14 @@ def assemble(source, stage):
         str(relative) for path in inventory["files"]
         if (source / (relative := GAME / f"{path['path']}c")).is_file()
     }
-    for relative in scaffold | compiled | {plist_path, str(GAME.parent / "renpy/common/DejaVuSans.ttf")}:
+    extras = {str(GAME.parent / "renpy/common/DejaVuSans.ttf")}
+    extras.add(str(GAME.parent / "skydivision.exe") if windows else plist_path)
+    for relative in scaffold | compiled | extras:
         pinned[relative] = DIGEST((source / relative).read_bytes())
     unexpected = [path for path in files.keys() - pinned.keys() if (source / path).exists()]
     if unexpected:
         raise ValueError(f"Unexpected preexisting files: {unexpected}")
-    links = {str(GAME / f"vn_sky_{key}{Path(value).suffix}"): value for key, value in FONTS.items()}
+    links = {str(GAME / f"vn_sky_{key}{Path(value).suffix}"): value for key, value in font_paths.items()}
     return files, {
         "baseFiles": pinned, "files": {name: DIGEST(blob) for name, blob in files.items()},
         "removals": sorted(scaffold - files.keys()), "fontLinks": links, "languages": languages,

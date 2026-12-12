@@ -56,6 +56,28 @@ StardewTranslationInstaller revision
 bundle discovery, verified Ren’Py payload, staging destination, launch target
 and native language menu. The original game is a build and installation input.
 
+## Windows language installer
+
+Extract the published Windows ZIP and open **Sky Division Language Installer.exe**.
+The supported original is the developer's Sky Division 18.0 PC bundle
+(`skydivision-18-pc.zip`). If discovery fails, select the folder that contains
+`skydivision.exe`. The installer verifies the original scripts and creates a separate
+copy in `%LOCALAPPDATA%\VN Revival\Sky Division`. Choose **Languages** in the game
+to switch languages. The localized copy uses its own Ren’Py save profile.
+
+The x64 installer reuses the native window and PowerShell handoff from
+StardewTranslationInstaller revision `f873861f909895e92f0b49091b374b8ac2900e54`.
+It uses the same accepted translation inputs and locale picker as the macOS release.
+Windows builds require the MinGW-w64 cross-compiler and resource compiler,
+Python 3 and Fontconfig. The Windows build recipe fetches and verifies the
+open font dependencies recorded in `installer/windows/font-pins.json`.
+The original PC archive used for this build has SHA-256
+`9babe3935f544c3f9d58b0fe53e5beb868253b8a49d20445689f537b242911b6`.
+
+```sh
+installer/build-release.sh --windows /path/to/skydivision-18-pc
+```
+
 ## Local macOS build
 
 Rebuild from the original 18.0 app into a new output path.

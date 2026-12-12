@@ -1,8 +1,13 @@
 #!/bin/zsh
 set -euo pipefail
 
+platform=macos
+if [[ "${1:-}" == --windows ]]; then
+  platform=windows
+  shift
+fi
 if (( $# != 1 )); then
-  print -u2 'Usage: installer/build-release.sh /path/to/original/skydivision.app'
+  print -u2 'Usage: installer/build-release.sh [--windows] original-game-path'
   exit 2
 fi
 source_game="${1:A}"
@@ -37,24 +42,30 @@ fi
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' installer/Info.plist)"
 [[ "$version" == <->.<-> || "$version" == <->.<->.<-> ]]
 destination="$project/dist"
-archive_name="Sky Division Language Installer $version macOS.zip"
+archive_platform=macOS
+[[ "$platform" == windows ]] && archive_platform=Windows
+archive_name="Sky Division Language Installer $version $archive_platform.zip"
 archive="$destination/$archive_name"
 mkdir -p "$destination"
 staging="$(mktemp -d "$destination/.skydivision-release.XXXXXXXX")"
 trap 'rm -rf -- "$staging"' EXIT
-app_name='Sky Division Language Installer.app'
-
-"$project/installer/build-app.sh" "$source_game" "$staging"
+if [[ "$platform" == windows ]]; then
+  "$project/installer/build-windows.sh" "$source_game" "$staging"
+  archive_entries=('Sky Division Language Installer.exe' Resources README.txt)
+else
+  "$project/installer/build-app.sh" "$source_game" "$staging"
+  archive_entries=('Sky Division Language Installer.app')
+fi
 if [[ "$(git rev-parse HEAD)" != "$commit" || -n "$(git status --porcelain=v1)" ]]; then
   print -u2 'The checkout changed during the release build.'
   exit 1
 fi
-jq -n --arg version "$version" --arg repositoryUrl "$repo_url" --arg sourceCommit "$commit" \
-  '{schemaVersion:1,gameSlug:"sky-division",platform:"macos",$version,$repositoryUrl,$sourceCommit,sourceTreeClean:true}' \
+jq -n --arg platform "$platform" --arg version "$version" --arg repositoryUrl "$repo_url" --arg sourceCommit "$commit" \
+  '{schemaVersion:1,gameSlug:"sky-division",$platform,$version,$repositoryUrl,$sourceCommit,sourceTreeClean:true}' \
   > "$staging/vnrevival-release.json"
 (
   cd "$staging"
-  /usr/bin/zip -qry "$archive_name" "$app_name" vnrevival-release.json
+  /usr/bin/zip -qry "$archive_name" "${archive_entries[@]}" vnrevival-release.json
   /usr/bin/unzip -tq "$archive_name"
   /usr/bin/unzip -p "$archive_name" vnrevival-release.json | cmp - vnrevival-release.json
 )
