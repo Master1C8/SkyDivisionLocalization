@@ -1,12 +1,12 @@
 Sky Division Language Installer for Windows
 VN Revival 1.1
 
-Requires Windows 10 or 11 and the original Sky Division 18.0 PC game from
-https://mariusaxe.itch.io/sky-division (skydivision-18-pc.zip).
-The installer verifies the original game files. A Steam build is usable
-only if it contains the same supported game files.
+Requires Windows 10 or 11 and either the original itch.io PC archive
+(skydivision-18-pc.zip) or Steam build 21344049 of Sky Division.
+The installer verifies the original game files against the matching build.
 
-1. Extract the game archive and this installer archive into separate folders.
+1. Extract this installer ZIP. If using itch.io, extract the game ZIP into
+   another folder. Steam players can use the installed game folder.
 2. Open Sky Division Language Installer.exe. If discovery fails, click
    Choose game and select the original folder containing skydivision.exe.
 3. Click Launch game when installation completes. Use Languages in the

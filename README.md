@@ -59,8 +59,8 @@ and native language menu. The original game is a build and installation input.
 ## Windows language installer
 
 Extract the published Windows ZIP and open **Sky Division Language Installer.exe**.
-The supported original is the developer's Sky Division 18.0 PC bundle
-(`skydivision-18-pc.zip`). If discovery fails, select the folder that contains
+Supported originals are the developer's itch.io Sky Division 18.0 PC bundle
+(`skydivision-18-pc.zip`) and Steam build `21344049`. If discovery fails, select the folder that contains
 `skydivision.exe`. The installer verifies the original scripts and creates a separate
 copy in `%LOCALAPPDATA%\VN Revival\Sky Division`. Choose **Languages** in the game
 to switch languages. The localized copy uses its own Ren’Py save profile.
@@ -73,6 +73,9 @@ Python 3 and Fontconfig. The Windows build recipe fetches and verifies the
 open font dependencies recorded in `installer/windows/font-pins.json`.
 The original PC archive used for this build has SHA-256
 `9babe3935f544c3f9d58b0fe53e5beb868253b8a49d20445689f537b242911b6`.
+The Windows recipe uses the itch.io archive as its build input. Steam-specific
+SHA-256 fingerprints were checked against Steam depot `2337761`, manifest
+`6744715106421705295`, and are recorded in `installer/windows/steam-pins.json`.
 
 ```sh
 installer/build-release.sh --windows /path/to/skydivision-18-pc

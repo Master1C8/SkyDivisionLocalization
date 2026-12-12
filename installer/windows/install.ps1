@@ -31,10 +31,12 @@ function Checked-Path([string]$Root, [string]$Relative) {
     return $Path
 }
 
-function Test-PinnedFiles([string]$Root, $Files) {
+function Test-PinnedFiles([string]$Root, $Files, $Overrides) {
     foreach ($Entry in $Files.PSObject.Properties) {
         $Path = Checked-Path $Root $Entry.Name
-        if (!(Test-Path -LiteralPath $Path -PathType Leaf) -or (File-Digest $Path) -ne $Entry.Value) {
+        $Override = if ($Overrides) { $Overrides.PSObject.Properties[$Entry.Name] }
+        $Expected = if ($Override) { $Override.Value } else { $Entry.Value }
+        if (!(Test-Path -LiteralPath $Path -PathType Leaf) -or (File-Digest $Path) -ne $Expected) {
             return $false
         }
     }
@@ -82,10 +84,10 @@ function Find-GameFolder($Config) {
             return (Get-Item -LiteralPath $Candidate).FullName
         }
     }
-    throw "Choose the original Sky Division 18 folder containing skydivision.exe."
+    return $null
 }
 
-function Test-Installed([string]$Root, $Config) {
+function Test-Installed([string]$Root, $Config, $FileOverrides) {
     $Receipt = Checked-Path $Root "VNRevivalInstall.sha256"
     if (!(Test-GameFolder $Root) -or !(Test-Path -LiteralPath $Receipt -PathType Leaf)) { return $false }
     if ([IO.File]::ReadAllText($Receipt) -ne $Config.archiveSHA256) { return $false }
@@ -95,11 +97,11 @@ function Test-Installed([string]$Root, $Config) {
     if ((File-Digest (Checked-Path $Root "skydivision.exe")) -ne $Config.baseFiles."skydivision.exe") {
         return $false
     }
-    return (Test-PinnedFiles $Root $Config.files)
+    return (Test-PinnedFiles $Root $Config.files $FileOverrides)
 }
 
-function Assert-SupportedSource([string]$Root, $Config) {
-    if (!(Test-PinnedFiles $Root $Config.baseFiles)) {
+function Assert-SupportedSource([string]$Root, $Config, $BaseOverrides) {
+    if (!(Test-PinnedFiles $Root $Config.baseFiles $BaseOverrides)) {
         throw "This game folder differs from the supported Sky Division 18 PC build."
     }
     foreach ($Entry in $Config.files.PSObject.Properties) {
@@ -114,17 +116,38 @@ function Install-Game($Config, [string]$Archive) {
     if ((File-Digest $Archive) -ne $Config.archiveSHA256) { throw "The language archive failed its checksum." }
     $OutputRoot = [IO.Path]::GetFullPath($OutputDirectory)
     $Destination = Join-Path $OutputRoot "Sky Division 18 $($Config.archiveSHA256.Substring(0, 12))"
+    $SteamDestination = "$Destination Steam"
+    $Source = Find-GameFolder $Config
+    $Steam = $false
+    if ($Source) {
+        $Screens = Checked-Path $Source "game/screens.rpy"
+        $Steam = (Test-Path -LiteralPath $Screens -PathType Leaf) -and
+            (File-Digest $Screens) -eq $Config.steam.baseFileOverrides."game/screens.rpy"
+    } elseif (!(Test-Path -LiteralPath $Destination)) {
+        $Steam = Test-Path -LiteralPath $SteamDestination
+    }
+    $BaseOverrides = $null
+    $FileOverrides = $null
+    if ($Steam) {
+        $Destination = $SteamDestination
+        $BaseOverrides = $Config.steam.baseFileOverrides
+        $FileOverrides = $Config.steam.fileOverrides
+    }
     if (Test-Path -LiteralPath $Destination) {
         $Existing = Get-Item -LiteralPath $Destination -Force
         if (($Existing.Attributes -band [IO.FileAttributes]::ReparsePoint) -or
-            !(Test-Installed $Destination $Config)) {
+            !(Test-Installed $Destination $Config $FileOverrides)) {
             throw "A different or incomplete installation already exists at $Destination."
         }
         return $Destination
     }
 
-    $Source = Find-GameFolder $Config
-    Assert-SupportedSource $Source $Config
+    if (!$Source) { throw "Choose the original Sky Division 18 folder containing skydivision.exe." }
+    Assert-SupportedSource $Source $Config $BaseOverrides
+    $SteamScreens = Join-Path (Split-Path -Parent $Archive) "SteamScreens.rpy"
+    if ($Steam -and (File-Digest $SteamScreens) -ne $FileOverrides."game/screens.rpy") {
+        throw "The Steam menu file failed its checksum."
+    }
     if ($OutputRoot -eq $Source -or $OutputRoot.StartsWith($Source.TrimEnd('\') + '\', [StringComparison]::OrdinalIgnoreCase)) {
         throw "The destination must be outside the original game directory."
     }
@@ -141,13 +164,14 @@ function Install-Game($Config, [string]$Archive) {
         $Copy = Join-Path $env:SystemRoot "System32\robocopy.exe"
         & $Copy $Source $Game /E /XJ /R:1 /W:1 /NFL /NDL /NJH /NJS /NP /XD (Join-Path $Source "game\saves") | Out-Null
         if ($LASTEXITCODE -ge 8) { throw "Windows could not copy the original game (robocopy $LASTEXITCODE)." }
-        Assert-SupportedSource $Game $Config
+        Assert-SupportedSource $Game $Config $BaseOverrides
 
         foreach ($Relative in $Config.removals) {
             Remove-Item -LiteralPath (Checked-Path $Game $Relative)
         }
         foreach ($Entry in $Config.files.PSObject.Properties) {
             $File = Checked-Path $Payload $Entry.Name
+            if ($Steam -and $Entry.Name -eq "game/screens.rpy") { $File = $SteamScreens }
             $Target = Checked-Path $Game $Entry.Name
             [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($Target))
             [IO.File]::Copy($File, $Target, $true)
@@ -155,14 +179,14 @@ function Install-Game($Config, [string]$Archive) {
         $Receipt = Checked-Path $Game "VNRevivalInstall.sha256"
         if (Test-Path -LiteralPath $Receipt) { throw "Unexpected existing installation receipt in the source game." }
         [IO.File]::WriteAllText($Receipt, $Config.archiveSHA256, $Utf8)
-        if (!(Test-Installed $Game $Config)) { throw "The staged installation could not be verified." }
+        if (!(Test-Installed $Game $Config $FileOverrides)) { throw "The staged installation could not be verified." }
         try {
             [IO.Directory]::Move($Game, $Destination)
         } catch {
             if (!(Test-Path -LiteralPath $Destination)) { throw }
             $Existing = Get-Item -LiteralPath $Destination -Force
             if (($Existing.Attributes -band [IO.FileAttributes]::ReparsePoint) -or
-                !(Test-Installed $Destination $Config)) { throw }
+                !(Test-Installed $Destination $Config $FileOverrides)) { throw }
         }
         return $Destination
     } finally {

@@ -14,6 +14,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 WINDOWS = Path(__file__).resolve().parent
 SHARED = runpy.run_path(str(WINDOWS.parent / "build-payload.py"))
 PREFIX = "Contents/Resources/autorun/"
+SCREENS = "game/screens.rpy"
 
 
 def original_hash(path):
@@ -81,6 +82,20 @@ def build(game, resources, cache):
     config["baseFiles"] = {relative(path): digest for path, digest in config["baseFiles"].items()}
     config["removals"] = [relative(path) for path in config["removals"]]
     config["files"] = {path: hashlib.sha256(content).hexdigest() for path, content in files.items()}
+
+    steam = json.loads((WINDOWS / "steam-pins.json").read_text())
+    overrides = steam["baseFileOverrides"]
+    if SCREENS not in overrides or overrides.keys() - config["baseFiles"].keys():
+        raise ValueError("Steam fingerprints do not match the installer source inventory")
+    patreon_button = b'        textbutton _("Patreon") action OpenURL("https://www.patreon.com/Mariusaxe")'
+    if files[SCREENS].count(patreon_button) != 1:
+        raise ValueError("Could not identify the menu entry disabled by the Steam build")
+    steam_screens = files[SCREENS].replace(patreon_button, b"        #" + patreon_button.lstrip(), 1)
+    (resources / "SteamScreens.rpy").write_bytes(steam_screens)
+    config["steam"] = {
+        **steam,
+        "fileOverrides": {SCREENS: hashlib.sha256(steam_screens).hexdigest()},
+    }
 
     archive = resources / "Languages.zip"
     with ZipFile(archive, "x") as bundle:
