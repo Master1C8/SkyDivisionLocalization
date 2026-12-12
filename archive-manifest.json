@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "project": "sky-division",
+  "acceptedRelease": "1.1",
+  "repository": "https://github.com/Master1C8/SkyDivisionLocalization",
+  "sourceBranch": "main",
+  "verifiedBuildCheckout": "4b5baefb159407bb7bd0626cfe7c8912076a0614",
+  "githubArchive": {
+    "releaseSelection": "archive-v1.1",
+    "draft": true,
+    "url": "https://github.com/Master1C8/SkyDivisionLocalization/releases/tag/untagged-811e992452fdaac3bb41"
+  },
+  "publicGamePage": "https://vnrevival.fun/ru/games/sky-division",
+  "deliverables": [
+    {
+      "kind": "installer",
+      "platform": "macos",
+      "filename": "SkyDivision-Installer-1.1-macOS.zip",
+      "sizeBytes": 11337153,
+      "sha256": "1f04c4f7915bb90d5af650bcb40d7eceb5a066dd0741bfdb4977f1650c9c72d8",
+      "vnRevivalUploadId": "143",
+      "sourceCommit": "f11e2b6831872d54a64d4ac2dd02ac1e86626ddf"
+    },
+    {
+      "kind": "installer",
+      "platform": "windows",
+      "filename": "SkyDivision-Installer-1.1-Windows-x64.zip",
+      "sizeBytes": 68178162,
+      "sha256": "9f807a83c8d13f17abf7af9361283a17bc1c9f17290bc43793b328ce5b6f5381",
+      "vnRevivalUploadId": "145",
+      "sourceCommit": "4b5baefb159407bb7bd0626cfe7c8912076a0614"
+    },
+    {
+      "kind": "acceptance-evidence",
+      "filename": "SkyDivision-1.1-acceptance-evidence.zip",
+      "sizeBytes": 22560488,
+      "sha256": "3b0c01bcc38b4371a60b102ee54a401c8059d4a6028a21390990ec4df2acbe1b"
+    },
+    {
+      "kind": "gallery-index",
+      "filename": "SkyDivision-1.1-gallery-index.json",
+      "sizeBytes": 83384,
+      "sha256": "a6137438f4fa43bf4af53a0dfc9cc77e52678cf24d8fbc8395afd6ac77433bee"
+    }
+  ],
+  "baseGameSource": {
+    "url": "https://mariusaxe.itch.io/sky-division",
+    "version": "18.0",
+    "files": [
+      {
+        "platform": "macos",
+        "itchUploadId": "15985358",
+        "filename": "skydivision-18-mac.zip",
+        "sizeBytes": 903428329,
+        "sha256": "c7307bda779d552a914cdf954471bc7c38bf3158c0c582f258c0a9f92fcfadb2"
+      },
+      {
+        "platform": "windows",
+        "itchUploadId": "15985359",
+        "filename": "skydivision-18-pc.zip",
+        "sizeBytes": 908944418,
+        "sha256": "9babe3935f544c3f9d58b0fe53e5beb868253b8a49d20445689f537b242911b6"
+      }
+    ]
+  },
+  "windowsSteamTarget": {
+    "appId": 2337760,
+    "buildId": 21344049,
+    "depotId": 2337761,
+    "manifestId": "6744715106421705295"
+  },
+  "hostedGallery": {
+    "capturedAt": "2026-12-12T08:23:51.581Z",
+    "slotsRestored": 186,
+    "uniqueImagesRestored": 186,
+    "indexAsset": "SkyDivision-1.1-gallery-index.json"
+  },
+  "verification": {
+    "platforms": {
+      "macos": {
+        "verifiedResourceSHA256": {
+          "Contents/Resources/Languages.tar.gz": "d0db5d4501e6793dbcdd81451a61867b430ba841880f29f62c5a23b11bc03aa4",
+          "Contents/Resources/PackageConfig.json": "a9717df3e719cb4f0a86c3282475ffe449bad57202b2034046002ad9898d79fa",
+          "Contents/Info.plist": "e8ed63ea43a6e3b6498781ed0e27cee6273e9066920a45709eb5f4c5b777796d"
+        },
+        "executableSHA256": "955458c4e5c1f443024c4c81a32ea80b4068c2d608909d26cb157784102c8003",
+        "rebuildExecutableSHA256": "955458c4e5c1f443024c4c81a32ea80b4068c2d608909d26cb157784102c8003",
+        "executableComparison": "Byte-identical signed universal executable."
+      },
+      "windows": {
+        "verifiedResourceSHA256": {
+          "README.txt": "2533d169c6b787da07daa38b34d3a6d76720f2f282fe698ae311ccec6328549f",
+          "Resources/install.ps1": "b52a0e4baca36bb856c1dd7ba32612a70d0896b431e53bf88ff4fbaf5a6e7cf2",
+          "Resources/PackageConfig.json": "997865e2a38ecd85f1447b64b491b91def347959c6a5e40449eb31b1a429ea6c",
+          "Resources/Languages.zip": "7c22c7a74dfeb9fe95949557af8171b5c57750dcef209579cbe139dc2841fa64",
+          "Resources/SteamScreens.rpy": "846a26de35fdaa7aa40987abeee94e52aeb2497a54ca610ca909d22689d85790",
+          "Resources/Font Licenses/NotoSans-OFL.txt": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+          "Resources/Font Licenses/NotoSansDevanagari-OFL.txt": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331",
+          "Resources/Font Licenses/NotoSansThai-OFL.txt": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+          "Resources/Font Licenses/NotoSansCJK-OFL.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+        },
+        "executableSHA256": "a9b5248b0df176ccc5355c834da0d006e86dfbb0a059f3c9194a35fe32dab3fd",
+        "rebuildExecutableSHA256": "31148c17ee91c6b71a8a066efbaaad15d9953bdf9ef204825ada2df6fbc10139",
+        "executableComparison": "PE x64 executable identical except for the COFF timestamp and PE checksum fields."
+      }
+    },
+    "buildEnvironment": {
+      "macOS": "27.2.1 (26B131)",
+      "swift": "6.4.2.1.9",
+      "python": "3.9.6",
+      "fontconfig": "2.18.3",
+      "mingwGcc": "16.2.0"
+    },
+    "runtimeDuringArchival": "No game or installer launch."
+  }
+}
