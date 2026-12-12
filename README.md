@@ -29,6 +29,13 @@ universal, ad hoc signed installer for macOS 14 or later.
 installer/build-app.sh ~/Downloads/skydivision.app
 ```
 
+To build the VN Revival release ZIP, run the following from a clean revision
+already available on the canonical public GitHub branch.
+
+```sh
+installer/build-release.sh ~/Downloads/skydivision.app
+```
+
 An optional second argument selects an empty output directory. The installer
 checks the exact version 18 source and archive hashes. It installs by staging a
 copy and publishing it in a single rename. A second installation verifies and
