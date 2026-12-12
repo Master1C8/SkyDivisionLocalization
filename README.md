@@ -10,6 +10,45 @@ December 11, 2026. Target: Russian (`ru`) standard localization for Sky Division
 
 The reviewed 87-entry Russian glossary is pinned to SiteForMods commit `061682935aebef8f82ab6ccd08547eafb82c0779`, canonical source fingerprint `c643bd5dbbadfa12c9508a8008755ee3d15a8362b4c5acc0112af8c5e6ea3413` and compact Russian layer SHA-256 `0f3b4dd469bd63ac2728f9a74315d618d0279ad8e428eb3a0772f7b09af0f129`. See `data/games/sky-division/glossary-translation-review.md` in the master checkout. Preserve scene-specific gender uncertainty and reveal timing. Glossary terms are not a substitute for the complete source inventory.
 
+## macOS language installer
+
+Open **Sky Division Language Installer.app** with the original Sky Division 18
+macOS app in Downloads or Applications. If discovery fails, select the original app.
+The installer creates a separate **Sky Division VN Revival** game beside itself,
+then offers **Launch game**. In the game, choose **Languages** to switch among
+28 VN Revival translations, including the edited English edition, and the
+official Spanish and Arabic packs. A fresh installation
+starts in Russian. Ren’Py stores its language preference and saves in the
+separate `~/Library/RenPy/skydivision2-1714112738-vnrevival/` profile.
+
+To build the installer, use the original game bundle, Python 3, Fontconfig
+(`fc-query`) and the Apple command-line tools on macOS. The build produces a
+universal, ad hoc signed installer for macOS 14 or later.
+
+```sh
+installer/build-app.sh ~/Downloads/skydivision.app
+```
+
+An optional second argument selects an empty output directory. The installer
+checks the exact version 18 source and archive hashes. It installs by staging a
+copy and publishing it in a single rename. A second installation verifies and
+reuses the same copy. It reports a conflict if the destination contains different
+files. The installer uses the fonts provided by the game and the macOS system
+font paths listed in `installer/build-payload.py`. The packaging step checks
+the locale glyph requirements using those faces. It regenerates the language
+pack from the accepted editable corpora and the original app. The existing
+English, Latin American Spanish and Arabic source files are copied byte for byte.
+The English menu entry selects the community layer. The Arabic menu entry uses
+the game's official pack by owner request. macOS can ask for approval in
+**System Settings → Privacy & Security** when opening the locally signed game
+for the first time.
+
+The installer retains the SwiftUI automatic installation and launch flow from
+StardewTranslationInstaller revision
+`f873861f909895e92f0b49091b374b8ac2900e54`. Sky Division supplies its own
+bundle discovery, verified Ren’Py payload, staging destination, launch target
+and native language menu. The original game is a build and installation input.
+
 ## Local macOS build
 
 Rebuild from the original 18.0 app into a new output path.
